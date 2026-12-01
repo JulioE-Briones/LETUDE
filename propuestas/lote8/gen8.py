@@ -74,7 +74,7 @@ C = dict(slug="uk-sport-dig0911", out=HERE, htitle="Built for the Next Medal Mom
  scope=[("Discovery","Interviews, analytics review, content audit, journeys and CMS shortlist.","Discovery report"),("CMS implementation","Content model, roles, workflows, previews and editor training.","Configured CMS"),
         ("Next.js build","Design system, accessible components, search and integrations.","Staging site"),("Migration","Approved content and assets moved, metadata and a tested redirect map.","Content sign-off"),
         ("Quality and launch","WCAG 2.2 AA audit, performance, security and cross-device testing.","Launch"),("Support and development","Service levels, security updates, monthly releases, quarterly roadmap.","Monthly")],
- assume="SaaS CMS licence and hosting contracted in UK Sport's name and billed at cost · content volume confirmed in discovery · two revision rounds per design deliverable · work outside scope quoted in writing first.",
+ assume="SaaS CMS licence and hosting contracted in UK Sport's name and billed at cost, with UK data regions · content volume confirmed in discovery · two revision rounds per design deliverable · work outside scope quoted in writing first.",
  time_h='Live in 20 weeks, <span class="mk">better every quarter.</span>',
  phases=[("Weeks 1–4","Discover",["Interviews and content audit","Journeys and CMS shortlist","Discovery report"]),
          ("Weeks 5–9","Model and design",["Content model","Design system","Clickable prototype"]),
@@ -91,12 +91,12 @@ C = dict(slug="uk-sport-dig0911", out=HERE, htitle="Built for the Next Medal Mom
      ("Contracts, insurance and invoicing?","Invoices in pounds sterling, prices exclusive of VAT, and insurance cover as required by the contract.")],
  inv_h='One build, <span class="mk">four years of continuous development.</span>',
  opts=[("Build","£52,800","one time","Discovery to launch · 20 weeks",["Discovery and content model","Design system and Next.js build","Migration and redirects","Accessibility and performance testing"],False),
-       ("Support and development","£3,250","/month","from launch · 42 months",["Service levels and security updates","Monthly releases","About 8 development days a month","Quarterly roadmap and reports"],True),
+       ("Support and development","£1,350","/month","from launch to the end of year 4",["Service levels and security updates","Monthly releases","About 3 development days a month","Quarterly roadmap and reports"],True),
        ("Rate card","£380","/day","additional work",["Quoted in writing first","Same team and standards","Only on request"],False)],
  guarantee="<b>Launch guarantee.</b> If key templates do not pass Core Web Vitals and WCAG 2.2 AA automated checks at launch, we fix them at no cost before final acceptance.",
- inv_note="Four-year services total: £189,300 (build £52,800 + 42 × £3,250). SaaS CMS licence and hosting in UK Sport's name at cost · prices exclusive of VAT · payments on approved milestones · valid 90 days · also entered in UK Sport's pricing schedule.",
+ inv_note="Four-year services: about £110,850 before VAT (build £52,800 + 43 × £1,350), within the ITT's annual limits and leaving room for the SaaS CMS licence, contracted in UK Sport's name at cost · prices exclusive of VAT · payments on approved milestones · valid 90 days · also entered in Appendix 3.",
  close_h='Ready to build UK Sport\'s <span class="mk">next digital chapter.</span>',
- compliance=[("Headless SaaS CMS implementation","Yes"),("Next.js front end","Yes"),("Design and development","Yes"),("Content migration","Yes"),("Support, four-year term","Yes"),("Accessibility, WCAG 2.2 AA","Yes"),("EDI and sustainability","Page 7"),("ITT forms and appendices","Included")],
+ compliance=[("Headless SaaS CMS implementation","Yes"),("Next.js front end","Yes"),("Design and development","Yes"),("Content migration","Yes"),("Support, four-year term","Yes"),("Accessibility, WCAG 2.2 AA","Yes"),("EDI and sustainability","Page 7"),("Hosting in UK data regions","Yes")],
  next=[("Submission","By email to digital@uksport.gov.uk before 3pm GMT, 11 December."),("Clarifications","Aligned with the consolidated Q&amp;A due by 30 November."),("Presentation","A walk-through of the prototype approach.")])
 
 if __name__ == "__main__":
