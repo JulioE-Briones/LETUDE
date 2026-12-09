@@ -1,0 +1,39 @@
+id: westport-wa
+client: City of Westport (WA)
+title: RFP 2027–2028 Tourism Marketing, Website and Social
+status: triaged
+deadline: 2026-12-29 16:00 America/Los_Angeles
+sources:
+- doc: Brief 'Propuestas que faltan armar' 09/12
+  where: p.9–10
+  read: '2026-12-09'
+budget:
+  usd: 110000
+  currency: USD
+  amount: 100–120k por año
+risks:
+- Seguros CGL/E&O USD 2M + workers' comp WA
+- Prioridad a creativos locales
+- 3 referencias con resultados
+triage:
+  scores:
+    eligibility: 1
+    service_fit: 2
+    budget_value: 3
+    experience_gap: 0
+    capacity: 1
+    evaluation_fit: 1
+    competitiveness: 0
+    contract_risk: 1
+    time: 3
+  blockers: []
+  result:
+    score: 12/27
+    priority: Baja
+    mode_suggested: standard
+    blockers: []
+    missing: []
+    deadline_tucuman: Tue 29/12 21:00
+    days_left: 20.4
+log:
+- 2026-12-09 · ficha y triage desde el brief y el pliego (lote de 12)

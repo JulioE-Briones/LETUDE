@@ -31,7 +31,15 @@ services: [estrategia de marketing y marca, identidad visual y guías, sitios we
 stack: [WordPress (bloques, patrones bloqueados, roles), Next.js + CMS headless, HubSpot (formularios y flujos), GA4 + Search Console, pruebas de accesibilidad (automáticas + teclado + lector de pantalla), Canva, Figma]
 
 experience:
-  client_projects: []        # NINGÚN proyecto de cliente verificable a la fecha. No citar clientes ni resultados.
+  # (a) Proyectos reales: solo los que Julio confirme como contratados, con permiso para citarlos.
+  projects_in_progress: []   # clientes reales con trabajo en curso. Hoy: ninguno confirmado.
+  projects_completed: []     # trabajos terminados y demostrables (link, entregable o referencia). Hoy: ninguno confirmado.
+  client_projects: []        # alias histórico de los dos anteriores; no citar clientes ni resultados mientras estén vacíos.
+  # Pendientes de autorización: existen en el repo o en los mails, pero NO se citan hasta que Julio confirme si fueron contratados, su estado y el permiso.
+  candidates_pending_authorization:
+    - {name: "Sitio LETUDE (index.html, letude-abogados.html en este repo)", status: "sin confirmar si es cliente real, proyecto propio o concepto"}
+    - {name: "Propuestas a negocios de Tucumán (Hytter, Arte y Mármol, Axel Tapicería, Jugos Tuin, Momentos del Espera, Verdulería Josué, Inglés a tu medida)", status: "propuestas enviadas; sin confirmación de contratación ni entrega"}
+    - {name: "Club de Campo Quijano (plan y presentación)", status: "sin confirmar"}
   founders_individual: ver team.*.individual_experience
   concept_work: "Marcas conceptuales ficticias en propuestas/assets/brands (siempre rotuladas como ficticias) y conceptos preparados para cada propuesta."
   references: none           # no hay referencias de clientes. Decirlo con honestidad cuando el pliego las pida, sin frases tipo "first client"/"new firm".

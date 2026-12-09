@@ -1,0 +1,35 @@
+id: rcaw-wfacsa
+client: RCAW para WFACSA
+title: Statewide Caregiver & Employer Outreach
+status: discarded
+deadline: 2026-12-31 17:00 America/Chicago
+sources:
+- doc: Brief 'Propuestas que faltan armar' 09/12
+  where: p.10–11
+  read: '2026-12-09'
+triage:
+  scores:
+    eligibility: 0
+    service_fit: 2
+    budget_value: 3
+    experience_gap: 0
+    capacity: 1
+    evaluation_fit: 1
+    competitiveness: 1
+    contract_risk: 1
+    time: 3
+  blockers:
+  - 'Requisito: 3 años de campañas estatales/multicondado con resultados'
+  - Fondos federales 2 CFR 200 y SAM/UEI
+  result:
+    score: 12/27
+    priority: Descartada
+    mode_suggested: standard
+    blockers:
+    - 'Requisito: 3 años de campañas estatales/multicondado con resultados'
+    - Fondos federales 2 CFR 200 y SAM/UEI
+    missing: []
+    deadline_tucuman: Thu 31/12 20:00
+    days_left: 22.3
+log:
+- 2026-12-09 · ficha y triage desde el brief y el pliego (lote de 12)

@@ -1,0 +1,38 @@
+id: central-montana
+client: Central Montana Tourism
+title: Consolidated RFP — Lot 4 website
+status: triaged
+mode: standard
+deadline: 2026-12-23 15:00 America/Denver
+sources:
+- doc: Brief 'Propuestas que faltan armar' 09/12
+  where: p.8–9
+  read: '2026-12-09'
+budget:
+  usd: 31000
+  currency: USD
+  amount: histórico anual USD 31.150
+pending_for_julio:
+- Abrir 'Answers to Written Questions' (aviso 04/12)
+triage:
+  scores:
+    eligibility: 2
+    service_fit: 3
+    budget_value: 2
+    experience_gap: 1
+    capacity: 2
+    evaluation_fit: 1
+    competitiveness: 1
+    contract_risk: 2
+    time: 3
+  blockers: []
+  result:
+    score: 17/27
+    priority: Media
+    mode_suggested: standard
+    blockers: []
+    missing: []
+    deadline_tucuman: Wed 23/12 19:00
+    days_left: 14.3
+log:
+- 2026-12-09 · ficha y triage desde el brief y el pliego (lote de 12)

@@ -1,0 +1,75 @@
+base: proposal.yaml
+slug: afec-ocr-commercial
+pdf: TWO_HUMAN_AFEC_Clinic_Form_Digitisation_Commercial_Proposal.pdf
+foot: AFEC RFP · Clinic Form Digitisation · Commercial proposal
+table_css: ".ft2 td{padding:5px 11px;font-size:9pt}.ft2 td small{font-size:7.6pt}"
+checks: {must_include: ["2,100,000", "2,478,000"]}
+pages:
+  - type: cover
+    layout: duo
+    icons: [rupee, calculator]
+    spark2: false
+    kick: Commercial proposal · AI-assisted OCR for clinic forms
+    title: Pay for the pilot, ==then per page.==
+    sub: One-time charges itemised by phase, a fixed monthly platform fee with included pages, and per-page rates in tiers, with GST shown separately and 3- and 5-year totals.
+    for: Anushkaa Foundation for Eliminating Clubfoot (AFEC)<br>RFP · Clinic Form Digitisation
+    date: December 2026
+  - type: price_table
+    kick: 01 · One-time charges (INR)
+    h: ₹2,100,000 one-time, ==itemised by phase.==
+    tables:
+      - head: [One-time charges · fixed, INR]
+        currency: "₹"
+        total_label: Total excl. GST
+        total: 2100000
+        rows:
+          - ["Requirements documentation", "Fields, rules, test set and scoring method · 40 h", 200000]
+          - ["Pilot, 300–500 pages", "Capture, extraction and review MVP; pilot report · 160 h", 800000]
+          - ["Implementation", "Production build, rules engine, exports, security · 140 h", 700000]
+          - ["Testing", "User acceptance testing and fixes · 30 h", 150000]
+          - ["Training and clinic rollout", "Remote training, guides, rollout support · 30 h", 150000]
+          - ["Historical processing set-up", "Batch intake and reconciliation · 20 h", 100000]
+      - head: [GST, INR]
+        currency: "₹"
+        total_label: Total incl. GST
+        total: 2478000
+        rows:
+          - ["One-time charges", "Excluding GST", 2100000]
+          - ["GST at 18%", "Shown separately, as requested", 378000]
+    note: "Pilot trigger: 30% (₹240,000) when AFEC approves the test set and scoring; 70% when AFEC accepts the pilot report. If it misses the agreed thresholds, one retest is free; if it still misses, AFEC may stop and owes only the 30%. Other phases: 40% at start, 60% on sign-off."
+  - type: price_table
+    kick: 02 · Recurring and usage charges (INR)
+    h: A fixed platform fee, ==plus pages in tiers.==
+    tables:
+      - head: [Recurring charges, INR]
+        rows:
+          - ["Platform, hosting and support", "India-region hosting, AI usage, monitoring, backups, bug fixes, rule updates up to 4 h; includes 1,000 pages", "₹45,000 / month"]
+          - ["Pages 1,001–5,000 a month", "Per page processed", "₹8 / page"]
+          - ["Pages above 5,000 a month", "Per page processed", "₹6 / page"]
+          - ["Historical backlog", "Per page, including reconciliation", "₹10 / page"]
+          - ["Work outside scope", "Quoted in writing first", "₹5,000 / hour"]
+      - head: [How pages are billed, INR]
+        rows:
+          - ["Repeat scan of a page", "Each upload counts as one page", "Billed"]
+          - ["Image rejected at capture", "Retake requested on the phone", "Not billed"]
+          - ["Failed job or our error", "Reprocessed automatically", "Not billed"]
+          - ["Reprocessing after a rule change", "Only when AFEC requests it", "₹3 / page"]
+          - ["Exit and data export", "Full export and handover pack", "No charge"]
+    note: "Prices fixed for three years, then up to 5% a year. Billed monthly in arrears; payment within 30 days. GST shown at 18% for budgeting: we are not GST-registered in India, and the GST treatment of a service from Argentina is settled with AFEC before signing. Valid 90 days."
+  - type: matrix
+    kick: 03 · Total cost of ownership (INR)
+    h: Three volume scenarios, ==over three and five years.==
+    columns: ["", Low, Medium, High]
+    rows:
+      - ["Pages a month, ongoing", "1,000", "3,000", "6,000"]
+      - ["Historical backlog (pages)", "10,000", "20,000", "40,000"]
+      - ["Monthly recurring charge", "45,000", "61,000", "83,000"]
+      - ["**Year 1**: one-time + backlog + 6 months live", "2,470,000", "2,666,000", "2,998,000"]
+      - ["**Years 2 and 3**, each", "540,000", "732,000", "996,000"]
+      - ["**3-year total**, excl. GST", "3,550,000", "4,130,000", "4,990,000"]
+      - ["**3-year total**, incl. GST 18%", "4,189,000", "4,873,400", "5,888,200"]
+      - ["Year 4 (+5% cap)", "567,000", "768,600", "1,045,800"]
+      - ["Year 5 (+5% cap)", "595,350", "807,030", "1,098,090"]
+      - ["**5-year total**, excl. GST", "4,712,350", "5,705,630", "7,133,890"]
+      - ["**5-year total**, incl. GST 18%", "5,560,573", "6,732,643", "8,417,990"]
+    note: "Assumptions: go-live six months after award; volumes flat across years; the year 4 and 5 rows apply the full 5% cap, the most AFEC would pay. AI and hosting costs are inside the rates, so a change in provider prices does not change AFEC's price during the fixed-price period."
