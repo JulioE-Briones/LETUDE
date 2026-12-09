@@ -1,149 +1,23 @@
 # Lote 5 en estilo pop (US Letter apaisado): Laguna Beach, PURA y Brazosport.
 # Uso: python3 gen_us.py  -> escribe <slug>.html en esta carpeta.
 import os, re
-A = "../../assets/3dicons/"
-OLD = {"magnifier":"zoom","target":"target","megaphone":"megaphone","calendar":"calender","growth":"chart","check":"tick","boxes":"cube","piggy":"money-bag",
-       "calculator":"calculator","prohibited":"thumb-down","p-bank":"chat-bubble","p-browser":"computer","p-computer":"computer","g-shield":"sheild",
-       "b-chart":"chart","b-clipboard":"file-text","g-box":"cube","g-calendar":"calender","b-coins":"dollar","b-moneybag":"money-bag","b-pin":"map-pin",
-       "p-megaphone":"megaphone","p-trophy":"trophy","p-paint":"paint-kit","p-certificate":"medal"}
-STYLE = "color-dynamic"
-def P(n, style=None):
-    n = OLD.get(n, n)
-    if "/" not in n:
-        n = (style or globals().get("CUR", {}).get("icon_style") or STYLE) + "/" + n
-    return A + n + ".png"
-
+# Primitivas y componentes: viven en el motor de la skill twoandhuman-proposal-engine (sin duplicar código).
+import sys as _sys
+_sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../../.claude/skills/twoandhuman-proposal-engine/scripts"))
+from engine import OLD, STYLE, P, ic, spark, clean, page, stats, asks, steps, chips, minis, phases, opts, qas, CUR, V, TABLE
+import engine as _E, legacy as _L
 HERE = os.path.dirname(os.path.abspath(__file__))
-V = ''  # sin marcas de verificación en los PDF para clientes
-
-def ic(n, style, cls="i3"):
-    return f'<img class="{cls}" src="{P(n)}" style="{style}">'
-
-from PIL import Image as _Im
 SH = os.path.join(HERE, "../../assets/shapes/")
-def spark(name, color, w, style):
-    os.makedirs(SH + "c", exist_ok=True)
-    out = f"c/{name}-{color.strip('#')}.png"
-    if not os.path.exists(SH + out):
-        a = _Im.open(SH + name + ".png").getchannel("A")
-        im = _Im.new("RGBA", a.size, color); im.putalpha(a); im.save(SH + out)
-    return f'<img class="spk" src="../../assets/shapes/{out}" style="width:{w};{style}">'
-CUR = {}
-def clean(h):
-    head, sep, body = h.partition("</head>")
-    body = re.sub(r" +([.,;)])", r"\1", body); body = re.sub(r" {2,}", " ", body); body = body.replace(" ·<", "<").replace(" · <", "<")
-    return head + sep + body
-def page(body, foot, cls="pg"):
-    foot = foot.replace(" · Draft pending validation", "")
-    tx = CUR.get("tex_grad" if "grad" in cls else "tex_light")
-    txh = f'<img class="tx {"g" if "grad" in cls else "l"}" src="../../assets/tex/{tx}.jpg">' if tx else ""
-    return (f'<section class="{cls}">{txh}{body}'
-            f'<div class="foot"><span><b>TWO&amp;HUMAN</b> · {foot}</span><span class="pgn"></span></div></section>\n')
-
-def stats(items):
-    return '<div class="row c4">' + "".join(f'<div class="card"><div class="big s">{v}</div><div class="lbl">{t}</div></div>' for v, t in items) + "</div>"
-
-def asks(items, cols=4):
-    return f'<div class="row c{cols}">' + "".join(
-        f'<div class="card{" solid" if solid else ""}"><div class="num"{" style=background:#fff;color:var(--p1)" if solid else ""}>{i+1}</div><h3>{h}</h3><p>{p}</p>' + (f'<span class="chip">{c}</span>' if c else "") + "</div>"
-        for i, (h, p, c, solid) in enumerate(items)) + "</div>"
-
-def steps(items):
-    return '<div class="steps">' + "".join(f'<div class="card"><img class="ic" src="{P(n)}"><h3>{h}</h3><p>{p}</p></div>' for n, h, p in items) + "</div>"
-
-def chips(items, center=True):
-    return f'<p style="margin-top:18px{";text-align:center" if center else ""}">' + " ".join(f'<span class="chip">{c}</span>' for c in items) + "</p>"
-
-def minis(items, cols=3):
-    return f'<div class="row c{cols}">' + "".join(f'<div class="mini"><h3>{h}</h3><p>{p}</p>' + (f'<span class="chip">{c}</span>' if c else "") + "</div>" for h, p, c in items) + "</div>"
-
-def phases(items):
-    return f'<div class="row c{len(items)}">' + "".join(f'<div class="mes"><div class="m">{m}</div><h3>{h}</h3><ul>' + "".join(f"<li>{x}</li>" for x in li) + "</ul></div>" for m, h, li in items) + "</div>"
-
-def opts(items):
-    out = '<div class="row c3" style="align-items:start">'
-    for nm, pr, unit, pm, li, rec in items:
-        out += (f'<div class="opt{" rec" if rec else ""}">' + ('<div class="badge">Recommended</div>' if rec else "") +
-                f'<div class="nm">{nm}</div><div class="pr">{pr}<small> {unit}</small></div><div class="pm">{pm}</div><ul>' + "".join(f"<li>{x}</li>" for x in li) + "</ul></div>")
-    return out + "</div>"
-
-def qas(items):
-    return '<div class="row c2" style="gap:12px">' + "".join(f'<div class="qa"><div class="q">{q}</div><p>{a}</p></div>' for q, a in items) + "</div>"
-
+A = "../../assets/3dicons/"
 
 def brands_page(d, f):
-    tapes = d.get("tapes", [])
-    tiles = "".join(f'<div class="bb">' + (f'<img class="tape" src="../../assets/shapes/washi{tapes[i % len(tapes)]}.png">' if tapes and i in (0, 2, 4) else "") + f'<img class="ph" src="../../assets/brands/{b}.jpg"><span>{n}<small>{c}</small></span></div>' for i, (b, n, c) in enumerate(d["brands"]))
-    apps = "".join(f'<span class="chip">{x}</span> ' for x in ["Logo system", "Palette and type", "Signage", "Apparel and merch", "Packaging", "Social templates"])
-    return page(f'<div class="kick">05 · Brand presence</div><h2>{d["brand_h"]}</h2>'
-                f'<div class="bw"><div class="bgrid">{tiles}</div>'
-                f'<div class="card"><h3>Presence, not just a logo</h3><p>{d["brand_side"]}</p><div style="margin-top:6px">{apps}</div></div></div>'
-                f'<p class="small" style="margin-top:12px">Concept brands created by TWO&amp;HUMAN to show our art direction and standard of execution. Fictional brands, not client projects.</p>', f)
+    """Compatibilidad: página de marcas con la firma vieja."""
+    return _E.c_brands(dict(kick="05 · Brand presence", h=d["brand_h"], side=d["brand_side"], brands=[list(x) for x in d["brands"]], tapes=d.get("tapes", [])),
+                       dict(foot=f, L=_E.LABELS["en"], tapes=d.get("tapes", [])))
 
 def build(d):
-    f = d["foot"]
-    CUR.clear(); CUR.update(d)
-    I = {"heard": "magnifier", "asks": "target", "scope": "boxes", "time": "calendar", "inv": "piggy", "close": "check"}
-    I.update(d.get("icons", {}))
-    s1, s2 = d["spark"]
-    h = (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{d["htitle"]}</title>'
-         f'<link rel="stylesheet" href="../../assets/pop.css"><link rel="stylesheet" href="../../assets/pop-us.css">'
-         f'<style>body{{{d["vars"]}}}{d.get("css","")}</style></head><body>\n')
-    # 1 cover
-    h += page("".join(ic(n, st) for n, st in d["cover_icons"]) + spark("sh00", "#ffffff", "0.7in", "left:5.6in;top:0.75in;opacity:.85") + spark("sh29", s1, "0.45in", "left:0.45in;top:6.9in;opacity:.9") +
-              f'<div class="kick">{d["kick"]}</div><h1 style="max-width:6.2in">{d["title"]}</h1><p class="sub" style="max-width:4.9in">{d["sub"]}</p>'
-              f'<div class="meta"><div><b>Prepared for</b>{d["for"]}</div><div><b>Prepared by</b>TWO&amp;HUMAN<br>Julio Briones · Mariam Neme</div><div><b>Date</b>{d["date"]}</div></div>',
-              f, "pg grad")
-    # 2 what we heard
-    h += page(ic(I["heard"], "width:1.8in;right:0.7in;top:0.5in") +
-              f'<div class="kick">01 · What we heard</div><h2>{d["heard_h"]}</h2>' + stats(d["stats"]) +
-              f'<div class="row c2" style="margin-top:16px"><div class="card tint"><h3>What you asked for</h3><p>{d["asked"]}</p></div>'
-              f'<div class="card solid"><h3>What success looks like</h3><p>{d["success"]}</p></div></div>'
-              f'<p class="small" style="margin-top:12px">{d["sources"]}</p>', f)
-    # 3 what the RFP really asks
-    h += page(ic(I["asks"], "width:1.6in;right:0.75in;top:0.45in", "i3 r2") +
-              f'<div class="kick">02 · What the RFP really asks</div><h2>{d["asks_h"]}</h2>' + asks(d["asks"], d.get("asks_cols", 4)) +
-              f'<div class="card" style="margin-top:16px;padding:14px 20px"><p style="font-size:10pt"><b style="color:var(--ink)">We will confirm together in discovery:</b> {d["confirm"]}</p></div>', f)
-    # 4 solution
-    h += page(spark("sh02", s2, "0.55in", "right:0.8in;top:0.75in") + f'<div class="kick">03 · Our solution</div><h2>{d["sol_h"]}</h2>' + steps(d["steps"]) + chips(d["sol_chips"]), f)
-    # 5 concept
-    h += page(f'<div class="kick">04 · Preliminary concept</div><h2>{d["concept_h"]}</h2><div class="zm">' + d["concept"] + '</div>' +
-              f'<p class="concept">{d["concept_note"]}</p>', f)
-    # 5b brand presence
-    if d.get("brands"):
-        h += brands_page(d, f)
-    # 6 scope
-    h += page(ic(I["scope"], "width:1.5in;right:0.75in;top:0.45in", "i3 r1") +
-              f'<div class="kick">06 · Scope and deliverables</div><h2>{d["scope_h"]}</h2>' + minis(d["scope"], d.get("scope_cols", 3)) +
-              f'<div class="card tint" style="margin-top:14px;padding:12px 18px"><p style="font-size:9.8pt"><b style="color:var(--ink)">Assumptions that protect your budget:</b> {d["assume"]}</p></div>', f)
-    # 7 timeline
-    h += page(ic(I["time"], "width:1.5in;right:0.75in;top:0.45in", "i3 r1") +
-              f'<div class="kick">07 · Timeline and success measures</div><h2>{d["time_h"]}</h2>' + phases(d["phases"]) +
-              f'<p class="small" style="margin-top:12px">{d["time_note"]}</p>' + chips(d["kpis"], False), f)
-    # 8 team + questions
-    h += page(f'<div class="kick">08 · Team and the questions you should ask</div><h2>{d["team_h"]}</h2>'
-              f'<div style="display:grid;grid-template-columns:3.6in 1fr;gap:20px;align-items:start">'
-              f'<div style="display:grid;gap:12px">'
-              f'<div class="card who"><div class="face" style="background-image:url(../../assets/img5/julio.jpg)"></div><div><h3 style="margin:0">Julio Briones</h3><p style="font-size:9pt;color:var(--p1);font-weight:700;margin:2px 0 4px">Co-founder · {d["julio_role"]}</p><p style="font-size:9pt">{d["julio_bio"]}</p></div></div>'
-              f'<div class="card who"><div class="face" style="background-image:url(../../assets/img5/mariam.jpg)"></div><div><h3 style="margin:0">Mariam Neme</h3><p style="font-size:9pt;color:var(--p1);font-weight:700;margin:2px 0 4px">Co-founder · Software engineer</p><p style="font-size:9pt">{d["mariam_bio"]}</p></div></div>'
-              f'<p class="small">Established 2026 · Tucumán, Argentina · remote, in English and Spanish · founder-led: the people in this proposal do the work.</p></div>'
-              + qas(d["qa"]) + "</div>", f)
-    # 9 investment (se omite si la propuesta económica va en archivo aparte)
-    if not d.get("no_inv"):
-      h += page(ic(I["inv"], "width:1.6in;right:0.7in;top:0.4in", "i3 r2") +
-              f'<div class="kick">09 · Investment (USD)</div><h2>{d["inv_h"]}</h2>' + opts(d["opts"]) +
-              f'<div class="gar" style="margin-top:16px"><img src="{P('tick')}"><div>{d["guarantee"]}</div></div>'
-              f'<p class="small" style="margin-top:9px">{d["inv_note"]}</p>', f)
-    # 10 compliance + next steps
-    rows = "".join(f'<div class="cl"><span>{r}</span><b>{s}</b></div>' for r, s in d["compliance"])
-    nxt = "".join(f'<div class="card" style="background:rgba(255,255,255,.14);box-shadow:none;color:#fff;padding:12px 16px;margin-bottom:10px"><div style="font:800 10pt ID">{i+1} · {t}</div><p style="color:rgba(255,255,255,.86);font-size:9.4pt">{p}</p></div>' for i, (t, p) in enumerate(d["next"]))
-    h += page(ic(I["close"], "width:1.5in;right:0.8in;top:0.5in", "i3 r2") +
-              spark("sh30", "#ffffff", "0.55in", "right:2.6in;top:0.7in;opacity:.8") + f'<div class="kick">{"09" if d.get("no_inv") else "10"} · Compliance and next steps</div><h2 style="color:#fff">{d["close_h"]}</h2>'
-              f'<div style="display:grid;grid-template-columns:1.25fr 1fr;gap:26px;align-items:start;max-width:9.2in"><div>{rows}</div><div>{nxt}</div></div>'
-              f'<p style="margin-top:16px;font-size:9.6pt;opacity:.92">Julio Briones · julio@twoandhuman.com · +54 381 509 8972 · twoandhuman.com</p>',
-              f, "pg grad")
-    h += "<script>var p=document.querySelectorAll('.pg');p.forEach(function(e,i){var n=e.querySelector('.pgn');if(n)n.textContent=(i+1)+' / '+p.length;});</script></body></html>"
-    open(os.path.join(d.get("out", HERE), d["slug"] + ".html"), "w").write(clean(h))
+    """Compatibilidad: mismo HTML que el build() original, generado por el motor."""
+    _E.render(_L.to_spec(d), d.get("out", HERE))
 
 # ---------- mockups ----------
 LAGUNA_CONCEPT = '''<div style="display:grid;grid-template-columns:1.35fr 1fr;gap:22px;align-items:start">

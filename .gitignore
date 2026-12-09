@@ -1,1 +1,6 @@
 __pycache__/
+
+# Salidas del motor de propuestas (se regeneran)
+propuestas/**/_qa/
+propuestas/_ejemplos/**/*.html
+propuestas/_ejemplos/**/*.pdf

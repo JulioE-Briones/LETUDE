@@ -1,0 +1,83 @@
+# Base de conocimiento de TWO&HUMAN para propuestas. Fuente única: no releer propuestas viejas para esto.
+# Regla: distinguir SIEMPRE (a) proyectos reales de clientes, (b) experiencia individual de los fundadores, (c) trabajo conceptual.
+# Actualizar acá (no en cada propuesta) cuando Julio confirme algo nuevo.
+
+contact: {name: Julio Briones, title: Co-founder, email: julio@twoandhuman.com, phone: "+54 381 509 8972", web: twoandhuman.com}
+
+company:
+  name: TWO&HUMAN
+  what_en: A marketing and software studio founded in 2026 in San Miguel de Tucumán, Argentina, working remotely in English and Spanish.
+  what_es: Estudio de marketing y software fundado en 2026 en San Miguel de Tucumán, Argentina; trabajo remoto en español e inglés.
+  founded: 2026
+  location: San Miguel de Tucumán, Argentina
+  timezone: "America/Argentina/Tucuman (UTC-3, sin horario de verano): +2 h vs US Eastern en invierno, +1 h en verano; +3 h vs Central; +4 h vs Mountain; +5 h vs Pacific; -3 h vs UK (GMT)"
+  ownership: Owned and run by its two co-founders (no confirmar porcentajes).
+  legal_name_tax_id: PENDIENTE de Julio (razón social, CUIT, domicilio legal y firmante). Nunca inventar.
+  languages: [English, Spanish]
+
+team:   # textos aprobados (usados en propuestas enviadas); el motor los toma por defecto
+  julio:
+    img: julio.jpg
+    role: Strategy and delivery lead
+    bio: Single point of contact. Leads strategy, content and delivery; coordinates deliverables, revisions and QA for international clients.
+    individual_experience: Has coordinated marketing deliverables, revisions and quality control for international B2B and B2C clients (experiencia individual, no de TWO&HUMAN).
+  mariam:
+    img: mariam.jpg
+    role: Co-founder · Software engineer
+    bio: Leads web development, integrations, accessibility, analytics and support.
+    note: Mujer cofundadora e ingeniera de software. NO afirmar "women-owned" ni "minority-owned" sin confirmación y certificación.
+
+services: [estrategia de marketing y marca, identidad visual y guías, sitios web WordPress y headless (Next.js), migración de contenidos y SEO, accesibilidad WCAG 2.1/2.2 AA, contenido y redes sociales, campañas y anuncios (Meta, Google), email y nurture, investigación con entrevistas, analítica GA4 y tableros, plantillas Word/PowerPoint/Canva]
+stack: [WordPress (bloques, patrones bloqueados, roles), Next.js + CMS headless, HubSpot (formularios y flujos), GA4 + Search Console, pruebas de accesibilidad (automáticas + teclado + lector de pantalla), Canva, Figma]
+
+experience:
+  client_projects: []        # NINGÚN proyecto de cliente verificable a la fecha. No citar clientes ni resultados.
+  founders_individual: ver team.*.individual_experience
+  concept_work: "Marcas conceptuales ficticias en propuestas/assets/brands (siempre rotuladas como ficticias) y conceptos preparados para cada propuesta."
+  references: none           # no hay referencias de clientes. Decirlo con honestidad cuando el pliego las pida, sin frases tipo "first client"/"new firm".
+
+portfolio:
+  brand_sets: {public: "sin Maison Céleste, Orilla ni Olas Vivas (organismos públicos, colegios, clínicas)", commercial: "todas"}
+  photos_team: propuestas/assets/img5/{julio,mariam}.jpg
+
+pricing:   # criterios; toda cifra final requiere OK de Julio
+  hourly_usd: 60
+  rule: "Precio fijo por fase/entregable = horas estimadas × USD 60; ofrecer opción base, recomendada y adicional. Si hay presupuesto publicado, apuntar a 70–90 % del tope con margen para licencias/terceros."
+  references_sent:   # cotizaciones ya enviadas o armadas (para coherencia, no como tarifa fija)
+    - {client: Laguna Beach, scope: rediseño web municipal, price: "USD 18,500 + care 300/650 por mes"}
+    - {client: Brazosport College, scope: identidad institucional + atletismo + 60 aniversario, price: "USD 16,800 (base 11,900; rollout 1,000/mes)"}
+    - {client: RTD Denver, scope: campaña de reputación 560 h, price: "USD 33,600 (60 USD/h)"}
+    - {client: HAC, scope: rediseño web con biblioteca, price: "USD 58,000 (rango publicado 50–75k)"}
+    - {client: CDCPDA, scope: rediseño/reconstrucción web, price: "USD 12,500 / 17,800"}
+    - {client: USP DPPC, scope: marca de certificación 5 fases + web, price: "CAD 26,100 (sin web 19,900)"}
+    - {client: UK Sport, scope: CMS headless + Next.js 4 años, price: "GBP 52,800 + 1,350/mes"}
+    - {client: SFCG ConnexUs, scope: relanzamiento + estrategia 2027, price: "USD 21,000 (estrategia 12,600)"}
+    - {client: IACET, scope: estrategia + web (2 fases), price: "USD 108,800 (106,000 combinado)"}
+
+terms:
+  payments: "Por hitos aprobados (30/40/30 o por fase); soporte mensual vencido"
+  validity_days: 90
+  currency: "USD por defecto; moneda local si el pliego lo exige"
+  tax_forms: "W-8BEN-E para EE. UU."
+  revisions: dos rondas por entregable
+  third_party: "Licencias, hosting, stock, impresión y pauta: a nombre del cliente, al costo, sin recargo"
+  out_of_scope: "cotizado por escrito antes de empezar"
+  ownership: "El cliente es dueño de todo al pago final; sin dependencia del proveedor"
+
+limitations:   # verificar contra cada pliego ANTES de diseñar (regla del CLAUDE.md)
+  - Sin referencias ni casos de clientes.
+  - Sin seguros contratados (se obtienen a la adjudicación si el pliego lo permite).
+  - Sin entidad, domicilio ni registro en EE. UU., Canadá, Reino Unido, UE ni portales locales (ChileCompra, SECOP, SCC Virginia, PlanetBids/DemandStar con dirección local).
+  - Sin certificaciones (ISO 27001, Cyber Essentials, minority/women-owned).
+  - Sin equipo audiovisual propio (cámaras de cine, drones) ni presencia física; solo remoto.
+  - Equipo de 2 personas: no tomar dos proyectos grandes en paralelo sin avisar.
+
+needs_authorization: [precios finales, firma o firma electrónica, afirmaciones de seguros, women/minority-owned, subcontratistas, viajes o presencia física, cualquier nombre de cliente o resultado, envío de cualquier mail o propuesta]
+
+forbidden_in_pdf: ["first client", "new firm", "nueva firma", "primeros clientes", "primer cliente", "Draft", "pending validation", "verify", "VERIFICAR", "[DATO]", "TBD", "TODO", "lorem", "to confirm"]
+
+snippets:   # textos estándar aprobados
+  qa_pay_us: ["Contracts, insurance and payments?", "Invoices in U.S. dollars, IRS Form W-8BEN-E as a foreign vendor, and certificates of insurance as required."]
+  qa_remote_us: ["Can a remote team keep your deadlines?", "Our working day overlaps US business hours. Weekly written status, a call at each milestone and live meetings in English."]
+  qa_lockin: ["Will we be locked in?", "No. Standard tools, everything in your accounts, and documentation any provider can follow."]
+  qa_evidence: ["What do we see before we commit?", "The concept in this proposal and an early prototype, approved before the build. Payments follow approved milestones."]

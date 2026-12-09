@@ -213,20 +213,14 @@ Embudo completo: `calendario-contenido` → contenido con palabra clave (`carrus
 
 Fuente de las skills de anuncios (licencia MIT): github.com/zubair-trabzada/ai-ads-claude. Índice original en `.claude/skills/INDICE-ads.md`. A las descripciones de estas skills se les añadieron frases de activación ("Use when…") para que se activen con pedidos naturales.
 
-## PDFs de propuestas (estilo aprobado)
+## Propuestas comerciales y licitaciones (motor aprobado)
 
-Todos los PDF de propuestas, sin excepción, se hacen con el estilo "pop" aprobado por Julio (referencia visual: `propuestas/lote5/v2/`, con íconos 3dicons): portada y cierre con degradado, íconos 3D, paleta viva por cliente, títulos con resaltador y poco texto por tarjeta.
-- CSS: `propuestas/assets/pop.css` (A4 apaisado) y además `propuestas/assets/pop-us.css` para licitaciones de EE. UU. (US Letter apaisado).
-- Íconos 3D: pack **3dicons** (licencia CC0, uso comercial libre) en `propuestas/assets/3dicons/<estilo>-<ángulo>/<nombre>.png`, con sombra incluida. Estilos: `color-dynamic` (por defecto), `color-front`, `color-iso`, `gradient-dynamic`, `gradient-front`, `clay-dynamic` y `premium-front` (negro y dorado, para marcas de lujo). En los generadores se usa `P("nombre")` o `P("estilo/nombre")`, y cada cliente puede fijar `icon_style`. Íconos de redes en `propuestas/assets/social/` (`s-*`), solo para indicar canales. No recortar imágenes a mano ni usar imágenes con marca de agua.
-- Texturas en `propuestas/assets/tex/` (concrete, paper, halftone-teal, halftone-orange, liquid-bw, liquid-purple, waves-pink); formas y destellos en `propuestas/assets/shapes/` (`sh00`–`sh35`, se colorean con `spark()` en `gen_us.py`) y cintas washi (`washi0`–`washi9`).
-- Generadores de referencia: `propuestas/latam/v2/gen.py` (propuestas comerciales), `propuestas/lote5/v2/gen_us.py` (licitaciones) y `propuestas/lote6/gen6.py` (licitaciones con propuesta técnica y económica en archivos separados, en A4 o US Letter).
-- Peso máximo por PDF: 25 MB. Para que sea liviano, usar degradados radiales en lugar de `filter: blur` y no usar `drop-shadow` (las sombras ya vienen en los PNG).
-- Los PDF van listos para el cliente: sin etiquetas de borrador ("Draft", "pending validation"), sin marcas "verify" y sin notas internas (dudas de elegibilidad, correos privados, "to confirm"). Los pendientes y riesgos se le cuentan a Julio en el mensaje, no en el PDF.
-- Página fija "Presencia de marca" (después de los bocetos): muestra las marcas conceptuales de `propuestas/assets/brands/` con la aclaración de que son marcas ficticias creadas por TWO&HUMAN, no clientes. Elegir 6 según el cliente; para organismos públicos, colegios o clínicas no usar Maison Céleste, Orilla ni Olas Vivas.
+Toda propuesta en PDF se hace con la skill `twoandhuman-proposal-engine` (estilo pop aprobado; referencias maestras: ConnexUs e IACET). Cada propuesta es un spec YAML en `propuestas/<slug>/proposal.yaml` y se genera con el motor: no escribir HTML, CSS ni generadores nuevos por cliente. Institucional, tarifas y limitaciones: `.claude/skills/twoandhuman-proposal-engine/kb/twoandhuman.yaml`.
 
-## Antes de armar cualquier propuesta (obligatorio)
+Obligatorio antes de diseñar:
+1. Leer todos los hilos de Gmail del lead (lo que pidió y lo que le prometimos) y el pliego, las adendas y las respuestas a consultas. Volcar lo relevante a `propuestas/<slug>/opportunity.yaml` con fuente y página, y trabajar desde esa ficha.
+2. Auditoría en internet solo de lo que cambia elegibilidad, estrategia, precio o cumplimiento; toda cifra con fuente y fecha.
+3. Triage (`opp.py triage`). Si hay un requisito que no cumplimos (elegibilidad, registros, experiencia mínima, presencia, seguros, certificaciones), avisar a Julio antes de diseñar.
+4. En la respuesta a Julio, decir qué se revisó y qué no, los riesgos y los pendientes. Los pendientes nunca van en el PDF.
 
-1. **Gmail de julio@twoandhuman.com:** buscar todos los hilos del lead (nombre, dominio, número de licitación y contactos) y leerlos completos: respuestas, criterios, lo que el cliente dijo que busca, preguntas y respuestas, adendas, adjuntos y rebotes. También lo que nosotros le prometimos en mensajes anteriores, porque la propuesta tiene que cumplirlo.
-2. **Auditoría en internet:** web (velocidad, medición, reserva o contacto), ficha de Google y reseñas, redes y su interacción, Biblioteca de anuncios de Meta, competidores y noticias recientes. Toda cifra va con fuente y fecha.
-3. **Matriz de criterios:** cada criterio o pedido del cliente tiene que aparecer respondido en la propuesta. Si hay un requisito que no cumplimos (elegibilidad, años de registro, experiencia mínima, presencia física, seguro), se avisa a Julio antes de diseñar.
-4. En la respuesta a Julio, decir qué se revisó y qué no se pudo revisar.
+PDF listo para el cliente: sin borradores, marcas de verificación ni notas internas; nada inventado (clientes, casos, referencias, seguros, cifras); peso máximo de 25 MB. La página de marcas conceptuales siempre las rotula como ficticias y, para organismos públicos, colegios o clínicas, usa `set: public`.

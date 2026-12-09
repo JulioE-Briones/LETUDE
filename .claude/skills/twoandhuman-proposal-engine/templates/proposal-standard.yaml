@@ -1,0 +1,83 @@
+# Modo Standard (predeterminado): 11 páginas, el orden aprobado de ConnexUs. Reemplazar cada TODO (el build falla si queda uno).
+# Límites orientativos (caracteres): títulos h ≤ 75 · sub de portada ≤ 230 · tarjetas: título ≤ 45, texto ≤ 230 · ver reference/components.md
+slug: TODO-cliente
+title: TODO Nombre corto — TWO&HUMAN × Cliente
+foot: TODO Cliente · Ref. de la licitación
+lang: en
+format: letter                  # letter | a4
+theme: {preset: teal-coral}     # navy-gold · teal-coral · green-orange · maroon-gold · navy-orange · blue-red · sunset · transit (o vars propias)
+limits: {max_pages: null, max_mb: 25}
+checks: {must_include: []}       # ej. el total y la fecha de cierre
+requirements: []                 # [{id: "4.2", text: "...", covered_by: id-de-página}]
+pages:
+  - type: cover
+    kick: Proposal · TODO RFP title
+    title: TODO Promesa corta. ==Remate resaltado.==
+    sub: TODO Qué entregamos y por qué importa, en una o dos frases.
+    for: TODO Cliente<br>Attn. TODO Nombre, cargo
+    date: TODO Mes Año
+    icons: [megaphone, chat-bubble, rocket]          # nombres de 3dicons/color-dynamic
+  - type: heard
+    kick: 01 · What we heard
+    h: TODO El problema, ==en una línea.==
+    stats: [[TODO, "dato con fuente"], [TODO, "dato"], [TODO, "dato"], [TODO, "fecha de cierre"]]
+    left: TODO Lo que pidieron (del pliego).
+    right: TODO Cómo se ve el éxito.
+    sources: "Sources: TODO pliego (fecha); web del cliente; ..."
+  - type: asks
+    kick: 02 · What the RFP really asks
+    h: TODO Lo que hay que ==hacer bien.==
+    items: [[TODO, TODO, "chip", false], [TODO, TODO, "chip", false], [TODO, TODO, "chip", false], [TODO, TODO, "chip", true]]
+    confirm: TODO qué se confirma al inicio · ... · ...
+  - type: steps
+    kick: 03 · Our solution
+    h: TODO Método, ==en cuatro pasos.==
+    items: [[zoom, Discover, TODO], [target, Frame, TODO], [rocket, Launch, TODO], [chart, Improve, TODO]]
+    chips: [TODO, TODO, TODO, TODO]
+  - type: concept
+    kick: 04 · Preliminary concept
+    h: TODO Título del concepto ==resaltado.==
+    grid: 1.35fr 1fr
+    cols:                          # bloques: browser · editor · phone · report · list · form · promo · badge
+      - - {kind: browser, url: TODO.org, brand: TODO, nav: [A, B, C], cta: TODO, eyebrow: TODO, headline: TODO, sub: TODO, cards: [[A, a], [B, b], [C, c]]}
+      - - {kind: promo, eyebrow: TODO, title: TODO, text: TODO}
+        - {kind: report, eyebrow: TODO, title: TODO, tiles: [["24", "posts"], ["3", "leads"], ["1", "campaign"], ["Next", "3 priorities"]], note: Illustrative figures}
+    note: Preliminary concept prepared for this proposal, not official TODO material.
+  - type: brands
+    kick: 05 · Brand presence
+    h: TODO Título ==resaltado.==
+    side: TODO Una frase que conecte las marcas conceptuales con este cliente.
+    set: public                    # public (organismos, colegios, clínicas) | commercial
+  - type: cards
+    kick: 06 · Scope and deliverables
+    h: TODO Alcance, ==en una línea.==
+    items: [[TODO, TODO, chip], [TODO, TODO, chip], [TODO, TODO, chip], [TODO, TODO, chip], [TODO, TODO, chip], [TODO, TODO, chip]]
+    note: TODO supuestos que cuidan el presupuesto.
+  - type: timeline
+    kick: 07 · Timeline and success measures
+    h: TODO Plazo, ==resaltado.==
+    phases: [[Weeks 1–3, TODO, [a, b, c]], [Weeks 4–6, TODO, [a, b, c]], [Weeks 7–10, TODO, [a, b, c]], [Weeks 11–12, TODO, [a, b, c]]]
+    note: TODO inicio, revisiones y diferencia horaria.
+    kpis: [TODO, TODO, TODO, TODO]
+  - type: team
+    kick: 08 · Team and the questions you should ask
+    h: Founder-led, ==and ready for hard questions.==
+    julio_role: TODO rol en este proyecto
+    julio_bio: TODO (o borrar para usar el de la base de conocimiento)
+    mariam_bio: TODO
+    qa: [[TODO pregunta, TODO respuesta], [TODO, TODO], [TODO, TODO], ["Contracts, insurance and payments?", "Invoices in U.S. dollars, IRS Form W-8BEN-E as a foreign vendor, and certificates of insurance as required."]]
+  - type: pricing
+    id: pricing
+    kick: 09 · Investment (USD)
+    h: TODO Título de inversión ==resaltado.==
+    options:
+      - {name: TODO Base, price: "$0", unit: fixed, sub: TODO, items: [a, b, c]}
+      - {name: TODO Recomendada, price: "$0", unit: fixed, sub: TODO, items: [a, b, c, d], recommended: true}
+      - {name: Extra work, price: "$60", unit: /hour, sub: only on request, items: [Quoted in writing first, Same team and standards]}
+    guarantee: "<b>TODO guarantee.</b> TODO"
+    note: TODO desglose de la opción recomendada que sume el total · pagos · validez 90 días.
+  - type: close
+    kick: 10 · Compliance and next steps
+    h: TODO Cierre ==resaltado.==
+    rows: [[TODO requisito, "Yes"], [TODO, "Yes"], [TODO, "Yes"], [TODO, "Yes"]]
+    next: [[Submission, TODO canal y fecha], [Interview, TODO], [Kickoff, TODO]]

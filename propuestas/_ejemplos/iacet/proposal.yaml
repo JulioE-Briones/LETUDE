@@ -1,0 +1,99 @@
+# Ejemplo de referencia (modo Strategic, orden de la Sección 9 de un RFP). Contenido real de IACET, versión reducida.
+slug: iacet-ejemplo
+title: Professional Credit, Clearly Told — TWO&HUMAN × IACET
+foot: IACET · RFP IACET-2026-MKT-01
+lang: en
+format: letter
+theme: {preset: navy-gold}
+table_css: ".ft2 td{padding:6px 12px;font-size:9.2pt}.ft2 td small{font-size:7.8pt}"
+limits: {max_pages: 25, max_mb: 20}
+checks: {must_include: ["$108,800"]}
+requirements:
+  - {id: "9.1", text: Cover letter, covered_by: letter}
+  - {id: "9.7", text: Pricing by phase and deliverable area, covered_by: pricing}
+pages:
+  - type: cover
+    kick: Proposal · RFP IACET-2026-MKT-01 · Phase 1 and Phase 2
+    title: Fifty years of quality. ==Now make it easy to choose.==
+    title_w: 6.4in
+    sub: A research-based marketing strategy and brand foundation, then a website your staff can run on their own.
+    for: International Accreditors for Continuing Education and Training (IACET)<br>Attn. Randy Bowman, President &amp; CEO
+    date: December 2026
+    icons: [medal, null, computer]
+  - type: letter
+    id: letter
+    kick: 1 · Cover letter
+    h: Bidding on ==Phase 1 and Phase 2.==
+    salutation: Dear Mr. Bowman and the IACET team,
+    paragraphs:
+      - TWO&amp;HUMAN is pleased to submit this proposal for RFP IACET-2026-MKT-01. **We are bidding on both phases**, priced separately so IACET can award them together or apart.
+      - Our proposal starts where your RFP does, the gap between the 800+ organizations that registered for the 2025 introduction webinar and the roughly 150 that bought the standard and application.
+      - "Primary contact: **Julio Briones**, Co-founder · julio@twoandhuman.com · +54 381 509 8972."
+    esign: true
+  - type: concept
+    kick: 4 · Work sample · preliminary concept
+    h: A training provider's first visit, ==to a Discovery Session.==
+    grid: 1.35fr 1fr
+    cols:
+      - - kind: browser
+          url: iacet.org · for training providers
+          brand: IACET
+          nav: [Accreditation, Aligned Learning, Find providers, About]
+          cta: Talk to us
+          eyebrow: FOR TRAINING PROVIDERS
+          headline: Show that your training works.<br>Every course, every time.
+          sub: Accreditation looks at the system behind your learning, not one course at a time.
+          cards: [["1 · Is it for us?", "A 3-minute self-check"], ["2 · See the path", "Steps, time and cost"], ["3 · Talk to us", "Book a Discovery Session"]]
+      - - kind: promo
+          eyebrow: SELF-CHECK · RESULT
+          title: You look ready to start.
+          progress: 78
+          cta: Book
+          cta_text: "Next: a 35-minute Discovery Session"
+        - kind: promo
+          alt: true
+          eyebrow: NOT READY YET?
+          title: Align with the Standard first.
+          text: Aligned Learning courses and contract training help you build the system before you apply.
+    note: Preliminary concept prepared for this proposal, the journey reviewers asked to see in Q29. Not an official IACET design.
+  - type: price_table
+    id: pricing
+    kick: 7 · Pricing (USD)
+    h: $108,800 for both phases, ==by deliverable area.==
+    tables:
+      - head: [Phase 1 · fixed, USD]
+        total_label: Phase 1 total
+        total: 54800
+        rows:
+          - ["4.1 Discovery and research", "Workshops, 24 interviews with incentives, AI visibility baseline", 12800]
+          - ["4.2 Audience prioritization", "Segmentation, scoring model, defended recommendation", 7600]
+          - ["4.3 Messaging by audience", "Positioning, messaging architecture, CEU framing", 6400]
+          - ["4.4 Brand identity, refinement", "Guide assessment, accessible guidelines", 8200]
+          - ["4.5 Products, industries, geographies", "Opportunity assessment, Aligned Learning route", 5600]
+          - ["4.6 Strategy, roadmap and KPIs", "Channel roadmap, KPI framework, Phase 2 brief", 6800]
+          - ["4.7 Activation and enablement", "Templates, follow-up path design, training", 7400]
+      - head: [Phase 2 · fixed, USD]
+        total_label: Phase 2 total
+        total: 54000
+        rows:
+          - ["Journeys, UX and design system", "Audience journeys, wireframes, design system", 9800]
+          - ["CMS build", "WordPress, roles and patterns, search and FAQ", 14200]
+          - ["Accessibility", "WCAG 2.1 AA in design and testing, report", 3600]
+          - ["AMS and HubSpot integration", "Read-only AMS feeds, native HubSpot forms", 5400]
+          - ["Content migration and archive", "Inventory, core pages, searchable archive", 6200]
+          - ["SEO, redirects and AI discoverability", "Redirect map, structured data, monitoring", 3800]
+          - ["Analytics and integrations audit", "GA4 dashboard; rebuild, replace or retire", 3600]
+          - ["Training, documentation and launch", "Governance model, editor training", 3200]
+          - ["First-year support and maintenance", "12 months after launch", 4200]
+  - type: matrix
+    kick: Section 9 · compliance matrix
+    h: Every item IACET asked for, ==and where it is.==
+    columns: [Requirement, Where, Status]
+    rows:
+      - ["9.1 Cover letter, phases bid", "Page {{page:letter}}", Included]
+      - ["9.7 Pricing by phase and deliverable area", "Page {{page:pricing}}", Included]
+      - ["9.10 References", "Page {{page:letter}}", Alternatives per Q3]
+  - type: close
+    kick: Section 9 checklist
+    h: Ready for IACET's ==next fifty years.==
+    rows: [["1 · Cover letter, both phases", Included], ["7 · Pricing by phase and area", Included], ["11 · Exceptions", None]]

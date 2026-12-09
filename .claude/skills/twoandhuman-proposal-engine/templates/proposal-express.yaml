@@ -1,0 +1,19 @@
+# Modo Express: 6–7 páginas para propuestas directas o convocatorias simples. Sin mockups nuevos salvo que sumen.
+slug: TODO-cliente
+title: TODO — TWO&HUMAN × Cliente
+foot: TODO Cliente · Propuesta
+lang: es                         # es | en
+format: a4
+theme: {preset: sunset}
+pages:
+  - {type: cover, kick: Propuesta · TODO, title: "TODO ==resaltado.==", sub: TODO, for: TODO, date: TODO, icons: [rocket, chat-bubble, megaphone]}
+  - {type: heard, kick: 01 · Diagnóstico, h: "TODO ==resaltado.==", stats: [[TODO, TODO], [TODO, TODO], [TODO, TODO], [TODO, TODO]], left: TODO, right: TODO, sources: "Fuentes: TODO"}
+  - {type: steps, kick: 02 · Qué hacemos, h: "TODO ==resaltado.==", items: [[zoom, TODO, TODO], [paint-kit, TODO, TODO], [rocket, TODO, TODO], [chart, TODO, TODO]], chips: [TODO, TODO]}
+  - {type: brands, kick: 03 · Presencia de marca, h: "TODO ==resaltado.==", side: TODO, set: commercial}
+  - {type: timeline, kick: 04 · Plan, h: "TODO ==resaltado.==", phases: [[Semana 1, TODO, [a, b]], [Semanas 2–3, TODO, [a, b]], [Mes 2, TODO, [a, b]]], kpis: [TODO, TODO]}
+  - type: pricing
+    kick: 05 · Inversión
+    h: "TODO ==resaltado.=="
+    options: [{name: TODO, price: "$0", unit: /mes, sub: TODO, items: [a, b]}, {name: TODO, price: "$0", unit: /mes, sub: TODO, items: [a, b, c], recommended: true}, {name: TODO, price: "$0", unit: /mes, sub: TODO, items: [a, b]}]
+    note: TODO condiciones
+  - {type: close, kick: 06 · Próximos pasos, h: "TODO ==resaltado.==", rows: [[TODO, Sí], [TODO, Sí]], next: [[TODO, TODO], [TODO, TODO]]}
