@@ -1,22 +1,57 @@
 id: central-montana
 client: Central Montana Tourism
-title: Consolidated RFP — Lot 4 website
-status: triaged
+title: Consolidated RFP — Lot 4 Website Design, Development, and Support
+status: proposal_ready
 mode: standard
 deadline: 2026-12-23 15:00 America/Denver
+submission: "Un solo PDF por mail a Avery@CentralMontana.com (preferido); confirman recepción por mail. Alternativa: 15 Overlook Drive, Great Falls, MT 59405 (RFP VII)."
+contact: {name: Avery Hughes, title: Tourism Director, email: Avery@CentralMontana.com, phone: "406-761-5036"}
 sources:
-- doc: Brief 'Propuestas que faltan armar' 09/12
-  where: p.8–9
-  read: '2026-12-09'
+- doc: Consolidated RFP (16/11/2026), descargado de partners.centralmontana.com
+  file: scratchpad/dl-cmt/cmt-rfp.pdf
+  read: '2026-12-10'
+- doc: Answers to Written Questions (04/12/2026), 149+ preguntas
+  file: scratchpad/dl-cmt/cmt-qa.pdf
+  read: '2026-12-10'
+- doc: FY27 Marketing Plan (constantcontact)
+  file: scratchpad/dl-cmt/cmt-fy27-plan.pdf
+  read: '2026-12-10'
+- doc: "Gmail: hilo 1a1cfe0a6064ec1c (consulta de Julio 12/11 sobre equipo fuera de EE. UU., sin respuesta directa; respondida en Q&A 9–20) y 1a24304ba94f24e8 (aviso de respuestas 04/12)"
 budget:
-  usd: 31000
+  usd: 31150
   currency: USD
-  amount: histórico anual USD 31.150
+  amount: "Histórico anual USD 31.150 para el Lote 4; cubre build y cada año de soporte (Q&A 111–123). Año 1 puede separar build de soporte (Q&A 94, 123)."
+facts:
+  - "Formato: checklist de la Sección IV como primera página, en lugar de carta (RFP IV, VII.1). Orden VII: 1 checklist, 2 Who we are, 3 What we would bring, 4 How we operate, 5 What we charge, 6 Exceptions."
+  - "Evaluación Lote 4: Who we are 35 %, What we would bring 25 %, How we operate 20 %, What we charge 20 % (RFP IX)."
+  - "Sin designs ni conceptos: 'We are requesting estimates, not creative proposals' (RFP V, Sample Project 4; VII.3)."
+  - "Sitio actual: custom del proveedor actual; el staff no puede editar sin desarrollador; objetivo: plataforma más simple para que el presupuesto rinda; no es un refresh visual (Q&A 79, 85, 86, 147)."
+  - "Partners.CentralMontana.com (WordPress) entra en el Lote 4: hosting y soporte mínimo. learn.centralmontana.com fuera (Q&A 82, 86)."
+  - "Hosting a criterio del proponente; retainer con hosting o pass-through, si está claro (Q&A 89–93). Precio de renovación igual salvo acuerdo; terceros pueden cambiar en la renovación si se aclara (Q&A 94–95)."
+  - "Lanzamiento dentro de 12 meses desde la adjudicación (Q&A 106–110). Adjudicación 15/01/2027; entrevistas por video la semana del 04/01 (RFP VIII, Q&A 17, 20)."
+  - "Sin restricción por ubicación; empresas fuera de EE. UU. pueden presentarse si cumplen el contrato modelo, ley y fuero de Montana y seguros (Q&A 9–20, 112)."
+  - "Seguros: GL y PL 'commercially reasonable', sin mínimos, prueba a pedido; nada se pide con la propuesta (contrato ítem 12; Q&A 21–24)."
+  - "Referencias: 3 en total, de sitios web; sirven sitios consumer-facing comparables; incluir organización y proyecto (Q&A 140–142)."
+  - "GEO/SEO: aparecer en respuestas de IA y llevar visitas a listados de socios; éxito = más visitas a la región; reporte mensual con dashboard interactivo (Q&A 137–139, 144)."
+  - "Integraciones, listados y eventos: a definir tras la adjudicación; declarar supuestos (Q&A 96–105). Copy, fotos y videos los provee CMT (Q&A 126, 129)."
+  - "Privacidad: política conforme a normas estatales, federales e internacionales; opt-in confirmado para emails (Q&A 134, 148). WCAG 2.1 AA, sin auditoría previa (Q&A 133–136)."
+  - "Contrato: 1 año + hasta 6 renovaciones automáticas; Lote 4 facturas mensuales; aviso al 75 % del presupuesto; cambios por Change Order; rescisión con 30 días; ley y fuero de Montana (Cascade County) (RFP X–XII)."
+  - "Plan FY27: el sitio actual requiere ~14 h/mes de mantenimiento; landing pages del Travel Planner y blogs de invitados previstos (FY27 p. 9). Visitas −28 % en 3T 2025 (2,6 M); gasto −31 % en 2024 (FY27 p. 3)."
+pricing_proposed:
+  build_one_time: "USD 19.200 = 320 h × 60 (4 fases aprobadas)"
+  care_monthly: "USD 640 (hosting y licencias 100 + seguridad 3 h + soporte 4 h + reporte/GEO 2 h); USD 7.680/año"
+  year_1: "USD 26.880 (USD 4.270 por debajo del histórico)"
+  years_2_7: "USD 7.680/año fijo; terceros pueden cambiar en la renovación con 60 días de aviso"
+  sample_project_4: "USD 930 = 15,5 h; 7 días hábiles"
 pending_for_julio:
-- Abrir 'Answers to Written Questions' (aviso 04/12)
+  - "Razón social, domicilio completo y firma del checklist (página 1): el PDF dice TWO&HUMAN, San Miguel de Tucumán y firma electrónica de Julio."
+  - "Exceptions = None implica aceptar el ítem 12 (seguro GL + PL durante el contrato, sin mínimos) y ley/fuero de Montana."
+  - "Sin 3 referencias ni links a sitios de clientes: se declara con honestidad (Who we are = 35 %)."
+  - "Compromiso de respuesta a incidentes de seguridad: 2 h, todos los días."
+  - "Precios: año 1 USD 26.880; renovación USD 7.680/año; tarifa USD 60/h."
 triage:
   scores:
-    eligibility: 2
+    eligibility: 3
     service_fit: 3
     budget_value: 2
     experience_gap: 1
@@ -27,12 +62,13 @@ triage:
     time: 3
   blockers: []
   result:
-    score: 17/27
+    score: 18/27
     priority: Media
     mode_suggested: standard
     blockers: []
     missing: []
     deadline_tucuman: Wed 23/12 19:00
-    days_left: 14.3
+    days_left: 13.3
 log:
 - 2026-12-09 · ficha y triage desde el brief y el pliego (lote de 12)
+- 2026-12-10 · RFP, Q&A y plan FY27 leídos; elegibilidad confirmada en Q&A 9–20 (3); propuesta Lote 4 armada (13 págs.)
