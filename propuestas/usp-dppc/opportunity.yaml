@@ -2,6 +2,7 @@ id: usp-dppc
 client: Utility Safety Partners — DPPC
 title: DPPC Brand Development RFP + Addendum 25/11
 status: ready
+mode: standard
 deadline: 2026-12-11 23:59 America/Edmonton
 submit:
   channel: email
@@ -15,8 +16,16 @@ sources:
 - doc: propuestas/lote10/TWO_HUMAN_USP_DPPC_Brand_Development_Revised_CAD.pdf
   where: commit 98f806e 01/12
   notes: 5 fases, CAD 26.100 (sin web 19.900)
+- doc: RFP, Addendum 1 y versión revisada (textos en scratchpad/txt/usp-rfp.txt, usp-add.txt, usp-rev.txt)
+  where: "RFP §5 (desglose, terceros, viajes, impuestos, hitos), §6 (firma, subcontratistas), §8 (equipo con dedicación, referencias, perfil)"
+  read: '2026-12-10'
+- doc: Brief 'Licitaciones pendientes y nuevas' 10/12, ficha 03 (REHACER)
+  read: '2026-12-10'
+pdf: propuestas/usp-dppc/TWO_HUMAN_USP_DPPC_Brand_Development_Updated_Proposal_Addendum1.pdf
 pending_for_julio:
-- OK para reenviar la versión revisada (no se reenvió)
+- OK para enviar la versión actualizada (12 págs.) a los dos mails, antes del vie 11/12 23:59 hora de Alberta (sáb 12/12 02:59 Tucumán).
+- "Impuestos: el PDF dice que los precios excluyen GST y que se suma solo si TWO&HUMAN debe cobrarlo. Confirmar."
+- "Firma electrónica de Julio en el cierre y referencias: 'Not yet for comparable work'."
 triage:
   scores:
     eligibility: 3
@@ -39,3 +48,4 @@ triage:
     days_left: 2.6
 log:
 - 2026-12-09 · ficha y triage desde el brief y el pliego (lote de 12)
+- 2026-12-10 · rehecha con el motor (spec propuestas/usp-dppc/proposal.yaml, 12 págs.): firma, viajes CAD 0, impuestos, dedicación del equipo, referencias, perfil de la empresa y detalle por fase; QA sin alertas.

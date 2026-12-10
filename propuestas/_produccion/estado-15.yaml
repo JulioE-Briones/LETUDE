@@ -1,0 +1,20 @@
+# Estado de las 15 fichas del brief "Licitaciones pendientes y nuevas" del 10/12/2026 (ZIP licitaciones-pendientes-2026-12-10).
+# Retomar con "Seguí con el próximo lote". Fichas: propuestas/<slug>/opportunity.yaml. Horas en Tucumán (UTC-3).
+lote_A:   # 10/12 · terminado: 3 PDF
+  - {n: "03", slug: usp-dppc, estado: lista, pdf: propuestas/usp-dppc/TWO_HUMAN_USP_DPPC_Brand_Development_Updated_Proposal_Addendum1.pdf, nota: "rehecha con el motor, 12 págs.; CAD 26.100 (19.900 sin web)", cierre: "sáb 12/12 02:59"}
+  - {n: "05", slug: chandler-az, estado: lista, pdf: "propuestas/chandler-az/ED7-918-5161_TWO_HUMAN_Proposal.pdf + ED7-918-5161_TWO_HUMAN_Proposer_Information_and_Offer_Section.pdf (formulario a completar y firmar por Julio)", nota: "opción 1; construcción USD 86.700; soporte USD 14.880/año; seguros Exhibit C a decidir", cierre: "mar 15/12 20:00"}
+  - {n: "08", slug: masigualdad-peru, estado: lista, pdf: propuestas/masigualdad-peru/TWO_HUMAN_Propuesta_Plataforma_Web_Kit_Notarial_Si_Acepto_Peru.pdf, nota: "en español; USD 4,800; piden 2 años de experiencia (declarado con franqueza)", cierre: "vie 18/12 (enviar el 17/12)"}
+proximo_lote:   # por cierre y viabilidad; leer pliego y Gmail antes de diseñar
+  - {n: "09", slug: tcca-pa, estado: por_armar, nota: "máx. 15 págs.; 3 ejemplos y 3 referencias; asunto exacto 'TCCA 2027 Communications RFP'", cierre: "vie 18/12 (enviar el 17/12)"}
+  - {n: "12", slug: lund-vt, estado: por_armar, nota: "USD 20.000; 3 sitios y 3 referencias puntúan 25% y 10%", cierre: "lun 4/1 14:00"}
+  - {n: "13", slug: granville-web, estado: por_verificar, nota: "exige sitios lanzados de destinos o gobiernos locales; W-9, E-Verify, certificaciones de NC: ver si es excluyente", cierre: "vie 8/1"}
+  - {n: "11", slug: rcaw-wfacsa, estado: por_verificar, nota: "3 años de campañas estatales, 2 CFR, SAM/UEI: leer el RFP para ver si son mínimos", cierre: "jue 31/12"}
+bloqueadas:   # registradas; no se arman salvo decisión de Julio
+  - {n: "01", slug: serc-winnipeg, motivo: "3 referencias web obligatorias", cierre: "vie 11/12 19:00"}
+  - {n: "02", slug: fvrd, motivo: "carta de WorkSafeBC, seguro, Schedule B con 3 proyectos y referencias, muestras", cierre: "vie 11/12 21:00"}
+  - {n: "04", slug: uct-nmspg, motivo: "10 años, NQF 8, 3 referencias, SARS PIN, B-BBEE", cierre: "sáb 12/12 07:00"}
+  - {n: "06", slug: maof, motivo: "falta el RFQ (PlanetBids): Julio crea la cuenta o autoriza pedírselo a Melissa Keeney", cierre: "jue 17/12 21:00"}
+  - {n: "07", slug: belfast-t2762, motivo: "solo por portal con registro; ITT sin leer", cierre: "18/12"}
+  - {n: "10", slug: build-canada-homes, motivo: "referencias pass/fail, seguros CAD 2M/5M, persona bilingüe, 3 casos"}
+  - {n: "14", slug: granville-marca, motivo: "falta el pliego"}
+  - {n: "15", slug: creative-access-dcc, motivo: "falta el ITT; formulario tfaforms que completa Julio"}

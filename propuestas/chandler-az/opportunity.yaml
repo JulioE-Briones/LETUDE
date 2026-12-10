@@ -1,0 +1,136 @@
+id: chandler-az
+client: City of Chandler, Arizona (EE. UU.) — Economic Development Division (incluye Visit Chandler)
+title: Economic Development and Tourism Website Redesign, Support and Maintenance
+ref: RFP ED7-918-5161
+status: ready
+mode: strategic
+deadline: 2026-12-15 16:00 America/Phoenix
+submit:
+  channel: email
+  to: christina.pryor@chandleraz.gov (Christina Pryor, CPPO, Procurement and Supply Senior Manager, 480-782-2403)
+  subject: Economic Development and Tourism Website Redesign, Support and Maintenance – ED7-918-5161 – TWO&HUMAN
+  format: PDF nombrados con número de RFP y oferente; mail + adjuntos ≤ 50 MB; un solo mail preferido (p. 6). No por Arizona Procurement Portal (p. 1).
+  notes: 'Orden exigido (p. 6): 1) Proposer Information and Offer Section firmada (p. 7), 2) respuestas a criterios + Fee Proposal Page en el formato del pliego, 3) excepciones, 4) divulgación
+    de inhabilitaciones.'
+sources:
+- doc: RFP ED7-918-5161 (45 págs., emitido 29/10/2026)
+  where: ZIP 10/12 · 05-Chandler-ED7-918-5161/chandler-5161-RFP-Final.pdf (mismo archivo que adjuntó Purchasing el 9/11)
+  read: '2026-12-10'
+  notes: 'leído completo: instrucciones pp. 1-6, formulario p. 7, alcance pp. 8-16, evaluación p. 17, Fee Proposal Page p. 18, contrato pp. 20-34, Exhibit C seguros pp. 35-38, Exhibit
+    D accesibilidad pp. 39-45'
+- doc: Gmail hilo 1a1b0f03511bbdf3
+  where: Gmail
+  read: '2026-12-10'
+  notes: '6/11 Julio pregunta si la conferencia del 10/11 es remota; 9/11 Purchasing: ''All information can be found in the attached solicitation'' + pliego + invitación a registrarse
+    en app.az.gov para adendas. Sin más mails.'
+- doc: Brief TWO-HUMAN-Licitaciones-pendientes-y-nuevas-2026-12-10.pdf, ficha 05
+  where: ZIP 10/12
+  read: '2026-12-10'
+budget:
+  amount: Tope objetivo USD 100.000 para el rediseño (p. 16)
+  currency: USD
+  usd: 100000
+  notes: 'Soporte anual aparte: hosting, licencias, mantenimiento y soporte del año 1 + renovación hasta 4 años (p. 12, alcance 13).'
+eligibility:
+  foreign_ok: null
+  evidence: El pliego no restringe por país; Purchasing respondió con el pliego sin objeciones (9/11).
+  blockers: []
+format_limits:
+  max_pages: null
+  max_mb: 50
+  language: en
+  order: Formulario firmado → criterios → Fee Proposal Page → excepciones → divulgación
+  forms:
+  - Proposer Information and Offer Section (p. 7, firmada)
+  - Fee Proposal Page (p. 18, opción elegida + tarifas por rol)
+mandatory:
+- id: PC1
+  text: Proposer Information and Offer Section completa y firmada
+  source: p. 6-7
+  status: gap
+  page: archivo aparte que completa y firma Julio (EIN, dirección, tipo de empresa, pagos)
+- id: PC2
+  text: Respuestas a criterios de evaluación
+  source: p. 17
+  status: ok
+  page: págs. 4-17 del PDF
+- id: PC2b
+  text: Fee Proposal Page en el formato del pliego
+  source: p. 18
+  status: ok
+  page: fees + support
+- id: PC3
+  text: Excepciones al contrato identificadas
+  source: p. 6
+  status: ok
+  page: close (None — ver seguros)
+- id: PC4
+  text: Divulgación de inhabilitación o suspensión
+  source: p. 6
+  status: ok
+  page: close
+evaluation:
+- criterion: Qualifications and Experience (historia, CV, 3 referencias, muestras, casos)
+  weight: 40%
+- criterion: Method of Approach (11 puntos)
+  weight: 40%
+- criterion: Fee Proposal
+  weight: 20%
+key_facts:
+- 'VisitChandler.com: casi 600.000 sesiones en CY2025, 70% móvil; listados en Granicus/Simpleview CRM compartido con el CMS actual (p. 8).'
+- 'Desarrollo Económico: hoy 8 páginas en chandleraz.gov/business/economic-development, tres niveles de profundidad; quieren sitio y dominio propios (p. 9).'
+- La división prefiere plataforma CMS compartida para dos sitios distintos (p. 8).
+- Selección en primavera 2027, salida al aire a fines de otoño 2027 (p. 16).
+- 'Validación de accesibilidad por un tercero antes del lanzamiento (alcance 10 y 16). Exhibit D: ACR/VPAT WCAG 2.2 AA, pruebas con NVDA, VoiceOver, Dragon, zoom 400%; remediación 5/15/30
+  días hábiles; experiencia demostrada por testers con discapacidad o certificaciones (Trusted Tester / IAAP CPWA) (pp. 39-43).'
+- 'Contrato: 1 año + 4 renovaciones (p. 21); precios firmes el plazo inicial (4.4); validez de oferta 120 días (p. 3, inst. 16); garantía de un año (5.44); datos confidenciales de la
+  ciudad (5.26).'
+- 'Certificaciones de Arizona en el contrato: no boicot a Israel (5.19), E-Verify / A.R.S. 23-214 (5.20), sin trabajo forzado uigur (5.22). Lawful presence solo para personas físicas
+  (5.21).'
+- 'Exhibit C (al firmar): CGL ocurrencia USD 2M/4M, auto USD 1M, WC + employer''s liability USD 1M, Tech E&O con seguridad de red y privacidad USD 3M; aseguradora autorizada en Arizona,
+  A.M. Best A-7 o mejor; Exhibit D 7.3: E&O USD 3M con la ciudad como asegurado adicional.'
+differentiators:
+- 'Recomendación clara de la opción 1 (WordPress multisite): sin licencias ni dependencia, la ciudad es dueña del código.'
+- Conceptos de los dos sitios en la propuesta; SLA concreto alineado al Exhibit D; IA como opciones con precio y gobernanza.
+risks:
+- '40 puntos de calificaciones con historia < 1 año, sin referencias, muestras de clientes ni casos: puntaje bajo en ese bloque.'
+- 'Seguros del Exhibit C (EE. UU., aseguradora autorizada en AZ): hoy no los tenemos; sin ellos no hay contrato.'
+- 'Adendas: no estamos registrados en app.az.gov; en Gmail no llegó ninguna.'
+- 'Validación de accesibilidad por tercero certificado: costo estimado por nosotros (USD 6.000 + 4.500), sin cotización.'
+pending_for_julio:
+- 'OK para enviar y precios: construcción USD 86.700 (1.270 h × 60 + validación externa de accesibilidad 10.500); soporte USD 14.880/año los dos sitios (años 1 a 4: 59.520); opciones
+  de IA y calculadoras aparte.'
+- 'Seguros del Exhibit C y del Exhibit D 7.3 (CGL 2M/4M, auto 1M, WC, Tech E&O 3M) al firmar. El PDF dice ''Exceptions: None''. Si no podemos obtenerlos, hay que cambiar esa fila por
+  una excepción antes de enviar.'
+- 'Completar y firmar la Proposer Information and Offer Section (p. 7 del pliego, archivo aparte): tipo de empresa, EIN o identificación fiscal, dirección, TPT, tarjeta, ACH, condiciones
+  de pago, adendas. Va primero en el envío.'
+- Revisar adendas en app.az.gov antes de enviar (el PDF dice 'None received as of December 10, 2026').
+- 'Proveedor de hosting administrado y auditor de accesibilidad certificado: elegirlos y aprobarlos con la ciudad; la propuesta no los nombra.'
+- Firma electrónica en la última página.
+triage:
+  scores:
+    eligibility: 2
+    service_fit: 3
+    budget_value: 3
+    experience_gap: 0
+    capacity: 1
+    evaluation_fit: 1
+    competitiveness: 0
+    contract_risk: 1
+    time: 2
+  blockers: []
+  result:
+    score: 13/27
+    priority: Baja
+    mode_suggested: standard
+    blockers: []
+    missing: []
+    deadline_tucuman: Tue 15/12 20:00
+    days_left: 5.1
+pricing:
+  basis: USD 60/h para todos los roles; 1.270 h de construcción (Julio 470, Mariam 800); validación externa de accesibilidad incluida
+  hours: 1270
+  total: 86700
+  approved_by_julio: false
+log:
+- 2026-12-10 · pliego completo y Gmail leídos; ficha, triage y propuesta (opción 1, plataforma compartida) armados con el motor.
