@@ -20,3 +20,10 @@ bloqueadas:   # registradas; no se arman salvo decisión de Julio
   - {n: "10", slug: build-canada-homes, motivo: "referencias pass/fail, seguros CAD 2M/5M, persona bilingüe, 3 casos"}
   - {n: "14", slug: granville-marca, motivo: "falta el pliego"}
   - {n: "15", slug: creative-access-dcc, motivo: "falta el ITT; formulario tfaforms que completa Julio"}
+novedades_11_12:   # revisión de Gmail al pedir "las que faltan"
+  - {slug: maof, nota: "sin RFQ; borrador a Melissa Keeney creado en el hilo 1a246462e966a6dd, sin enviar. Riesgo a confirmar con el RFQ: seguro profesional USD 1M"}
+  - {slug: pura-pueblo, nota: "Pueblo URA retiró el RFP de sitio web (aviso del 10/12): no se adjudica"}
+  - {slug: room-to-read-india, nota: "RFP PR_CO_S_2026_198: solo firmas registradas en India (respuesta del 11/12); descartada"}
+  - {slug: granville-marca, nota: "falta el PDF: Julio lo baja en el navegador desde granvillecounty.org/Bids.aspx?BidID=22"}
+  - {slug: creative-access-dcc, nota: "falta el ITT: Julio completa el formulario tfaforms"}
+  - {slug: belfast-t2762, nota: "falta registrarse en el portal para ver el ITT"}
