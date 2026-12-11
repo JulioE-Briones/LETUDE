@@ -2,7 +2,7 @@ id: chandler-az
 client: City of Chandler, Arizona (EE. UU.) — Economic Development Division (incluye Visit Chandler)
 title: Economic Development and Tourism Website Redesign, Support and Maintenance
 ref: RFP ED7-918-5161
-status: sent
+status: ready
 mode: strategic
 deadline: 2026-12-15 16:00 America/Phoenix
 submit:
@@ -135,3 +135,4 @@ pricing:
 log:
 - 2026-12-10 · pliego completo y Gmail leídos; ficha, triage y propuesta (opción 1, plataforma compartida) armados con el motor.
 - 2026-12-11 · Julio confirmó que la envió.
+- 2026-12-11 · Corrección: Gmail no muestra el envío; vuelve a 'ready'. Borrador con el PDF creado en Gmail, sin enviar.

@@ -2,7 +2,7 @@ id: masigualdad-peru
 client: Más Igualdad Perú — iniciativa Sí Acepto Perú (Lima)
 title: Diseño, desarrollo e implementación de plataforma web para el Kit Notarial de Sí Acepto Perú
 ref: TdR (convocatoria 27/11 al 18/12/2026)
-status: sent
+status: ready
 mode: express
 deadline: 2026-12-18 23:59 America/Lima
 submit:
@@ -100,3 +100,4 @@ log:
 - '2026-12-10 · TdR y Gmail leídos; propuesta en español armada con el motor (8 págs.). El control del motor toma la palabra ''todo'' como TODO: se reescribió ''a todo costo'' como ''con
   todos los costos incluidos''.'
 - 2026-12-11 · Julio confirmó que la envió.
+- 2026-12-11 · Corrección: Gmail no muestra el envío; vuelve a 'ready'. Borrador con el PDF creado en Gmail, sin enviar.

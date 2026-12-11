@@ -1,12 +1,12 @@
 # Estado de las 15 fichas del brief "Licitaciones pendientes y nuevas" del 10/12/2026 (ZIP licitaciones-pendientes-2026-12-10).
 # Retomar con "Seguí con el próximo lote". Fichas: propuestas/<slug>/opportunity.yaml. Horas en Tucumán (UTC-3).
-lote_A:   # 10/12 · enviado por Julio el 11/12
-  - {n: "03", slug: usp-dppc, estado: enviada, pdf: propuestas/usp-dppc/TWO_HUMAN_USP_DPPC_Brand_Development_Updated_Proposal_Addendum1.pdf, nota: "rehecha con el motor, 12 págs.; CAD 26.100 (19.900 sin web)", cierre: "sáb 12/12 02:59"}
-  - {n: "05", slug: chandler-az, estado: enviada, pdf: "propuestas/chandler-az/ED7-918-5161_TWO_HUMAN_Proposal.pdf + ED7-918-5161_TWO_HUMAN_Proposer_Information_and_Offer_Section.pdf", nota: "opción 1; construcción USD 86.700; soporte USD 14.880/año", cierre: "mar 15/12 20:00"}
-  - {n: "08", slug: masigualdad-peru, estado: enviada, pdf: propuestas/masigualdad-peru/TWO_HUMAN_Propuesta_Plataforma_Web_Kit_Notarial_Si_Acepto_Peru.pdf, nota: "en español; USD 4,800", cierre: "vie 18/12"}
-lote_B:   # 11/12 · terminado: 2 PDF (solo quedaban 2 viables)
-  - {n: "09", slug: tcca-pa, estado: lista, pdf: propuestas/tcca-pa/TWO_HUMAN_TCCA_2027_Communications_Proposal.pdf, nota: "15 págs.; base anual USD 61.800 not-to-exceed; triage 12/27", cierre: "vie 18/12 (enviar el 17/12)"}
-  - {n: "12", slug: lund-vt, estado: lista, pdf: propuestas/lund-vt/TWO_HUMAN_Lund_Website_Redesign_RFP_Proposal.pdf, nota: "19 págs.; proyecto USD 19.800; recurrente USD 3.479/año; 3 años USD 30.237; triage 14/27", cierre: "lun 4/1 12:00"}
+lote_A:   # 10/12 · listas; NO enviadas según Gmail (corregido 11/12); borradores con PDF en Gmail
+  - {n: "03", slug: usp-dppc, estado: lista_borrador_gmail, pdf: propuestas/usp-dppc/TWO_HUMAN_USP_DPPC_Brand_Development_Updated_Proposal_Addendum1.pdf, nota: "rehecha con el motor, 12 págs.; CAD 26.100 (19.900 sin web)", cierre: "sáb 12/12 02:59"}
+  - {n: "05", slug: chandler-az, estado: lista_borrador_gmail, pdf: "propuestas/chandler-az/ED7-918-5161_TWO_HUMAN_Proposal.pdf + ED7-918-5161_TWO_HUMAN_Proposer_Information_and_Offer_Section.pdf", nota: "opción 1; construcción USD 86.700; soporte USD 14.880/año", cierre: "mar 15/12 20:00"}
+  - {n: "08", slug: masigualdad-peru, estado: lista_borrador_gmail, pdf: propuestas/masigualdad-peru/TWO_HUMAN_Propuesta_Plataforma_Web_Kit_Notarial_Si_Acepto_Peru.pdf, nota: "en español; USD 4,800", cierre: "vie 18/12"}
+lote_B:   # 11/12 · enviadas por Julio el 11/12
+  - {n: "09", slug: tcca-pa, estado: enviada, pdf: propuestas/tcca-pa/TWO_HUMAN_TCCA_2027_Communications_Proposal.pdf, nota: "15 págs.; base anual USD 61.800 not-to-exceed; triage 12/27", cierre: "vie 18/12 (enviar el 17/12)"}
+  - {n: "12", slug: lund-vt, estado: enviada, pdf: propuestas/lund-vt/TWO_HUMAN_Lund_Website_Redesign_RFP_Proposal.pdf, nota: "19 págs.; proyecto USD 19.800; recurrente USD 3.479/año; 3 años USD 30.237; triage 14/27", cierre: "lun 4/1 12:00"}
 proximo_lote:   # sin fichas viables pendientes; solo MAOF si Julio consigue el RFQ
   - {n: "06", slug: maof, estado: espera_rfq, nota: "elegibles (Melissa Keeney, 08/12: 'International firms may participate'); falta el RFQ", cierre: "jue 17/12 21:00"}
 bloqueadas:   # registradas; no se arman salvo decisión de Julio
@@ -27,3 +27,7 @@ novedades_11_12:   # revisión de Gmail al pedir "las que faltan"
   - {slug: granville-marca, nota: "falta el PDF: Julio lo baja en el navegador desde granvillecounty.org/Bids.aspx?BidID=22"}
   - {slug: creative-access-dcc, nota: "falta el ITT: Julio completa el formulario tfaforms"}
   - {slug: belfast-t2762, nota: "falta registrarse en el portal para ver el ITT"}
+fuera_del_brief:   # en juego según Julio (11/12)
+  - {slug: rtd-denver, estado: lista_sin_revisar_adendas, pdf: "propuestas/lote9/TWO_HUMAN_RTD_026MB004_Technical_Quotation.pdf + _Cost_Quotation.pdf", nota: "hecha el 01/12; adendas #4 (Q&A, 02/12) y #5 (03/12: no exige 3 conceptos completos) posteriores; confirmar adendas y subir por OpenGov", cierre: "lun 14/12 18:00"}
+  - {slug: uk-sport-dig0911, estado: enviada_01_12, nota: "reenvío opcional; aclaraciones del 7 y 9/12 sobre puntaje y seguro mínimo en Find a Tender (host no permitido)", cierre: "jue 17/12 12:00"}
+  - {slug: iacet, estado: enviada_09_12, nota: "reenvío opcional si las respuestas a consultas lo justifican", cierre: "lun 21/12 11:00"}
