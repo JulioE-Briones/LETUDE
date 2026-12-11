@@ -1,0 +1,155 @@
+slug: isna-website
+title: Your Website, Easier to Run — TWO&HUMAN × ISNA
+foot: Idaho School Nutrition Association · Website Redesign and Migration
+pdf: TWO_HUMAN_ISNA_Website_Redesign_and_Migration_Proposal.pdf
+lang: en
+format: letter
+theme: {preset: green-orange}
+table_css: ".ft2 td{padding:6px 12px;font-size:9.2pt}.ft2 td small{font-size:7.8pt}"
+limits: {max_pages: 12, max_mb: 20}
+checks: {must_include: ["$8,400", "30 days"]}
+requirements:
+  - {id: PR1, text: Background and qualifications, covered_by: letter}
+  - {id: PR4, text: Approach to cleanup, design, migration, testing and training, covered_by: approach}
+  - {id: PR5, text: Schedule, covered_by: plan}
+  - {id: PR7, text: Itemized cost proposal, covered_by: pricing}
+pages:
+  - type: cover
+    kick: Proposal · Website Redesign and Migration
+    title: Your website, ==easier to run.==
+    sub: A clean, accessible Wild Apricot website with only the content ISNA approves, migrated carefully from StarChapter, and leaders trained to keep it current.
+    for: Idaho School Nutrition Association (ISNA)<br>Attn. Rene Osman, President
+    date: December 2026
+    icons: [computer, null, chat-bubble]
+  - type: letter
+    id: letter
+    kick: Background and qualifications
+    h: Who we are, ==and who you will work with.==
+    salutation: Dear Ms. Osman and the ISNA Executive Board,
+    paragraphs:
+      - TWO&amp;HUMAN is pleased to submit this proposal to organize ISNA's website content, design a new site in Wild Apricot and migrate the approved content from StarChapter. We are a web and marketing studio founded in 2026 in San Miguel de Tucumán, Argentina, owned and run by its two co-founders and working remotely in English.
+      - "**Julio Briones**, Co-founder, is the person responsible for the project and your single point of contact. **Mariam Neme**, Co-founder and software engineer, leads the build, migration, accessibility and testing."
+      - We can begin planning in December 2026, kick off on February 2, 2027 and launch by April 2, 2027, followed by 30 days of support (page {{page:plan}}).
+      - "Contact: julio@twoandhuman.com · +54 381 509 8972 (four hours ahead of Mountain Time)."
+  - type: heard
+    kick: 01 · Understanding ISNA's needs
+    h: A site members use, ==and leaders can maintain.==
+    stats: [["Feb 2", "2027 kickoff; planning can start in December 2026"], ["7", "required deliverables, from the project plan to post-launch support"], ["2", "kinds of work kept apart: content migration and member, event or payment data"], ["Dec 20", "proposal deadline, 3 PM Mountain Time"]]
+    left: Organize the current StarChapter content, keep only what ISNA approves, and build a professional, accessible, mobile-friendly Wild Apricot site for members, industry partners and visitors, with public and members-only pages and easy upkeep by volunteer leaders.
+    right: Members find conference, event and resource pages in a few clicks. Industry partners see how to take part. Leaders update pages and documents on their own. ISNA keeps full ownership and admin control, and nothing breaks quietly at launch.
+    sources: "Source: ISNA Request for Proposals, Website Redesign and Migration (December 1, 2026)."
+  - type: steps
+    id: approach
+    kick: 02 · Proposed approach
+    h: Four steps, ==your approval at each one.==
+    items:
+      - [zoom, Inventory, "Review every page, document, image, form and link; mark retain, update, archive or remove."]
+      - [paint-kit, Design, "Wild Apricot theme with ISNA's logo and colors; clear navigation for each audience."]
+      - [file-text, Migrate, "Approved text, images, documents and links moved, cleaned and checked one by one."]
+      - [rocket, Test and train, "Links, forms and mobile tested; preview approved; leaders trained; launch."]
+    chips: [Written update every week, Check-in call every two weeks, Change requests approved in writing, Plain-language explanations]
+  - type: concept
+    kick: 03 · Preliminary concept
+    h: Members first, ==partners and visitors close behind.==
+    grid: 1.35fr 1fr
+    cols:
+      - - kind: browser
+          url: ISNA · Wild Apricot site
+          brand: ISNA
+          nav: [Membership, Conference, Resources, Partners, About]
+          cta: Join
+          eyebrow: IDAHO SCHOOL NUTRITION ASSOCIATION
+          headline: Feeding Idaho's students,<br>supporting the people who do it.
+          sub: Training, conferences and resources for school nutrition professionals across Idaho.
+          cards: [["Conference", "Dates and registration"], ["Resources", "Forms, guides, links"], ["Members", "Log in to member pages"]]
+      - - kind: promo
+          eyebrow: MEMBERS ONLY
+          title: Leadership documents
+          text: Minutes, forms and training files, visible after member login.
+          cta: Log in
+        - kind: promo
+          alt: true
+          eyebrow: INDUSTRY PARTNERS
+          title: Support Idaho school nutrition
+          text: How partners take part in the conference and events, with one contact form.
+    note: Preliminary concept prepared for this proposal, not official ISNA material. Final structure, wording and branding follow ISNA's logo, colors and approved sitemap.
+  - type: cards
+    id: migration
+    kick: 04 · Migration, clearly separated
+    h: What moves, what is separate, ==and what stays behind.==
+    items:
+      - ["Migrated in the base price", "Approved page text, images, documents and links, cleaned of duplicates and broken links, on public and members-only pages.", "Included"]
+      - ["Rebuilt, not imported", "We assume nothing moves automatically: each approved StarChapter page is copied, cleaned and rebuilt in Wild Apricot.", "Method"]
+      - ["Functions that change", "Every StarChapter function ISNA uses is listed with its Wild Apricot replacement or a different approach, for ISNA to approve.", "Gap list"]
+      - ["Separate: member records", "Contact and member records move only through Wild Apricot's import, mapped and test-imported first. Priced apart.", "Option"]
+      - ["Separate: events, payments, email", "Event registration, payment setup and email templates are optional items, each priced apart.", "Option"]
+      - ["Not migrated: financial history", "Historical financial information stays as exported reports archived by ISNA; we help produce the export if wanted.", "Archive"]
+    note_label: "Address change:"
+    note: "We map old URLs, set redirects where both platforms support them, and update links where they do not, so members meet as few broken links as possible."
+  - type: brands
+    id: portfolio
+    kick: 05 · Design range
+    h: Our design range, ==shown with concept brands.==
+    side: We do not yet have client websites to link. These fictional concept brands, made by our team, show the design range we bring; ISNA's site follows ISNA's own logo and colors.
+    set: public
+  - type: timeline
+    id: plan
+    kick: 06 · Schedule and deliverables
+    h: Kickoff February 2, ==launch by April 2.==
+    phases:
+      - ["Dec 2026 · Feb 2–12", Plan and inventory, ["Project plan and timeline", "Content inventory", "Approved sitemap"]]
+      - ["Feb 15 – Mar 5", Design and setup, ["Wild Apricot theme and navigation", "Page templates, two rounds", "Admin permissions"]]
+      - ["Feb 22 – Mar 19", Migration, ["Approved content migrated", "Links and documents fixed", "Migration summary"]]
+      - ["Mar 22 – Apr 2", "Test, train, launch", ["Testing and corrections", "Training and written guide", "Launch; support to May 2"]]
+    note: "Availability: planning can begin in December 2026. Estimated completion: launch by April 2, 2027, with 30 days of support to May 2. Dates move only with ISNA's approval."
+    kpis: [Every approved page migrated, Zero known broken links at launch, Leaders update pages unaided, Written sign-off before launch]
+  - type: team
+    id: team
+    kick: 07 · Team and the questions you should ask
+    h: Two co-founders, ==one person responsible.==
+    julio_role: Person responsible · ISNA's contact
+    julio_bio: Runs the plan, content inventory and approvals, writes the weekly updates and leads training for ISNA's leaders in plain language.
+    mariam_bio: Leads Wild Apricot setup, design build, migration, accessibility and testing, and fixes any issue in the 30 days after launch.
+    qa:
+      - ["Have you used Wild Apricot and StarChapter?", "Not on a client project yet. We plan around each platform's documented limits, check them in week one, and never assume data moves automatically."]
+      - ["Can you share references?", "Not from comparable client projects yet. Payments follow approved milestones, so ISNA never pays ahead of what it has seen."]
+      - ["How do you protect our accounts?", "Named admin logins with two-factor where available, a password manager for shared access, no data on personal devices, and access returned at launch."]
+      - ["Who owns the site?", "ISNA owns its website, domain, content and project materials, and keeps admin control throughout."]
+  - type: price_table
+    id: pricing
+    kick: 08 · Itemized cost (USD)
+    h: $8,400 fixed for the website, ==extras priced apart.==
+    tables:
+      - head: [Website and content migration · fixed, USD]
+        currency: "$"
+        total_label: Total, fixed price
+        total: 8400
+        rows:
+          - ["Planning and content inventory", "Kickoff, page and file review, sitemap · 24 h", 1440]
+          - ["Design and configuration", "Wild Apricot theme, navigation, templates · 32 h", 1920]
+          - ["Content migration", "Approved content moved and cleaned · 44 h", 2640]
+          - ["Testing and corrections", "Links, downloads, forms, mobile, accessibility · 14 h", 840]
+          - ["Training and instructions", "Two recorded sessions and a written guide · 10 h", 600]
+          - ["Launch and 30-day support", "Address change, redirects, fixes · 16 h", 960]
+      - head: ["Priced separately, for ISNA's approval", USD]
+        rows:
+          - ["Member records import", "Field mapping, test import, final import · 20 h", "$1,200"]
+          - ["Event registrations", "Set-up of current events and forms · 15 h", "$900"]
+          - ["Payment set-up", "ISNA's processor connected and tested · 8 h", "$480"]
+          - ["Email communications", "Templates and one test send · 10 h", "$600"]
+          - ["Financial history export", "Reports exported and archived · 6 h", "$360"]
+          - ["Optional maintenance", "Up to 4 hours a month, after support ends", "$240 / month"]
+    note: "Included: two design revision rounds, one content review round and a final pre-launch check. Third-party fees (Wild Apricot plan, domain, StarChapter until cancelled) are paid by ISNA directly, with no markup. Payments: 30% at kickoff, 40% at design approval, 30% at launch. Valid 90 days."
+  - type: close
+    kick: 09 · Proposal requirements checklist
+    h: Ready to start ==in December.==
+    rows:
+      - ["Background and qualifications", "Page {{page:letter}}"]
+      - ["Web and association experience", "Pages {{page:letter}}, {{page:team}}"]
+      - ["Links to comparable projects", "Concept work, pages 5, {{page:portfolio}}"]
+      - ["Approach: cleanup, design, migration, testing, training", "Pages {{page:approach}}, {{page:migration}}"]
+      - ["Schedule, December start, completion date", "Page {{page:plan}}"]
+      - ["Person responsible for the project", "Page {{page:team}}"]
+      - ["Itemized cost, assumptions, third-party fees", "Page {{page:pricing}}"]
+      - ["Design revisions and review rounds", "Page {{page:pricing}}"]
+      - ["Two professional references", "Not yet available; page {{page:team}}"]

@@ -1,0 +1,222 @@
+slug: cmt-lot4-website
+title: Lot 4 Website Proposal — TWO&HUMAN × Central Montana Tourism
+foot: Central Montana Tourism · Consolidated RFP · Lot 4 Website Design, Development, and Support
+pdf: TWO_HUMAN_Central_Montana_Tourism_Lot4_Website_Proposal.pdf
+lang: en
+format: letter
+theme: {preset: navy-gold}
+table_css: ".ft2 td{padding:6px 12px;font-size:9.1pt}.ft2 td small{font-size:7.8pt}"
+limits: {max_pages: 14, max_mb: 20}
+checks: {must_include: ["$26,880", "$7,680", "$930", "WordPress", "None"]}
+requirements:
+  - {id: "VII.1", text: Checklist and proposer information, covered_by: checklist}
+  - {id: "VII.2", text: "Who we are: experience, references, people and time", covered_by: letter}
+  - {id: "VII.3", text: "What we would bring, recommended platform", covered_by: approach}
+  - {id: "VII.4", text: "How we operate, Lot 4 security", covered_by: security}
+  - {id: "VII.5", text: "What we charge, Sample Project 4", covered_by: sample}
+  - {id: "VII.6", text: Exceptions, covered_by: close}
+pages:
+  - type: close
+    id: checklist
+    kick: Central Montana Tourism · Consolidated RFP · Section IV checklist
+    h: "Proposal for Lot 4: ==Website Design, Development, and Support.=="
+    rows:
+      - ["Legal name of firm or individual", "TWO&amp;HUMAN"]
+      - ["Primary contact and email", "Julio Briones, Co-founder · julio@twoandhuman.com"]
+      - ["Address", "San Miguel de Tucumán, Tucumán, Argentina"]
+      - ["Website", "twoandhuman.com"]
+      - ["Phone", "+54 381 509 8972"]
+      - ["Authorized signature and date", "<span style=\"font:italic 700 13pt Georgia,serif\">Julio Briones</span> · Co-founder · electronic signature · December 10, 2026"]
+      - ["Lot 4 · Website Design, Development, and Support", "✓ Bidding"]
+      - ["Lots 1, 2, 3, 5 and 6", "Not bidding"]
+  - type: letter
+    id: letter
+    kick: 2 · Who we are
+    h: Who we are, ==and who will do the work.==
+    salutation: Dear Ms. Hughes and the evaluation committee,
+    size: 9.4pt
+    esign: true
+    paragraphs:
+      - TWO&amp;HUMAN is a marketing and software studio founded in 2026 in San Miguel de Tucumán, Argentina, owned and run by its two co-founders and working remotely in English. We are bidding on Lot 4 only. We would move CentralMontana.com to a simpler WordPress site your staff can run, then host, secure and support it together with Partners.CentralMontana.com.
+      - "Our work is websites that staff can run: WordPress with block patterns and editor roles, content migration and redirects, WCAG 2.1 AA testing, search and AI-search setup, and GA4 dashboards. **Julio Briones** leads strategy and delivery and is your day-to-day contact. **Mariam Neme**, software engineer, leads the build, hosting and security (page {{page:team}})."
+      - We do not have live destination or comparable client websites to link, or three website references to give, and we prefer to say so plainly. To keep your risk low, Central Montana Tourism approves each phase before it is invoiced, owns everything we make, and can end the contract with 30 days' notice.
+      - We would launch by July 30, 2027. Year 1 costs $26,880 and each later year $7,680, which leaves room in the $31,150 budget for campaign work (page {{page:pricing}}).
+      - "Contact: julio@twoandhuman.com · +54 381 509 8972 (four hours ahead of Mountain Time)."
+  - type: team
+    id: team
+    kick: 2 · Who we are · people and time
+    h: Two co-founders, ==one point of contact.==
+    julio_role: Strategy and project lead · your day-to-day contact
+    julio_bio: Has coordinated marketing deliverables, revisions and quality control for international clients. Runs the plan, approvals, weekly updates and staff training. About 4 hours a week during the build.
+    mariam_bio: Leads the WordPress build, migration, accessibility, hosting and security. About 8 hours a week during the build, then the 9 care hours a month after launch.
+    qa:
+      - ["Do you have website references?", "Not from three comparable client websites yet. Instead, Central Montana Tourism approves each phase before it is invoiced and can end the contract with 30 days' notice, keeping all work."]
+      - ["Can a remote team serve a rural region?", "Yes. We are four hours ahead of Mountain Time, meet by video, answer the same business day and build light pages for slow rural connections."]
+      - ["Who owns the site?", "Central Montana Tourism: content, domain, hosting account, analytics and every login, with credentials on request (contract item 6)."]
+      - ["Contracts and payment?", "Monthly invoices in U.S. dollars, IRS Form W-8BEN-E as a foreign vendor, and Montana law and venue as written."]
+  - type: heard
+    id: heard
+    kick: 3 · What we would bring · what we understand
+    h: More visitors, ==and a website that stops eating the budget.==
+    stats:
+      - ["13", "counties and about 150,000 residents, with Great Falls as the hub"]
+      - ["14 h", "a month to keep today's custom site running; no edits without a developer"]
+      - ["$31,150", "historic yearly budget for Lot 4, to cover the build and every year of care"]
+      - ["July 30", "our launch date for 2027, well inside your 12 months from award"]
+    left_title: What we read
+    left: Visitation fell 28% in the first three quarters of 2025 and visitor spending fell 31% in 2024. Central Montana is answering with the Explore Bigger brand, a new Travel Planner and a lean team. Today every website change waits on a developer, and much of the website budget goes to keeping the site running.
+    right_title: What the website has to do
+    right: A simpler site your staff update themselves, from seasonal pages to events, listings and campaign pages. A site that shows up in AI answers and sends travelers to partner listings. Modest, fixed care costs, so more of the $31,150 goes to work that brings visitors.
+    sources: "Sources: Consolidated RFP (November 16, 2026), Answers to Written Questions (December 4, 2026) and Central Montana Tourism's FY27 Marketing Plan."
+  - type: cards
+    id: approach
+    kick: 3 · What we would bring · approach and platform
+    h: A simpler site your team runs, ==so the budget goes further.==
+    icon: computer
+    cols: 3
+    items:
+      - ["Recommended platform: WordPress", "WordPress with the block editor and locked page patterns, so staff change text, photos and dates without breaking the layout. Open source, no license fee, and any agency can support it later.", Platform]
+      - ["Listings and events your team runs", "Businesses, lodging and events become simple forms in WordPress, with maps on listing pages. Staff add and update them. We add a paid listings platform only if it earns its cost.", Self-service]
+      - ["Campaign pages in minutes", "A campaign pattern in Explore Bigger standards: headline, intro, featured listings and call to action. Your team builds the next fall page itself, and we check it in an hour.", Patterns]
+      - ["Found in AI answers and search", "Structured data for places, lodging and events, clear answers to travelers' questions, a redirect for every old URL and Search Console. Each month we check how AI assistants describe the region.", GEO + SEO]
+      - ["Accessible, fast and private", "WCAG 2.1 AA from the first template, tested by keyboard and screen reader. Light pages for rural connections. A privacy policy and confirmed opt-in for every email signup.", WCAG 2.1 AA]
+      - ["Partners site on the same plan", "Partners.CentralMontana.com moves to the same secure hosting at kickoff, with updates, backups and light support, so both sites are cared for under one plan.", Partners site]
+    note_label: "Ideas we would add:"
+    note: Travel Planner landing pages and a guest blog template, both named in your FY27 plan, and itinerary pages for the top activities (scenic drives, day hikes, wildlife watching) that link straight to partner listings.
+  - type: timeline
+    id: plan
+    kick: 4 · How we operate · process
+    h: Four phases, ==your approval before each one.==
+    phases:
+      - ["Feb 1 – Mar 5", Discover and plan, ["Kickoff and goals", "Content, listings and URL inventory", "Milestone: site plan approved"]]
+      - ["Mar 8 – Apr 16", Structure and templates, ["Sitemap and page patterns", "Explore Bigger standards", "Milestone: templates approved"]]
+      - ["Apr 19 – Jun 25", Build and migrate, ["WordPress, listings, events, forms", "Content moved, redirects mapped", "Milestone: staging site approved"]]
+      - ["Jun 28 – Jul 30", "Test, train and launch", ["WCAG 2.1 AA and speed tests", "Staff training and guide", "Milestone: live by July 30"]]
+    note: Central Montana Tourism approves each phase in writing before the next begins and before it is invoiced. The current site stays with its vendor until launch; Partners.CentralMontana.com moves to our hosting at kickoff.
+    kpis: [Staff publish pages unaided, Every old URL redirected, No known WCAG 2.1 AA failures at launch, "Live by July 30, 2027"]
+  - type: cards
+    id: operate
+    kick: 4 · How we operate · project management
+    h: Clear steps, ==no surprise costs.==
+    icon: calendar
+    cols: 3
+    items:
+      - ["Hours tracked and reported", "Every task is logged against its phase. Each monthly invoice shows hours used, hours left and spending against the approved budget. We alert you in writing at 75% of any budget.", Tracking]
+      - ["Work outside the scope", "When a request falls outside the agreed scope, we tell you the same week, with a written estimate. Nothing starts until a Change Order is signed (contract item 9).", Scope]
+      - ["Communication", "Julio Briones is your day-to-day contact. A short written update every week, a video call every two weeks during the build and monthly after launch, and same-day answers on business days.", Contact]
+      - ["Billing", "One invoice a month in U.S. dollars: the monthly care fee, each build phase after you approve it, and any approved project work as its own line.", Invoices]
+      - ["Working with your other agencies", "One shared asset folder, campaign pages built from your other agencies' copy within the agreed turnaround, and shared analytics access, so everyone reads the same numbers.", Partners]
+      - ["When work runs over", "We have no comparable client project to cite here. Our rule: at 75% of a phase budget we stop, show you what is left, and you choose to trim scope, shift hours or approve more, in writing.", Over budget]
+  - type: cards
+    id: security
+    kick: 4 · How we operate · website security (Lot 4)
+    h: Security that runs ==every day, not once a year.==
+    icon: lock
+    cols: 3
+    items:
+      - ["Tools", "Managed WordPress hosting in U.S. data centers, Cloudflare firewall with bot and DDoS protection, Wordfence malware scanning, uptime checks every 5 minutes and SSL renewed automatically.", Stack]
+      - ["Updates", "Security patches within 24 hours of release. WordPress, theme and plugin updates every week, tested on a staging copy first. Unused plugins removed.", Weekly]
+      - ["Backups", "Daily backups of both sites, stored offsite in separate cloud storage and kept for 30 days. We test a full restore every quarter.", Daily]
+      - ["Response time", "Site down or a security issue: you hear from us right away, and work starts within 2 hours, any day of the week. Other issues: next business day.", 2 hours]
+      - ["Access and privacy", "Two-factor logins, one named account per person, least-privilege roles, a password manager for shared access, and confirmed opt-in for email signups.", Access]
+      - ["Included or billed apart", "Included: hosting, the tools above, updates, backups, monitoring, incident cleanup, 4 support hours and the monthly report. Billed apart, by approved estimate: new features and integrations.", Fees]
+  - type: price_table
+    id: pricing
+    kick: 5 · What we charge · Year 1 and renewal years
+    h: Year 1 at $26,880, ==$4,270 under the budget.==
+    tables:
+      - head: ["New website · one-time, by approved phase", USD]
+        currency: "$"
+        total_label: Build total · 320 hours × $60
+        total: 19200
+        rows:
+          - ["1 · Discover and plan", "Kickoff, content, listings and URL inventory, site plan · 32 h", 1920]
+          - ["2 · Structure and templates", "Sitemap and patterns, Explore Bigger standards · 48 h", 2880]
+          - ["3 · WordPress build", "Listings, events, campaign pattern, forms, maps · 112 h", 6720]
+          - ["3 · Content migration", "Pages, listings, events; old URLs redirected · 56 h", 3360]
+          - ["3 · GEO and SEO setup", "Structured data, Search Console, GA4 dashboard · 32 h", 1920]
+          - ["4 · Testing and launch", "WCAG 2.1 AA, speed, phones and browsers · 24 h", 1440]
+          - ["4 · Training and guide", "Two sessions, written guide, launch support · 16 h", 960]
+      - head: ["Monthly care · both sites, from kickoff", USD]
+        currency: "$"
+        total_label: Per month · $7,680 a year
+        total: 640
+        rows:
+          - ["Hosting and security tools", "U.S. data centers, CDN, firewall, scanning, offsite backups", 100]
+          - ["Security and maintenance", "Patches, weekly updates, backup checks, monitoring · 3 h", 180]
+          - ["Support and small updates", "Staff requests, fixes, small pages · 4 h", 240]
+          - ["Reporting, GEO and SEO", "Monthly report, live dashboard, AI-answer check · 2 h", 120]
+    note: "Year 1: $19,200 + 12 × $640 = $26,880. Years 2 to 7: $7,680 a year, unchanged; hosting and tool prices may change at renewal, with 60 days' notice (Q&A 95). Before launch, care hours serve the partners site and content work. Valid 90 days."
+  - type: matrix
+    id: budget
+    kick: 5 · What we charge · your budget
+    h: Where the $31,150 goes, ==year by year.==
+    columns: [Use of the historic annual budget, Year 1, "Years 2–7, each"]
+    rows:
+      - ["Hosting and security tools, both sites", "$1,200", "$1,200"]
+      - ["Maintenance and security · 3 hours a month", "$2,160", "$2,160"]
+      - ["Staff support and small updates · 4 hours a month", "$2,880", "$2,880"]
+      - ["Monthly report, dashboard, GEO and SEO check · 2 hours a month", "$1,440", "$1,440"]
+      - ["New development: the new website, one-time", "$19,200", "—"]
+      - ["**Committed total**", "**$26,880**", "**$7,680**"]
+      - ["Available for campaign pages and improvements, only by approved estimate", "up to $4,270", "up to $23,470"]
+      - ["Historic annual budget", "$31,150", "$31,150"]
+    note: "Ideas for the available amount, each by written estimate: the fall campaign page ($930, page {{page:sample}}), Travel Planner landing pages and a guest blog template from your FY27 plan. Whatever is not approved stays in your budget for other work."
+  - type: matrix
+    id: rates
+    kick: 5 · What we charge · rates and typical hours
+    h: One rate, $60 an hour, ==for every role.==
+    columns: [Task, Typical hours, Cost (USD)]
+    rows:
+      - ["Every role: strategy, design, development, SEO and GEO, accessibility", "—", "$60 per hour"]
+      - ["Update text, photos, a listing or an event", "Your staff, unaided", "$0"]
+      - ["New page from an existing pattern", "1–2 h", "$60–$120"]
+      - ["Campaign landing page, like Sample Project 4", "15.5 h", "$930"]
+      - ["New page pattern or template", "6–10 h", "$360–$600"]
+      - ["New listing category or event type", "3–5 h", "$180–$300"]
+      - ["Newsletter signup with confirmed opt-in", "4–6 h", "$240–$360"]
+      - ["New integration, such as a booking widget or data feed", "8–16 h", "$480–$960"]
+      - ["Security, updates and backups", "About 3 h a month", "Included"]
+      - ["Staff requests and small updates", "4 h a month", "Included"]
+      - ["Monthly report, dashboard, GEO and SEO check", "About 2 h a month", "Included"]
+      - ["Stock images, premium plugins, third-party subscriptions", "Approved in writing first", "At cost, no markup"]
+      - ["Travel", "None planned; we work remotely", "$0"]
+    note: Small jobs, such as a new page from a pattern, fit inside the 4 included hours; unused hours carry over one month. Anything outside the monthly scope starts only after a written estimate or Change Order.
+  - type: price_table
+    id: sample
+    kick: 5 · What we charge · Sample Project 4
+    h: Fall campaign page at $930, ==live in 7 business days.==
+    tables:
+      - head: [Sample Project 4 · fall campaign landing page, USD]
+        currency: "$"
+        total_label: Total · 15.5 hours × $60
+        total: 930
+        rows:
+          - ["Page layout", "From the site's approved patterns, Explore Bigger standards · 3 h", 180]
+          - ["Build", "Headline, short intro, featured listings, call to action · 4 h", 240]
+          - ["GEO and SEO setup", "Title, description, structured data, internal links · 2 h", 120]
+          - ["Accessibility", "WCAG 2.1 AA: contrast, headings, alt text, keyboard · 1.5 h", 90]
+          - ["Analytics", "GA4 event on the call to action, campaign links, dashboard · 1.5 h", 90]
+          - ["Testing and launch", "Phones, browsers and speed; publish and check · 1.5 h", 90]
+          - ["Coordination and two revision rounds", "Kickoff, review notes, final approval · 2 h", 120]
+      - head: ["Timeline, assumptions and a lower-cost route", " "]
+        rows:
+          - ["Kickoff to launch", "Days 1–3 build, days 4–5 your review, days 6–7 revisions and launch", "7 business days"]
+          - ["Assumptions", "Final copy and photos supplied; built on the new site's patterns", "Two revision rounds"]
+          - ["Your team builds it", "From the campaign pattern; we check accessibility, SEO and links · 1 h", "$60"]
+    note: "An estimate only, as requested: no designs or concepts were created for this proposal. Extra revision rounds are billed at $60 an hour, approved in writing first."
+  - type: close
+    id: close
+    kick: 6 · Exceptions and proposal map
+    h: No exceptions. ==Ready for an interview.==
+    rows:
+      - ["1 · Checklist and proposer information", "Page {{page:checklist}}"]
+      - ["2 · Who we are: team, time, experience", "Pages {{page:letter}}–{{page:team}}"]
+      - ["3 · What we would bring, recommended platform", "Pages {{page:heard}}–{{page:approach}}"]
+      - ["4 · How we operate, website security", "Pages {{page:plan}}–{{page:security}}"]
+      - ["5 · What we charge, Sample Project 4", "Pages {{page:pricing}}–{{page:sample}}"]
+      - ["6 · Exceptions to the sample contract", "None"]
+    next:
+      - [Submission, "One PDF to Avery@CentralMontana.com by December 23, 2026, 3:00 PM Mountain Time."]
+      - [Interview, "Available by video the week of January 4, 2027."]
+      - [Kickoff, "February 1, 2027, after the January 15 award; launch by July 30."]

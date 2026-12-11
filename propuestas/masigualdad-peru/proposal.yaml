@@ -1,0 +1,143 @@
+slug: masigualdad-kit-notarial
+title: Propuesta — TWO&HUMAN × Más Igualdad Perú · Kit Notarial de Sí Acepto Perú
+foot: Más Igualdad Perú · Sí Acepto Perú · Plataforma web del Kit Notarial
+pdf: TWO_HUMAN_Propuesta_Plataforma_Web_Kit_Notarial_Si_Acepto_Peru.pdf
+lang: es
+format: a4
+theme: {preset: teal-coral}
+limits: {max_pages: 9, max_mb: 15}
+checks: {must_include: ["USD 4,800", "14 de febrero de 2027", "Wix", "Ley N.° 29733"]}
+requirements:
+  - {id: "7.1", text: CV o portafolio de experiencia profesional, covered_by: equipo}
+  - {id: "7.2", text: "Propuesta técnica: metodología, tecnologías y cronograma", covered_by: tecnica}
+  - {id: "7.2b", text: Cronograma, covered_by: cronograma}
+  - {id: "7.3", text: Ejemplos de proyectos web, covered_by: concepto}
+  - {id: "7.4", text: Propuesta económica con todos los costos y gastos recurrentes, covered_by: precio}
+pages:
+  - type: cover
+    kick: Propuesta técnica y económica · Kit Notarial de Sí Acepto Perú
+    title: El Kit Notarial, ==a un toque de distancia.==
+    sub: Una sección accesible dentro de su web en Wix para consultar el Kit Notarial, enviar preguntas que su equipo aprueba y encontrar recursos en un mapa, operativa el 14 de febrero de 2027.
+    for: Más Igualdad Perú · Sí Acepto Perú<br>Lima, Perú
+    date: Diciembre de 2026
+    icons: [file-text, null, map-pin]
+  - type: letter
+    id: carta
+    kick: Carta de presentación
+    h: Información legal clara, ==y datos bien cuidados.==
+    salutation: "Estimado equipo de Más Igualdad Perú:"
+    size: 9.6pt
+    sign: 'Atentamente,<br><span style="font:italic 700 16pt Georgia,serif;color:var(--p1)">Julio Briones</span><br>Julio Briones · Cofundador, TWO&amp;HUMAN · firma electrónica'
+    paragraphs:
+      - "Somos TWO&amp;HUMAN, un estudio de software y marketing fundado en 2026 en San Miguel de Tucumán, Argentina, dirigido por sus dos cofundadores y con trabajo remoto en español e inglés. Les proponemos diseñar e implementar la sección del Kit Notarial dentro de su web actual en Wix, con herramientas nativas de Wix, para que su equipo la actualice sin programar y sin costos recurrentes nuevos."
+      - "**Mariam Neme**, ingeniera de software, lidera el desarrollo, el formulario de preguntas, el mapa, la accesibilidad y la seguridad. **Julio Briones** coordina el plan de trabajo, la estructura del Kit, la propuesta visual y la comunicación con ustedes, y será su único punto de contacto (página {{page:equipo}})."
+      - "Les decimos con franqueza que, como empresa, todavía no tenemos dos años de trayectoria ni proyectos de clientes publicados para mostrar. Para que puedan evaluarnos con hechos, incluimos un concepto de la sección (página {{page:concepto}}), y cada pago llega solo después de que ustedes aprueban el entregable."
+      - "Sabemos que el Kit trata información sensible para parejas del mismo sexo. Por eso el formulario no pide nombre, las preguntas quedan solo en su cuenta de Wix con acceso restringido y ningún texto se publica sin la revisión de su equipo."
+      - "Precio total, con todos los costos incluidos: **USD 4,800**, en tres pagos según sus términos de referencia (página {{page:precio}}). Contacto: julio@twoandhuman.com · +54 381 509 8972 (dos horas adelante de Lima)."
+  - type: cards
+    id: tecnica
+    kick: Propuesta técnica · metodología y tecnologías
+    h: Cuatro actividades, ==en la web que ya tienen.==
+    icon: computer
+    cols: 3
+    items:
+      - ["4.1 · Sección del Kit Notarial", "El Kit pasa de Word o PDF a páginas por tema, con índice, buscador y descarga en PDF accesible, coherentes con la identidad gráfica de Sí Acepto Perú.", Diseño]
+      - ["4.2 · Preguntas frecuentes", "Un formulario para enviar preguntas; cada una queda pendiente hasta que su equipo la valida y responde. Preguntas y respuestas se editan desde el panel de Wix.", Preguntas]
+      - ["4.3 · Mapa interactivo", "Un mapa de Google dentro de Wix con los recursos que ustedes definan, filtrable por categoría, cómodo en el celular y actualizable desde una tabla del CMS de Wix.", Mapa]
+      - ["4.4 · Pruebas y puesta en marcha", "Pruebas en celular, tableta y computadora de navegación, accesibilidad y formularios; guía de uso y entrega de accesos por videollamada.", Entrega]
+      - ["Tecnologías", "Editor de Wix, CMS de Wix con páginas dinámicas, Wix Forms y Velo (el JavaScript de Wix) para búsqueda, filtros y mapa. Sin aplicaciones pagas ni servidores externos.", Wix]
+      - ["Accesibilidad", "Objetivo WCAG 2.1 AA: contraste, textos alternativos, títulos ordenados, uso con teclado y lector de pantalla, letra ampliable y lenguaje claro.", Accesible]
+    note_label: "Seguridad y datos:"
+    note: "formulario sin nombre obligatorio y con consentimiento según la Ley N.° 29733; preguntas visibles solo para su equipo; cuentas con verificación en dos pasos; sin rastreadores de terceros en la sección."
+  - type: concept
+    id: concepto
+    kick: Ejemplo de trabajo · concepto de la sección
+    h: Consultar, preguntar ==y encontrar ayuda cerca.==
+    grid: 1.35fr 1fr
+    cols:
+      - - kind: browser
+          url: Sí Acepto Perú · Kit Notarial · concepto
+          brand: Sí Acepto Perú
+          nav: [Kit Notarial, Preguntas, Mapa, Descargas]
+          cta: Hacer una pregunta
+          eyebrow: KIT NOTARIAL
+          headline: Protejan lo que<br>construyeron juntos.
+          sub: Información legal clara sobre patrimonio, herencia y emergencias, en lenguaje simple.
+          cards: [["Patrimonio", "Qué se puede formalizar"], ["Sucesión", "Paso a paso"], ["Emergencias", "Representación y poderes"]]
+      - - kind: list
+          url: Mapa · recursos
+          search: Buscar por distrito o ciudad
+          chips: [Notarías, Orientación legal, Salud, Organizaciones]
+          rows: [["Recurso de ejemplo · Lima", "Ver en el mapa"], ["Recurso de ejemplo · Arequipa", "Ver en el mapa"]]
+        - kind: form
+          eyebrow: PREGUNTAS FRECUENTES
+          title: Envíe su pregunta
+          fields: [Su pregunta, Correo para responderle (opcional)]
+          consent: Acepto el tratamiento de mis datos según la Ley N.° 29733.
+          submit: Enviar para revisión
+    note: Concepto preliminar preparado para esta propuesta. No es un diseño oficial de Sí Acepto Perú; los textos, recursos y ubicaciones son de ejemplo y los define su equipo.
+  - type: timeline
+    id: cronograma
+    kick: Cronograma · cinco semanas
+    h: Del 11 de enero ==al 14 de febrero de 2027.==
+    phases:
+      - ["S1 · 11 al 17 de enero", "Plan de trabajo", ["Reunión de inicio y accesos", "Revisión del Kit y de la web", "Plan aprobado (entregable 1)"]]
+      - ["S2 · 18 al 24 de enero", "Diseño y publicación del Kit", ["Propuesta visual para aprobar", "Páginas por tema y buscador", "Revisión con su equipo"]]
+      - ["S3 y S4 · 25 de enero al 7 de febrero", "Preguntas, mapa y correcciones", ["Formulario con validación", "Mapa con sus recursos", "Ajustes y pruebas en dispositivos"]]
+      - ["S5 · 8 al 14 de febrero", "Entrega", ["Guía de uso", "Videollamada de entrega y consultas", "Operativa el 14 de febrero"]]
+    note: "El cronograma corre desde la firma y la entrega de accesos a su web de Wix y al Kit en Word o PDF. Su equipo revisa cada entregable en dos días hábiles. Reuniones por Teams, Zoom o Google Meet; Lima está dos horas detrás de Tucumán."
+    kpis: [Operativa el 14 de febrero, Su equipo edita sin programar, Sin costos recurrentes nuevos, Datos sensibles protegidos]
+  - type: team
+    id: equipo
+    kick: Equipo, experiencia y compromiso
+    h: Dos cofundadores, ==un solo punto de contacto.==
+    julio_role: Coordinación y contenidos · su punto de contacto
+    julio_bio: Coordina el plan, la estructura del Kit, la propuesta visual, las revisiones y la capacitación. Ha coordinado entregables, revisiones y control de calidad para clientes internacionales. Unas 30 horas.
+    mariam_role: Cofundadora · Ingeniera de software
+    mariam_bio: Desarrolla la sección en Wix con páginas dinámicas, buscador, formulario con validación y mapa, y se ocupa de la accesibilidad y la seguridad. Unas 50 horas.
+    qa:
+      - ["¿Tienen dos años de experiencia?", "Como empresa, no: nacimos en 2026 y preferimos decirlo. Mariam es ingeniera de software y lidera el desarrollo web; Julio coordina entregables para clientes internacionales."]
+      - ["¿Ejemplos de proyectos anteriores?", "Todavía no tenemos proyectos de clientes publicados. El concepto de la página {{page:concepto}} muestra cómo trabajaríamos el Kit, y en la entrevista lo recorremos con ustedes."]
+      - ["¿Cómo cuidan los temas LGBTINB+?", "Con lenguaje respetuoso e inclusivo revisado por su equipo, confidencialidad total sobre consultas y datos, y nada publicado sin su aprobación. Compartimos su compromiso con la igualdad."]
+      - ["¿De quién es la sección?", "De Más Igualdad Perú: el sitio, los contenidos, las preguntas y los datos quedan en su cuenta de Wix. Al terminar, retiramos nuestros accesos si ustedes lo piden."]
+  - type: price_table
+    id: precio
+    kick: Propuesta económica · todos los costos incluidos
+    h: USD 4,800 con todos los costos, ==en tres pagos.==
+    tables:
+      - head: [Actividad, USD]
+        currency: "USD "
+        total_label: Total con todos los costos · 80 h × USD 60
+        total: 4800
+        rows:
+          - ["1 · Plan de trabajo", "Reunión de inicio, revisión del Kit y de la web, plan · 8 h", 480]
+          - ["2 · Diseño y publicación del Kit", "Propuesta visual, páginas por tema, buscador y PDF · 22 h", 1320]
+          - ["3 · Preguntas frecuentes", "Formulario, validación por su equipo, edición sin programar · 12 h", 720]
+          - ["3 · Mapa interactivo", "Categorías, filtros y carga desde el CMS de Wix · 16 h", 960]
+          - ["4 · Pruebas y correcciones", "Dispositivos, accesibilidad, seguridad y ajustes · 12 h", 720]
+          - ["5 · Entrega y capacitación", "Guía de uso, videollamada, accesos y consultas · 6 h", 360]
+          - ["Coordinación", "Reuniones y seguimiento semanal · 4 h", 240]
+      - head: [Pagos y gastos recurrentes, Monto]
+        rows:
+          - ["Pago 1 · 30 %", "Entregable 1 · 18 de enero de 2027", "USD 1,440"]
+          - ["Pago 2 · 50 %", "Entregables 2, 3 y 4 · 1 de febrero de 2027", "USD 2,400"]
+          - ["Pago 3 · 20 %", "Entregable 5 · 14 de febrero de 2027", "USD 960"]
+          - ["Gastos recurrentes", "Ninguno nuevo: solo herramientas incluidas en su plan de Wix", "USD 0"]
+          - ["Viajes y otros gastos", "Trabajo remoto; no se agrega nada", "USD 0"]
+          - ["Garantía", "Corrección de errores sin costo hasta el 15 de marzo de 2027", "Incluida"]
+    note: "Precio en dólares estadounidenses, por transferencia bancaria contra comprobante y aprobación de cada entregable. Soporte posterior opcional, solo si ustedes lo piden: USD 60 por hora. Validez de la oferta: 60 días."
+  - type: close
+    id: cierre
+    kick: Lo que piden los términos de referencia
+    h: Lo que pidieron, ==punto por punto.==
+    rows:
+      - ["CV o portafolio", "Equipo y experiencia (página {{page:equipo}})"]
+      - ["Metodología y tecnologías", "Página {{page:tecnica}}"]
+      - ["Cronograma", "Página {{page:cronograma}}"]
+      - ["Ejemplos de proyectos web", "Concepto de la sección (página {{page:concepto}})"]
+      - ["Propuesta económica con todos los costos", "USD 4,800, sin gastos recurrentes nuevos"]
+      - ["Firma", "<span style=\"font:italic 700 13pt Georgia,serif\">Julio Briones</span> · Cofundador · firma electrónica"]
+    next:
+      - [Entrevista, "Disponibles el 7 de enero de 2027 por Teams, Zoom o Google Meet."]
+      - [Inicio, "11 de enero de 2027, con la firma del contrato y los accesos."]
+      - [Operativa, "14 de febrero de 2027, con su equipo capacitado."]

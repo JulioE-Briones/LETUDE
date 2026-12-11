@@ -1,0 +1,68 @@
+id: westport-wa
+client: City of Westport (WA)
+title: RFP 2027–2028 Tourism Marketing, Website and Social Media Services
+status: proposal_ready
+mode: standard
+deadline: 2026-12-29 16:00 America/Los_Angeles
+questions_due: 2026-12-15 16:00 America/Los_Angeles
+submission: "Un PDF por mail (o una copia impresa) a Thomas Cappa, City Administrator, ca@ci.westport.wa.us; el proponente confirma la recepción (RFP §3)."
+contact: {name: Thomas Cappa, title: City Administrator, email: ca@ci.westport.wa.us, phone: "(360) 268-0131"}
+sources:
+- doc: RFP 2027–2028 Tourism Marketing, Website and Social Media Services (6 págs., emitido 01/12/2026)
+  url: https://www.ci.westport.wa.us/Westport_Tourism_Marketing_RFP_2027-2029.pdf (servido desde cms8.revize.com)
+  file: scratchpad/dl-wst/wst-rfp.pdf
+  read: '2026-12-10'
+- doc: Página de avisos públicos de la ciudad (sin adendas al 10/12/2026)
+  url: https://www.ci.westport.wa.us/residents/public_notices.php
+- doc: experiencewestport.com (Squarespace; Facebook ExperienceWestport)
+  read: '2026-12-10'
+- doc: "Gmail: hilo 1a246498b8dbdadd (consulta de Julio 05/12 sobre equipo fuera de EE. UU.; sin respuesta)"
+budget:
+  usd: 110000
+  currency: USD
+  amount: "Planificación USD 100.000–120.000 por año calendario (200–240k en dos años), incluye honorarios, pauta, producción, web, viajes, impuestos (§2)."
+facts:
+  - "Contrato 01/05/2027–30/04/2029, sujeto a aprobación del Council; sin trabajo retroactivo (§2)."
+  - "Presupuestos 2027 y 2028 separados, not-to-exceed, más total combinado; itemizar honorarios, tarifas, pauta, producción, web y suscripciones, viajes, impuestos, comisiones, markups; opcionales aparte; cambios de precio anuales (§2, §8)."
+  - "Límite: 10 páginas incluidos anexos, en el orden de §8: firma y experiencia; enfoque con Gantt, hitos, cantidades y frecuencias; PM y staff y subcontratistas; 3 referencias con resultados; presupuestos; metas, estimación de visitantes, medición y dashboard de muestra; transición, propiedad, licencias, conflictos, excepciones, adendas, firma."
+  - "Evaluación: experiencia y resultados 20; enfoque 30; staff y transición 15; medición y estimaciones 15; costo 20 (§9)."
+  - "Contenido local prioritario: creativos de Westport, Grays Harbor o costa de WA (§4)."
+  - "Fondos de lodging tax (RCW 67.28.080 y .1816): cada actividad con propósito turístico documentado (§5). Estimaciones anuales de visitantes en 3 categorías con método (§7)."
+  - "Entregables: inventario en 30 días; plan 2027 borrador en 30 y final en 60; plan 2028 antes del 30/09/2027; reportes mensuales a 20 días; LTAC trimestral; reporte anual al 31/01 (§6)."
+  - "Seguros antes de empezar: CGL USD 2M por ocurrencia y 2M agregado con la ciudad como asegurado adicional; workers' comp según ley de WA; E&O USD 2M (§11)."
+  - "Contrato: facturas mensuales itemizadas; cuentas a nombre de la ciudad; MFA; rescisión por conveniencia con 30 días; registros públicos (§10, §12)."
+pricing_proposed:
+  monthly_services: "80 h × USD 60 = USD 4.800/mes"
+  y2027: "USD 66.760 NTE (01/05–31/12; honorarios 42.960, pauta 18.000, producción local 5.000, web y herramientas 800)"
+  y2028: "USD 103.760 NTE (honorarios 58.560, pauta 36.000, producción local 8.000, web y herramientas 1.200)"
+  combined: "USD 170.520"
+pending_for_julio:
+  - "Seguros antes de empezar: CGL 2M + E&O 2M + workers' comp de WA, con la ciudad como asegurado adicional. Sin seguro no hay contrato."
+  - "Sin 3 referencias ni resultados de campañas comparables: se declara con honestidad (20 puntos)."
+  - "Exceptions = None y Conflicts = None: confirmar."
+  - "Firma electrónica de Julio en la última página; razón social y registros de negocio de WA si gana."
+  - "Supuesto: 2027 = mayo a diciembre (8 meses); enero a abril de 2029 bajo el presupuesto 2029. Conviene preguntar antes del 15/12 a las 16:00 PT."
+  - "Revisar adendas en la página de avisos antes de enviar."
+triage:
+  scores:
+    eligibility: 1
+    service_fit: 2
+    budget_value: 3
+    experience_gap: 0
+    capacity: 1
+    evaluation_fit: 1
+    competitiveness: 0
+    contract_risk: 1
+    time: 3
+  blockers: []
+  result:
+    score: 12/27
+    priority: Baja
+    mode_suggested: standard
+    blockers: []
+    missing: []
+    deadline_tucuman: Tue 29/12 21:00
+    days_left: 19.3
+log:
+- 2026-12-09 · ficha y triage desde el brief y el pliego (lote de 12)
+- 2026-12-10 · RFP descargado (host cms8.revize.com aprobado) y leído; propuesta armada en 10 págs.

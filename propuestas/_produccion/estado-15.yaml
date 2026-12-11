@@ -1,0 +1,22 @@
+# Estado de las 15 fichas del brief "Licitaciones pendientes y nuevas" del 10/12/2026 (ZIP licitaciones-pendientes-2026-12-10).
+# Retomar con "Seguí con el próximo lote". Fichas: propuestas/<slug>/opportunity.yaml. Horas en Tucumán (UTC-3).
+lote_A:   # 10/12 · enviado por Julio el 11/12
+  - {n: "03", slug: usp-dppc, estado: enviada, pdf: propuestas/usp-dppc/TWO_HUMAN_USP_DPPC_Brand_Development_Updated_Proposal_Addendum1.pdf, nota: "rehecha con el motor, 12 págs.; CAD 26.100 (19.900 sin web)", cierre: "sáb 12/12 02:59"}
+  - {n: "05", slug: chandler-az, estado: enviada, pdf: "propuestas/chandler-az/ED7-918-5161_TWO_HUMAN_Proposal.pdf + ED7-918-5161_TWO_HUMAN_Proposer_Information_and_Offer_Section.pdf", nota: "opción 1; construcción USD 86.700; soporte USD 14.880/año", cierre: "mar 15/12 20:00"}
+  - {n: "08", slug: masigualdad-peru, estado: enviada, pdf: propuestas/masigualdad-peru/TWO_HUMAN_Propuesta_Plataforma_Web_Kit_Notarial_Si_Acepto_Peru.pdf, nota: "en español; USD 4,800", cierre: "vie 18/12"}
+lote_B:   # 11/12 · terminado: 2 PDF (solo quedaban 2 viables)
+  - {n: "09", slug: tcca-pa, estado: lista, pdf: propuestas/tcca-pa/TWO_HUMAN_TCCA_2027_Communications_Proposal.pdf, nota: "15 págs.; base anual USD 61.800 not-to-exceed; triage 12/27", cierre: "vie 18/12 (enviar el 17/12)"}
+  - {n: "12", slug: lund-vt, estado: lista, pdf: propuestas/lund-vt/TWO_HUMAN_Lund_Website_Redesign_RFP_Proposal.pdf, nota: "19 págs.; proyecto USD 19.800; recurrente USD 3.479/año; 3 años USD 30.237; triage 14/27", cierre: "lun 4/1 12:00"}
+proximo_lote:   # sin fichas viables pendientes; solo MAOF si Julio consigue el RFQ
+  - {n: "06", slug: maof, estado: espera_rfq, nota: "elegibles (Melissa Keeney, 08/12: 'International firms may participate'); falta el RFQ", cierre: "jue 17/12 21:00"}
+bloqueadas:   # registradas; no se arman salvo decisión de Julio
+  - {n: "01", slug: serc-winnipeg, motivo: "3 referencias web obligatorias", cierre: "vie 11/12 19:00"}
+  - {n: "02", slug: fvrd, motivo: "carta de WorkSafeBC, seguro, Schedule B con 3 proyectos y referencias, muestras", cierre: "vie 11/12 21:00"}
+  - {n: "04", slug: uct-nmspg, motivo: "10 años, NQF 8, 3 referencias, SARS PIN, B-BBEE", cierre: "sáb 12/12 07:00"}
+  - {n: "06", slug: maof, motivo: "falta el RFQ (PlanetBids): Julio crea la cuenta o autoriza pedírselo a Melissa Keeney", cierre: "jue 17/12 21:00"}
+  - {n: "11", slug: rcaw-wfacsa, motivo: "Required Qualifications: 3+ años liderando campañas de salud pública estatales o multicondado, experiencia con subsidios federales (2 CFR 200), SAM/UEI", cierre: "jue 31/12"}
+  - {n: "13", slug: granville-web, motivo: "mínimo: sitios lanzados de destinos o gobiernos locales, 2 sitios de destino en vivo con resultados y 3 referencias desde 1/2024 (todas las secciones obligatorias)", cierre: "vie 8/1"}
+  - {n: "07", slug: belfast-t2762, motivo: "solo por portal con registro; ITT sin leer", cierre: "18/12"}
+  - {n: "10", slug: build-canada-homes, motivo: "referencias pass/fail, seguros CAD 2M/5M, persona bilingüe, 3 casos"}
+  - {n: "14", slug: granville-marca, motivo: "falta el pliego"}
+  - {n: "15", slug: creative-access-dcc, motivo: "falta el ITT; formulario tfaforms que completa Julio"}

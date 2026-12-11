@@ -1,0 +1,102 @@
+id: masigualdad-peru
+client: Más Igualdad Perú — iniciativa Sí Acepto Perú (Lima)
+title: Diseño, desarrollo e implementación de plataforma web para el Kit Notarial de Sí Acepto Perú
+ref: TdR (convocatoria 27/11 al 18/12/2026)
+status: sent
+mode: express
+deadline: 2026-12-18 23:59 America/Lima
+submit:
+  channel: email
+  to: lcalderon@masigualdad.pe
+  subject: Propuesta – Plataforma web Kit Notarial – TWO&HUMAN
+  format: PDF en español; sin límite de páginas
+  notes: Pide CV o portafolio, propuesta técnica (metodología, tecnologías, cronograma), ejemplos de proyectos web y propuesta económica a todo costo con gastos recurrentes (§7).
+sources:
+- doc: TdR Kit Notarial (4 págs.)
+  where: ZIP 10/12 · 08-MasIgualdad-KitNotarial/TdR-Kit-Notarial-SiAcepto-Peru.pdf
+  read: '2026-12-10'
+  notes: leído completo
+- doc: Gmail hilo 1a236c2e959803e1
+  where: Gmail
+  read: '2026-12-10'
+  notes: 2/12 consulta de Julio sobre equipo con base en Argentina; sin respuesta
+- doc: Brief 10/12, ficha 08
+  where: ZIP 10/12
+  read: '2026-12-10'
+budget:
+  amount: No publicado
+  currency: no indicada
+  usd: null
+  notes: Pagos 30% (18/1), 50% (1/2), 20% (14/2) contra comprobante y aprobación (§6).
+eligibility:
+  foreign_ok: null
+  evidence: El TdR no excluye extranjeros ni pide registros peruanos; la consulta del 2/12 no tuvo respuesta.
+  blockers: []
+format_limits:
+  max_pages: null
+  max_mb: null
+  language: es
+  order: libre
+  forms: []
+mandatory:
+- id: '3'
+  text: 'Perfil: formación afín y experiencia mínima de dos años en sitios web'
+  source: TdR §3
+  status: gap
+  page: equipo (se declara con franqueza)
+- id: '7'
+  text: CV/portafolio, propuesta técnica, ejemplos, propuesta económica
+  source: TdR §7
+  status: ok
+  page: cierre
+evaluation:
+- criterion: Pertinencia técnica y económica (sin pesos)
+  weight: —
+key_facts:
+- Sección dentro de la web institucional en Wix; Kit hoy en Word/PDF; FAQ con preguntas validadas por el equipo; mapa georreferenciado actualizable (§1, §4).
+- Cinco semanas; inicio 11/1/2027; operativa el 14/2/2027; entrevistas el 7/1/2027 (§5, §7).
+- 'Tema sensible (parejas del mismo sexo): datos de las preguntas tratados como sensibles; Ley N.° 29733 de protección de datos personales.'
+differentiators:
+- 'Solo herramientas nativas de Wix: sin costos recurrentes nuevos; el equipo edita sin programar.'
+- Formulario sin nombre obligatorio, consentimiento y acceso restringido.
+risks:
+- 'Piden 2 años de experiencia: como empresa no los tenemos; se dice con franqueza.'
+- 'Sin ejemplos de proyectos web de clientes: solo el concepto.'
+- 'Wix y Velo: confirmar dominio del equipo.'
+- 'Retención de impuestos en Perú a proveedores no domiciliados: puede reducir lo que cobramos.'
+pending_for_julio:
+- 'OK para enviar y precio: USD 4,800 (80 h × 60), pagos 1,440 / 2,400 / 960; garantía de correcciones hasta el 15/3/2027; validez 60 días.'
+- Confirmar que Mariam domina Wix (CMS, Forms, Velo y mapa con marcadores) antes de comprometernos.
+- 'Experiencia de dos años: si Julio o Mariam tienen experiencia personal previa con fechas reales, la sumamos; si no, queda como está.'
+- 'Moneda y comprobante: proponemos USD por transferencia; confirmar con ellos el comprobante y si aplican retención a no domiciliados.'
+- Firma electrónica en la carta y en el cierre.
+- Mail de envío con los LinkedIn de los dos cofundadores como CV.
+triage:
+  scores:
+    eligibility: 2
+    service_fit: 3
+    budget_value: 1
+    experience_gap: 1
+    capacity: 3
+    evaluation_fit: 2
+    competitiveness: 1
+    contract_risk: 3
+    time: 3
+  blockers: []
+  result:
+    score: 19/27
+    priority: Media
+    mode_suggested: standard
+    blockers: []
+    missing: []
+    deadline_tucuman: Sat 19/12 01:59
+    days_left: 8.3
+pricing:
+  basis: USD 60/h
+  hours: 80
+  total: 4800
+  approved_by_julio: false
+log:
+- '2026-12-10 · TdR y Gmail leídos; propuesta en español armada con el motor (8 págs.). El control del motor toma la palabra ''todo'' como TODO: se reescribió ''a todo costo'' como ''con
+  todos los costos incluidos''.'
+- 2026-12-11 · Julio confirmó que la envió.

@@ -1,0 +1,43 @@
+# Ficha de oportunidad: se llena UNA vez leyendo las fuentes; después se trabaja desde acá.
+# Volver a la fuente solo para verificar un dato, resolver una contradicción o cubrir un requisito.
+id: slug-del-cliente
+client: ""
+title: ""                      # nombre de la licitación
+ref: ""                        # número de RFP/licitación
+status: research               # research | triaged | drafting | qa | ready | sent | discarded
+mode: standard                 # express | standard | strategic
+deadline: ""                   # "2026-12-21 09:00 America/New_York" (zona IANA del pliego)
+submit: {channel: "", to: "", subject: "", format: "", notes: ""}   # email/portal/papel, a quién, asunto, formato
+
+sources:                       # cada documento leído, con fecha de lectura; citar página o sección en todo lo demás
+  - {doc: "", where: "", read: "", notes: ""}
+
+budget: {amount: "", currency: "", usd: null, notes: ""}            # usd: número aproximado para el triage
+eligibility: {foreign_ok: null, evidence: "", blockers: []}           # evidence: "Q1, Q&A p.3"
+format_limits: {max_pages: null, max_mb: null, language: en, order: "", forms: []}
+
+mandatory:                     # requisitos obligatorios: id, texto, fuente, estado (ok | gap | na) y página del spec que lo cubre
+  - {id: "", text: "", source: "", status: "", page: ""}
+evaluation:                    # criterios y pesos
+  - {criterion: "", weight: ""}
+
+key_facts: []                  # datos del cliente útiles para la propuesta, cada uno con fuente y fecha
+differentiators: []            # oportunidades de diferenciación concretas
+risks: []                      # riesgos contractuales o de puntaje
+pending_for_julio: []          # decisiones o datos que solo Julio puede dar (precio, firma, seguros, referencias)
+
+triage:
+  scores:                      # 0 a 3 cada uno (3 = mejor). experience_gap 3 = no falta experiencia; contract_risk 3 = riesgo bajo
+    eligibility: null
+    service_fit: null
+    budget_value: null
+    experience_gap: null
+    capacity: null
+    evaluation_fit: null
+    competitiveness: null
+    contract_risk: null
+    time: null
+  blockers: []                 # cualquier bloqueo duro => Descartada (ej. "solo proveedores de EE. UU.")
+
+pricing: {basis: "", hours: null, total: null, approved_by_julio: false}
+log: []                        # una línea por sesión: fecha · qué se hizo · qué falta

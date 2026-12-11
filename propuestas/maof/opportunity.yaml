@@ -1,0 +1,39 @@
+id: maof
+client: MAOF
+title: RFQ 2026 Annual Impact Report
+ref: PlanetBids 148789
+status: blocked
+deadline: 2026-12-17 16:00 America/Los_Angeles
+sources:
+- doc: Brief 'Propuestas que faltan armar' 09/12
+  where: p.7
+  read: '2026-12-09'
+pending_for_julio:
+- Crear cuenta gratuita en PlanetBids y bajar el RFQ, o autorizar pedirlo por mail a Melissa Keeney
+triage:
+  scores:
+    eligibility: 2
+    service_fit: 3
+    budget_value: 1
+    experience_gap: 1
+    capacity: 2
+    evaluation_fit: 1
+    competitiveness: 1
+    contract_risk: 1
+    time: 2
+  blockers:
+  - Falta el RFQ (solo en PlanetBids con registro)
+  - Seguro de responsabilidad profesional USD 1M
+  result:
+    score: 14/27
+    priority: Descartada
+    mode_suggested: standard
+    blockers:
+    - Falta el RFQ (solo en PlanetBids con registro)
+    - Seguro de responsabilidad profesional USD 1M
+    missing: []
+    deadline_tucuman: Fri 18/12 00:00
+    days_left: 8.5
+log:
+- 2026-12-09 · ficha y triage desde el brief y el pliego (lote de 12)
+- 2026-12-10 · Gmail 1a246462e966a6dd: Melissa Keeney (08/12) confirma que pueden participar empresas internacionales si cumplen el RFQ y el contrato. Sigue bloqueada por falta del RFQ.

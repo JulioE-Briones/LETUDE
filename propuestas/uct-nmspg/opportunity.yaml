@@ -1,0 +1,38 @@
+id: uct-nmspg
+client: UCT Nelson Mandela School of Public Governance
+title: Marketing and Communications Consultant
+ref: NMSPG/ToR/2026/11
+status: discarded
+deadline: 2026-12-12 12:00 Africa/Johannesburg
+sources:
+- doc: Brief 'Propuestas que faltan armar' 09/12
+  where: p.5–6
+  read: '2026-12-09'
+triage:
+  scores:
+    eligibility: 0
+    service_fit: 2
+    budget_value: 1
+    experience_gap: 0
+    capacity: 1
+    evaluation_fit: 1
+    competitiveness: 1
+    contract_risk: 2
+    time: 1
+  blockers:
+  - Mínimo 10 años de experiencia + posgrado NQF 8 (§6)
+  - 2 casos con resultados y 3 referencias
+  - SARS PIN y B-BBEE
+  result:
+    score: 9/27
+    priority: Descartada
+    mode_suggested: standard
+    blockers:
+    - Mínimo 10 años de experiencia + posgrado NQF 8 (§6)
+    - 2 casos con resultados y 3 referencias
+    - SARS PIN y B-BBEE
+    missing: []
+    deadline_tucuman: Sat 12/12 07:00
+    days_left: 2.8
+log:
+- 2026-12-09 · ficha y triage desde el brief y el pliego (lote de 12)

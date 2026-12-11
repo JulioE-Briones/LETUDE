@@ -1,0 +1,79 @@
+id: isna-idaho
+client: Idaho School Nutrition Association (ISNA)
+title: RFP Website Redesign and Migration
+ref: RFP 01/12/2026
+status: ready
+mode: express
+deadline: 2026-12-20 15:00 America/Boise
+submit:
+  channel: email
+  to: osmarene@snakeriver.org (Rene Osman)
+  subject: ISNA Website Redesign and Migration Proposal
+  format: PDF
+  notes: 'Instrucciones: 20/12 15:00 MT; portada y tabla: 30/12. Tomar la más temprana. Preguntas hasta 10/12.'
+sources:
+- doc: ISNA-RFP-Website-Redesign.pdf
+  where: ZIP 08
+  read: '2026-12-09'
+  notes: completo
+- doc: Gmail 1a24642954feafd8
+  where: enviado 05/12
+  read: '2026-12-09'
+  notes: consulta firma extranjera; sin respuesta
+budget:
+  amount: no publicado
+  currency: USD
+  usd: 9000
+  notes: estimación propia
+eligibility:
+  foreign_ok: null
+  evidence: '''individual or company''; sin restricción'
+  blockers: []
+mandatory:
+- id: PR
+  text: 2–3 links comparables y 2 referencias profesionales
+  source: Proposal Requirements
+  status: gap
+evaluation:
+- criterion: Experiencia, comprensión, calidad de sitios previos, migración, comunicación, cronograma, costo y valor
+  weight: sin pesos
+key_facts:
+- Wild Apricot + StarChapter; separar migración de contenido de registros de socios, eventos, pagos, email y finanzas
+- Kickoff 02/02/2027; disponibilidad desde dic-2026
+- 30 días de soporte; ISNA conserva propiedad
+risks:
+- Sin links ni referencias
+- Sin experiencia demostrable en Wild Apricot/StarChapter
+- Fecha contradictoria 20/12 vs 30/12
+pending_for_julio:
+- Precio USD 8.400 + opcionales
+- Preguntar antes del 10/12 por la fecha y si aceptan firma extranjera
+triage:
+  scores:
+    eligibility: 2
+    service_fit: 3
+    budget_value: 1
+    experience_gap: 1
+    capacity: 3
+    evaluation_fit: 2
+    competitiveness: 1
+    contract_risk: 3
+    time: 2
+  blockers: []
+  result:
+    score: 18/27
+    priority: Media
+    mode_suggested: express
+    blockers: []
+    missing: []
+    deadline_tucuman: Sun 20/12 19:00
+    days_left: 11.3
+log:
+- 2026-12-09 · ficha y triage desde el brief y el pliego (lote de 12)
+- 2026-12-09 · PDF 11 págs listo (USD 8.400 + opcionales); falta OK de Julio
+pricing:
+  basis: 140 h × tarifa equivalente a USD 60/h
+  hours: 140
+  total: 8400
+  currency: USD
+  approved_by_julio: false

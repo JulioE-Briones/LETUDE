@@ -1,0 +1,20 @@
+# Archivo de costos separado (cuando el pliego pide técnica y precio aparte). Hereda tema, pie y datos del spec técnico.
+base: proposal.yaml              # ruta relativa al spec técnico (no hereda páginas)
+slug: TODO-cliente-cost
+pdf: TODO_Cost_Proposal.pdf
+pages:
+  - {type: cover, layout: duo, icons: [money-bag, calculator], spark2: false, kick: Cost Proposal · TODO, title: "TODO ==one fixed price.==", sub: TODO, for: TODO, date: TODO}
+  - type: price_table
+    kick: 01 · Price (USD)
+    h: "TODO ==itemized.=="
+    tables:
+      - head: [Deliverable, USD]
+        total_label: TODO total
+        total: auto                 # o el número: el build falla si no coincide con la suma
+        rows: [[TODO, TODO, 0], [TODO, TODO, 0]]
+    options: []                     # opcional: tarjetas como en pricing
+  - type: cards
+    kick: 02 · Terms
+    h: Clear terms, ==no surprises.==
+    icon: tick
+    items: [[Payments, TODO, ""], [Validity, 90 days from the deadline., ""], [Invoicing and tax forms, "U.S. dollars; IRS Form W-8BEN-E as a foreign vendor.", ""]]

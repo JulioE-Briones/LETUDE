@@ -1,0 +1,335 @@
+slug: usp-dppc-brand-cad
+title: Know the Line — TWO&HUMAN × DPPC
+foot: Utility Safety Partners · DPPC Brand Development RFP
+pdf: TWO_HUMAN_USP_DPPC_Brand_Development_Updated_Proposal_Addendum1.pdf
+checks: {must_include: ["$26,100", "CAD", "six months"]}
+lang: en
+format: letter
+css: ''
+theme:
+  vars: --bg:#f5f7fa;--ink:#13233a;--mut:#56657a;--p1:#1f3a5f;--p2:#f26b21;--t1:#e4ebf4;--hl:#ffd2b8;--hl2:#ffc23d;--b1:#d4deea;--b2:#ffe0cc;--g1:#13233a;--g2:#1f3a5f;--g3:#f26b21;
+  spark:
+  - '#f26b21'
+  - '#2e8b57'
+  tapes:
+  - 2
+  - 4
+  - 6
+  tex_light: concrete
+  tex_grad: halftone-orange
+pages:
+- type: cover
+  kick: Revised proposal · DPPC Brand Development RFP · Addendum of November 25, 2026
+  title: Know the line. <span class="mk">Prove it.</span>
+  sub: 'A brand for the Damage Prevention Professional Certification that a field crew, an employer and a regulator trust on sight: five phases, a public website and a governance manual, priced in Canadian
+    dollars.'
+  for: Utility Safety Partners · DPPC<br>Attn. Michael Sullivan and Coral Lukaniuk
+  date: December 2026
+  icons:
+  - - medal
+    - width:3in;right:0.6in;top:1.0in
+  - - sheild
+    - width:1.5in;right:2.9in;top:5.0in
+  - - map-pin
+    - width:1.4in;right:0.8in;top:5.2in
+- type: heard
+  icon: chat-bubble
+  kick: 01 · What we heard
+  h: A new profession <span class="mk">needs a brand worth earning.</span>
+  stats:
+  - - '5'
+    - phases, as revised by the Addendum of November 25
+  - - CA · US
+    - launch markets, with the UK, Australia and Mexico ahead
+  - - CORE
+    - one certification across damage prevention roles
+  - - CEUs
+    - continuing education keeps the credential current
+  left: 'Brand development for the DPPC in five phases: discovery, strategy, naming and identity, development, and brand governance and management, including a public website that builds awareness of the
+    program.'
+  right: Holding the DPPC means something to an employer or a regulator in Canada and the U.S., the brand reads on a hard hat and a phone, and USP governs it without depending on an agency.
+  sources: 'Sources: DPPC Brand Development RFP and Addendum (Nov 25, 2026); utilitysafety.ca: DPPC Learning Centre, Damage Prevention Professional Backgrounder (June 2026), Advisory Council page (July
+    2026).'
+- type: asks
+  icon: file-text
+  kick: 02 · What the RFP really asks
+  h: What the Addendum <span class="mk">makes clear.</span>
+  items:
+  - - Naming in Phase 3
+    - DPPC is today's descriptor; naming and brand strategy are part of the work.
+    - Name options, screened
+    - false
+  - - A purpose-built website
+    - Public awareness and information first; certification systems can plug in later.
+    - WordPress, ready to grow
+    - false
+  - - French and Spanish
+    - English first, with translation priced in or a phased plan stated clearly.
+    - Spanish in-house · French phased
+    - false
+  - - Governance and trademarks
+    - Phase 5 covers standards, mark usage and trademark considerations.
+    - Governance manual
+    - true
+  cols: 4
+  confirm: stakeholders USP will introduce · certification framework details · timing of the first public announcement
+- type: steps
+  kick: 03 · Our solution
+  h: Five phases, <span class="mk">each closed by your approval.</span>
+  items:
+  - - zoom
+    - Discover
+    - Interviews across field, utility, municipal and regulatory roles.
+  - - target
+    - Position
+    - Strategy, audiences and brand architecture with USP.
+  - - paint-kit
+    - Name and design
+    - Name options, then three identity routes in week 6.
+  - - sheild
+    - Govern
+    - Standards, mark usage rules and trademark guidance.
+  chips:
+  - Canada and U.S. first
+  - Ready for three languages
+  - WCAG 2.1 AA
+  - USP owns everything
+- type: concept
+  kick: 04 · Preliminary concept
+  h: One line, <span class="mk">from the dig site to the badge.</span>
+  html: '<div style="display:grid;grid-template-columns:1.35fr 1fr;gap:20px;align-items:start">
+
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>DPPC · public website</span></div>
+
+    <div style="background:linear-gradient(120deg,#13233a,#1f3a5f);color:#fff;padding:16px 16px 26px;position:relative;overflow:hidden">
+
+    <div style="position:absolute;left:0;right:0;bottom:12px;border-top:2px dashed #f26b21;opacity:.85"></div>
+
+    <div style="font:700 7pt IT;letter-spacing:.16em;color:#ffb38a">DAMAGE PREVENTION PROFESSIONAL CERTIFICATION</div>
+
+    <div style="font:800 18pt/1.02 ID;margin-top:6px">Know the line.<br>Prove it.</div>
+
+    <p style="font-size:7.4pt;color:#d3dcea;margin:6px 0 0">The credential for the people who keep what is underground safe.</p></div>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:10px 12px 12px">
+
+    <div style="border:1px solid #e6e8ee;border-radius:9px;padding:8px;font-size:7pt"><b style="display:block;font:800 8.2pt ID;color:#1f3a5f">Why certify</b>For you and your employer<br><span style="color:#f26b21;font-weight:700">Learn
+    more →</span></div>
+
+    <div style="border:1px solid #e6e8ee;border-radius:9px;padding:8px;font-size:7pt"><b style="display:block;font:800 8.2pt ID;color:#1f3a5f">Who it is for</b>Locators, excavators, utilities<br><span style="color:#f26b21;font-weight:700">See
+    roles →</span></div>
+
+    <div style="border:1px solid #e6e8ee;border-radius:9px;padding:8px;font-size:7pt"><b style="display:block;font:800 8.2pt ID;color:#1f3a5f">CORE competencies</b>The standard, explained<br><span style="color:#f26b21;font-weight:700">Explore
+    →</span></div></div></div>
+
+    <div style="display:grid;gap:12px">
+
+    <div class="card" style="display:flex;gap:12px;align-items:center;padding:12px">
+
+    <div style="flex:none;width:0.95in;height:0.95in;border-radius:50%;background:#1f3a5f;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;border:4px solid #f26b21;font:800
+    12pt ID">DPPC<span style="font:700 5.4pt IT;letter-spacing:.12em;color:#ffb38a;margin-top:2px">CERTIFIED · CORE</span></div>
+
+    <div style="font-size:7.4pt"><b style="font:800 9pt ID;display:block">Digital badge</b>For LinkedIn and email signatures, with a verification link.</div></div>
+
+    <div style="background:#1f3a5f;border-radius:12px;padding:12px 14px;color:#fff;position:relative;overflow:hidden">
+
+    <div style="position:absolute;right:14px;top:14px;width:30px;height:30px;border-radius:50%;border:3px solid #f26b21"></div>
+
+    <div style="font:700 6.6pt IT;letter-spacing:.14em;color:#ffc23d">DPPC · CORE</div>
+
+    <div style="font:800 12pt ID;margin-top:16px">Jordan Taylor</div><div style="font-size:6.8pt;color:#cfd9e2">Wallet card · certification no. and renewal date</div></div>
+
+    <div class="card" style="padding:10px 12px;font-size:7.2pt"><b>Hard hat decal</b> · a one-colour mark that reads at a glance on site</div></div></div>'
+  note: Preliminary route prepared for this proposal, not a final design. It echoes USP's own question, "Where's the line?". The name on the card is illustrative.
+- type: brands
+  kick: 05 · Brand presence
+  h: A credential is a brand <span class="mk">people wear.</span>
+  side: We design every touchpoint a brand needs. For the DPPC, that standard covers the certificate, the badge, the wallet card, the hard hat and the website.
+  brands:
+  - - traza
+    - TRAZA
+    - Urban accessories
+  - - ayven
+    - AYVEN
+    - Performance apparel
+  - - atelier-lorenzo
+    - Atelier Lorenzo
+    - Leather atelier
+  - - paleta-loca
+    - Paleta Loca
+    - Ice cream
+  - - el-taco-club
+    - El Taco Club
+    - Restaurant
+  - - serena-ritual
+    - Serena Ritual
+    - Spa and wellness
+- type: cards
+  icon: cube
+  kick: 06 · Scope and deliverables
+  h: Five phases, <span class="mk">one launch-ready brand.</span>
+  items:
+  - - 1 · Discovery
+    - Kickoff workshop, 8–10 interviews across field, utility, municipal and regulatory roles, review of comparable certifications.
+    - Discovery report
+  - - 2 · Strategy
+    - Positioning, audiences, value proposition and brand architecture with USP, for Canada and the U.S.
+    - Strategy approved
+  - - 3 · Naming and identity
+    - Naming and brand strategy, name and descriptor options with screening, three identity routes, one refined over two rounds.
+    - Identity approved
+  - - 4 · Launch kit
+    - Certificate, digital badge, wallet card, email and social templates, launch messaging.
+    - Launch kit
+  - - 4 · Website
+    - Public WordPress site for awareness and information, accessible and ready for future integrations.
+    - Website live
+  - - 5 · Governance
+    - Brand standards, mark usage rules for holders and employers, trademark considerations, staff training.
+    - Governance manual
+  cols: 3
+  note: trademark searches and filings handled by USP's counsel · stock photos, paid fonts and hosting paid by USP at cost · French translation in a later phase, see the investment page · two revision rounds
+    per deliverable.
+- type: timeline
+  icon: calender
+  kick: 07 · Timeline and success measures
+  h: Sixteen weeks, <span class="mk">launch-ready.</span>
+  phases:
+  - - Weeks 1–3
+    - Discovery
+    - - Kickoff workshop
+      - Stakeholder interviews
+      - Discovery report
+  - - Weeks 4–5
+    - Strategy
+    - - Positioning and audiences
+      - Brand architecture
+      - USP approval
+  - - Weeks 6–9
+    - Naming and identity
+    - - Name options
+      - Three routes, week 6
+      - Final identity
+  - - Weeks 10–16
+    - Development and governance
+    - - Launch kit and website
+      - Governance manual
+      - Training and handover
+  note: Sixteen weeks from kickoff. With no fixed launch date yet, the plan lets USP announce the brand as soon as the foundation is approved. Alberta is 4 hours behind us, so we meet in the Calgary morning.
+  kpis:
+  - Stakeholders recognize and trust the mark
+  - One name and identity approved
+  - Launch kit ready before the announcement
+  - Clear rules for using the Certified mark
+- type: team
+  id: team
+  kick: 08 · Team and the questions you should ask
+  h: Founder-led, <span class="mk">and ready for hard questions.</span>
+  julio_role: Strategy, naming and identity lead
+  julio_bio: Single point of contact. Leads discovery, strategy, naming, the identity routes and the governance manual. About 9 hours a week over the 16 weeks.
+  mariam_bio: Leads the website, the digital badge and certificate system, templates and accessibility checks. About 10 hours a week over the 16 weeks.
+  qa:
+  - - How will you learn damage prevention?
+    - 'From the people who do it: interviews across field crews, locators, utilities, municipalities and regulators, plus USP''s certification framework, before any design.'
+  - - Who does the work? Any subcontractors?
+    - The two founders do all the work. French translation, when USP is ready, would go to a professional translator that USP approves in advance.
+  - - How do we choose a name safely?
+    - Name options are screened for meaning in English, French and Spanish and for obvious conflicts; final trademark searches go through USP's counsel.
+  - - Client references?
+    - Not for comparable work yet, and we will not present other work as if it were. The concept on page 5 shows our thinking, and USP pays only for phases it approves.
+- type: pricing
+  icon: money-bag
+  kick: 09 · Investment (CAD)
+  h: Five phases, <span class="mk">priced in Canadian dollars.</span>
+  options:
+  - name: Brand system
+    price: $19,900
+    unit: CAD
+    sub: Phases 1–5, website by others
+    items:
+    - Discovery and strategy
+    - Naming and identity
+    - Launch kit
+    - Governance manual
+    recommended: false
+  - name: Brand system + website
+    price: $26,100
+    unit: CAD
+    sub: Phases 1–5 · 16 weeks
+    items:
+    - Everything in Brand system
+    - Public WordPress website
+    - Spanish versions of key assets
+    - Staff training
+    recommended: true
+  - name: Brand stewardship
+    price: $850
+    unit: CAD/month
+    sub: optional, after launch
+    items:
+    - Website care and updates
+    - New templates as needed
+    - Mark usage reviews
+    recommended: false
+  guarantee: <b>Route guarantee.</b> If none of the three identity routes works for USP after the agreed revisions, we develop a fourth at no extra cost.
+  note: 'Brand system + website: discovery 3,300 · strategy 3,000 · naming and identity 6,300 · launch kit 4,500 · website 6,200 · governance and management 2,800. French translation, phased: quoted per
+    word through a USP-approved translator before Phase 4 ends. Canadian dollars · guaranteed for 6 months · paid by approved phase · third-party costs at cost, no markup.'
+- type: price_table
+  id: detail
+  kick: 09 · Investment detail (CAD)
+  h: Every cost by phase, ==and nothing hidden.==
+  tables:
+    - head: ["Brand system + website · by phase", CAD]
+      currency: "$"
+      total_label: Total · guaranteed for six months
+      total: 26100
+      rows:
+        - ["1 · Discovery", "Kickoff workshop, 8–10 stakeholder interviews, discovery report", 3300]
+        - ["2 · Strategy", "Positioning, audiences, value proposition, brand architecture", 3000]
+        - ["3 · Naming and identity", "Name options and screening, three routes, two rounds", 6300]
+        - ["4 · Development: launch kit", "Certificate, digital badge, wallet card, templates, Spanish key assets", 4500]
+        - ["4 · Development: website", "Public WordPress site, accessible, ready for integrations", 6200]
+        - ["5 · Governance and management", "Brand standards, mark usage, trademark considerations, training", 2800]
+    - head: ["Other costs, taxes and payments", " "]
+      rows:
+        - ["Third-party costs", "Stock images, paid fonts, hosting; trademark searches by USP's counsel", "At cost, no markup"]
+        - ["French translation, phased", "Professional translator approved by USP, quoted per word before Phase 4 ends", "Quoted separately"]
+        - ["Travel and meetings", "All work remote; workshops and interviews by video", "CAD 0"]
+        - ["Applicable taxes", "Prices exclude GST; GST is added only where TWO&amp;HUMAN must charge it", "As required by law"]
+        - ["Optional after launch", "Brand stewardship: website care, new templates, mark usage reviews", "CAD 850 / month"]
+        - ["Payment milestones", "Invoiced as USP approves each phase: 3,300 · 3,000 · 6,300 · 10,700 · 2,800", "By phase"]
+  note: "Brand system without the website: CAD 19,900. Workshops and meetings are included in each phase. Prices in Canadian dollars, guaranteed for six months from the date of submission."
+- type: close
+  icon: medal
+  kick: 11 · Compliance, company profile and signature
+  h: Ready to help the DPPC <span class="mk">earn its place on every job site.</span>
+  rows:
+  - - Five phases, as revised by the Addendum
+    - 'Yes'
+  - - Naming and brand strategy in Phase 3
+    - 'Yes'
+  - - Public website, WordPress
+    - 'Yes'
+  - - French and Spanish
+    - Spanish included · French phased
+  - - Governance and trademark considerations
+    - 'Yes'
+  - - Budget by phase, in CAD
+    - 'Yes'
+  - - Prices guaranteed 6 months
+    - 'Yes'
+  - - Subcontractors
+    - None; French translator approved by USP
+  - - Company profile
+    - Owned by its two co-founders · Tucumán, Argentina · founded 2026
+  - - Client references
+    - Not yet for comparable work (page {{page:team}})
+  - - Signed for TWO&amp;HUMAN
+    - <span style="font:italic 700 12pt Georgia,serif">Julio Briones</span> · Co-founder · e-signed, December 2026
+  next:
+  - - Submission
+    - To both addresses in the Addendum, before December 11, 11:59 pm Alberta time.
+  - - Interview
+    - A walk-through of the routes and the plan.
+  - - Kickoff
+    - Discovery starts in week 1.
