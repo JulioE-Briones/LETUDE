@@ -1,0 +1,121 @@
+id: tcca-pa
+client: Tri County Community Action (TCCA), Harrisburg, Pensilvania (EE. UU.)
+title: 2027 Outsourced Communications Management & Capacity-Building Partnership
+ref: RFP emitido 19/11/2026
+status: ready
+mode: standard
+deadline: 2026-12-18 23:59 America/New_York
+submit:
+  channel: email
+  to: 'communications@cactricounty.org (contacto: Ashley Andyshak Hayes, Chief Development Officer, aandyshakhayes@cactricounty.org)'
+  subject: TCCA 2027 Communications RFP
+  format: Un PDF; máx. 15 págs. sin muestras, referencias ni términos (p. 4)
+  notes: Responder también las 6 preguntas finales (p. 6). Declarar conflictos de interés (p. 6).
+sources:
+- doc: RFP TCCA 2027 Communications (6 págs.)
+  where: ZIP 10/12 · 09-TCCA-Pensilvania/TCCA-RFP-2027-Communications.pdf
+  read: '2026-12-11'
+  notes: leído completo
+- doc: 'Gmail: búsqueda cactricounty / TCCA'
+  where: Gmail
+  read: '2026-12-11'
+  notes: sin hilos; no les escribimos
+- doc: Brief 10/12, ficha 09
+  where: ZIP 10/12
+  read: '2026-12-11'
+  notes: 'el brief dice 5-6 h de diferencia; Harrisburg está en ET: son 2 h (1 h con horario de verano)'
+budget:
+  amount: No publicado (p. 5)
+  currency: USD
+  usd: 60000
+  notes: Precio itemizado en 5 bloques, con total anual base y tope not-to-exceed sin opcionales.
+eligibility:
+  foreign_ok: null
+  evidence: El RFP no menciona firmas extranjeras ni registros.
+  blockers: []
+format_limits:
+  max_pages: 15
+  max_mb: null
+  language: en
+  order: encabezados de 'Proposal Content' (p. 4-5)
+  forms: []
+mandatory:
+- id: PC
+  text: Encabezados de Proposal Content, máx. 15 págs.
+  source: p. 4-5
+  status: ok
+  page: todas
+- id: PR
+  text: Precios itemizados en 5 bloques + opcionales + NTE base
+  source: p. 5
+  status: ok
+  page: pricing, options
+- id: Q6
+  text: 6 preguntas para los oferentes
+  source: p. 6
+  status: ok
+  page: questions
+- id: REF
+  text: 3 ejemplos comparables y 3 referencias
+  source: p. 4-5
+  status: gap
+  page: se declara con franqueza
+evaluation:
+- criterion: Calificaciones y experiencia (ONG / acción comunitaria)
+  weight: —
+- criterion: Alineación con la misión
+  weight: —
+- criterion: Enfoque y capacidad
+  weight: —
+- criterion: Desempeño pasado y referencias
+  weight: —
+- criterion: Costo y valor
+  weight: —
+- criterion: Sostenibilidad y traspaso
+  weight: —
+- criterion: Diversidad empresarial
+  weight: —
+key_facts:
+- 'Agencia de acción comunitaria de Cumberland, Dauphin y Perry; misión: ''build on the strengths of individuals and families, provide solutions, and empower people to move out of poverty''
+  (p. 1).'
+- Contrato 4/1/2027 a 31/12/2027; socio de comunicaciones mientras preparan un Communications Manager interno (p. 1).
+- Mothers & Families Brunch 2027 obligatorio en la base; GHLC y Taste of the Hill opcionales (p. 2-3).
+- 'Hitos: 30 días inventario; día 60 auditoría y borrador; día 90 plan aprobado; mes 6 biblioteca; mes 9 recomendaciones; últimos 60 días traspaso (p. 3-4).'
+risks:
+- 'Sin ejemplos comparables ni referencias de ONG en EE. UU.: puntaje bajo en experiencia y desempeño pasado.'
+- 'Cobertura presencial de eventos: no la hacemos; se ofrece con un fotógrafo local al costo.'
+- 'Producción diaria en inglés para una ONG local: carga de trabajo continua de 70 h/mes.'
+pending_for_julio:
+- 'OK para enviar y precios: base anual USD 61.800 not-to-exceed (70 h/mes × 12 = 50.400 + únicos 11.400); opcionales aparte.'
+- 'Capacidad: ~45 h/mes de Julio y ~25 h/mes de Mariam durante todo 2027, más proyectos únicos.'
+- 'Sin referencias ni ejemplos de clientes: se dice con franqueza; las muestras son de esta propuesta.'
+- 'Conflictos de interés: ''None''. Confirmar.'
+- Firma electrónica en el cierre.
+triage:
+  scores:
+    eligibility: 2
+    service_fit: 2
+    budget_value: 2
+    experience_gap: 0
+    capacity: 1
+    evaluation_fit: 1
+    competitiveness: 0
+    contract_risk: 2
+    time: 2
+  blockers: []
+  result:
+    score: 12/27
+    priority: Baja
+    mode_suggested: standard
+    blockers: []
+    missing: []
+    deadline_tucuman: Sat 19/12 01:59
+    days_left: 8.2
+pricing:
+  basis: USD 60/h todos los roles
+  hours: 1030
+  total: 61800
+  approved_by_julio: false
+log:
+- 2026-12-11 · RFP leído completo; Gmail sin hilos; propuesta armada con el motor.
+- 2026-12-11 · PDF de 15 págs. generado y revisado (2 rondas).

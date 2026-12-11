@@ -1,0 +1,134 @@
+id: lund-vt
+client: Lund (South Burlington, Vermont, EE. UU.), ONG de niños y familias
+title: Website Redesign, Development, Hosting, and Support
+ref: RFP emitido 9/11/2026
+status: ready
+mode: standard
+deadline: 2027-01-04 10:00 America/New_York
+submit:
+  channel: email
+  to: ericb@lundvt.org y yvonnel@lundvt.org (los dos en el mismo mail)
+  subject: Lund Website Redesign RFP Proposal - TWO&HUMAN
+  format: Un solo PDF; secciones 1 a 16 de §9 en ese orden (p. 6-7)
+  notes: Respuestas a consultas (14/12) solo para quienes preguntaron o pidieron el RFP; no es nuestro caso.
+sources:
+- doc: RFP Lund Website Redesign (8 págs.)
+  where: ZIP 10/12 · 12-Lund-Vermont/Lund-Website-Redesign-RFP.pdf
+  read: '2026-12-11'
+  notes: leído completo
+- doc: 'Gmail: búsqueda lundvt / Lund Website'
+  where: Gmail
+  read: '2026-12-11'
+  notes: sin hilos; no les escribimos
+- doc: Brief 10/12, ficha 12
+  where: ZIP 10/12
+  read: '2026-12-11'
+- doc: Kinsta, precios de hosting single-site
+  where: kinsta.com/pricing (vía búsqueda)
+  read: '2026-12-11'
+  notes: USD 35/mes facturación mensual; ~USD 30/mes anual
+- doc: Relevanssi Premium
+  where: relevanssi.com/buy-premium (vía búsqueda)
+  read: '2026-12-11'
+  notes: EUR 100/año; lee el contenido de PDF y Word por un servicio externo
+- doc: Gravity Forms Basic
+  where: gravityforms.com/pricing (vía búsqueda)
+  read: '2026-12-11'
+  notes: USD 59/año, 1 sitio
+budget:
+  amount: Objetivo aprox. USD 20.000 para el proyecto único, aceptado antes del 30/6/2027 (§7, p. 5)
+  currency: USD
+  usd: 20000
+  notes: Hosting, mantenimiento, soporte y licencias aparte, con totales de año 1 y de 3 años; opcionales aparte.
+eligibility:
+  foreign_ok: null
+  evidence: El RFP no excluye firmas extranjeras ni pide registros; pueden pedir un acuerdo de confidencialidad (§12).
+  blockers: []
+format_limits:
+  max_pages: null
+  max_mb: null
+  language: en
+  order: §9, secciones 1 a 16
+  forms: []
+mandatory:
+- id: S9
+  text: 16 secciones de §9 en orden
+  source: p. 6-7
+  status: ok
+  page: todas
+- id: PR
+  text: Precio único por fase, recurrentes itemizados, año 1 y 3 años, renovaciones, tarifas, calendario de pagos y cantidades
+  source: §7 y §9.12
+  status: ok
+  page: pricing, payments
+- id: SENS
+  text: Formularios sensibles en plataforma segura aprobada y sin rastreo
+  source: §5.8, §5.12, §6
+  status: ok
+  page: platform, success
+- id: REF
+  text: 3 sitios similares en vivo y 3 referencias
+  source: §9.3 y §9.14
+  status: gap
+  page: se declara con franqueza
+evaluation:
+- criterion: Experiencia y portfolio, incluido trabajo con ONG
+  weight: 25%
+- criterion: Enfoque, estrategia de contenido y colaboración
+  weight: 20%
+- criterion: Propiedad, sin dependencia y facilidad de mantenimiento
+  weight: 15%
+- criterion: Costo y valor
+  weight: 20%
+- criterion: Hosting, soporte y capacitación
+  weight: 10%
+- criterion: Referencias
+  weight: 10%
+key_facts:
+- 'Tres divisiones: Adoption, Clinical Treatment Services, Parent Child Center Services; misión ''Lund strengthens families so children can thrive'' (p. 1).'
+- 'Encuesta 2/9–5/10/2026, 75 respuestas: el problema principal es encontrar la información (p. 2).'
+- 'Base de contenido: ~40 páginas, 40 posts, 80 imágenes, Microsoft Forms y PDF rellenables; embed de Blackbaud (§5.0).'
+- 'Líder del proyecto: Natasha Payton; contacto técnico: Eric Bronson (§5.1).'
+- Entrevistas 11–22/1/2027; selección 29/1/2027 (§8).
+risks:
+- 'Experiencia y portfolio (25 %) y referencias (10 %): no tenemos sitios en vivo ni referencias; perdemos hasta un tercio del puntaje.'
+- 'Cronograma ajustado: aceptación antes del 30/6 si arrancamos el 15/2 y Lund responde en 5 días hábiles.'
+- 'Formularios sensibles con datos de salud: los dejamos en la plataforma que apruebe Lund; nunca pasan por WordPress.'
+- 'Soporte desde Argentina en horario del Este: cubierto (2 h de diferencia en invierno), sin guardia 24/7 propia.'
+pending_for_julio:
+- 'OK para enviar y precios: proyecto USD 19.800 (330 h); hosting, licencias y mantenimiento USD 3.479/año; total 3 años USD 30.237.'
+- 'Mantenimiento: 4 h/mes a USD 240, con respuesta de 2 h hábiles para urgencias de lunes a viernes 9–17 ET.'
+- 'Sin sitios en vivo ni referencias: se dice con franqueza; el concepto de la propuesta es propio.'
+- Términos de muestra resumidos en la propuesta, sin datos legales de la empresa; contrato final a firmar.
+- Si querés ver las respuestas del 14/12, hay que pedirle el RFP a los contactos (necesita tu OK).
+- Firma electrónica en el cierre.
+triage:
+  scores:
+    eligibility: 2
+    service_fit: 3
+    budget_value: 1
+    experience_gap: 0
+    capacity: 2
+    evaluation_fit: 1
+    competitiveness: 0
+    contract_risk: 2
+    time: 3
+  blockers: []
+  result:
+    score: 14/27
+    priority: Baja
+    mode_suggested: standard
+    blockers: []
+    missing: []
+    deadline_tucuman: Mon 04/01 12:00
+    days_left: 24.6
+pricing:
+  basis: USD 60/h todos los roles
+  hours: 330
+  total: 19800
+  recurring_year: 3479
+  three_year_total: 30237
+  approved_by_julio: false
+log:
+- 2026-12-11 · RFP leído completo; Gmail sin hilos; precios de licencias consultados; propuesta armada con el motor.
+- 2026-12-11 · PDF de 19 págs. generado y revisado (2 rondas).

@@ -1,0 +1,255 @@
+slug: tcca-communications
+title: 2027 Communications Partnership Proposal — TWO&HUMAN × Tri County Community Action
+foot: Tri County Community Action · 2027 Outsourced Communications Management & Capacity-Building Partnership
+pdf: TWO_HUMAN_TCCA_2027_Communications_Proposal.pdf
+lang: en
+format: letter
+theme: {preset: green-orange}
+limits: {max_pages: 16, max_mb: 20}
+checks: {must_include: ["$61,800", "$4,200", "$11,400", "Mothers & Families Brunch", "None"]}
+requirements:
+  - {id: "1", text: "Understanding of TCCA, mission and outsourcing objective", covered_by: understanding}
+  - {id: "2", text: "Nonprofit/community experience and three examples", covered_by: experience}
+  - {id: "3", text: "30/60/90-day plan and 12-month approach", covered_by: plan}
+  - {id: "4", text: "Deliverables matrix", covered_by: deliverables}
+  - {id: "5", text: "Named team, roles, effort, subcontractors", covered_by: team}
+  - {id: "6", text: "Inclusive, accessible, strengths-based examples", covered_by: samples}
+  - {id: "7", text: "Measurement, reporting, quality assurance", covered_by: dashboard}
+  - {id: "8", text: "Capacity-building and handoff", covered_by: handoff}
+  - {id: "9", text: Three client references, covered_by: close}
+  - {id: "10", text: "Itemized pricing, options, terms, ownership", covered_by: pricing}
+  - {id: "Q", text: Six questions for respondents, covered_by: questions}
+pages:
+  - type: cover
+    kick: Proposal · 2027 Communications Partnership
+    title: A steady voice for 2027, ==a strong start for 2028.==
+    sub: Day-to-day communications for Tri County Community Action through 2027, the Mothers & Families Brunch campaign, and the plan, systems and files your future Communications Manager will run from day one.
+    for: Tri County Community Action<br>Attn. Ashley Andyshak Hayes, Chief Development Officer
+    date: December 2026
+    icons: [megaphone, null, heart]
+  - type: letter
+    id: letter
+    kick: Cover letter
+    h: Communications that respect people, ==and systems that outlast us.==
+    salutation: Dear Ms. Andyshak Hayes and the selection team,
+    size: 9.5pt
+    esign: true
+    paragraphs:
+      - "TWO&amp;HUMAN is a two-person marketing and software studio founded in 2026 in San Miguel de Tucumán, Argentina, working in English. We would be TCCA's day-to-day communications partner for 2027 and, just as important, leave behind the plan, systems and files a future Communications Manager can run from day one."
+      - "**Julio Briones** is your senior strategic lead and day-to-day contact: strategy, writing, stories, media and the Brunch campaign. **Mariam Neme** leads digital and design: social scheduling, the newsletter, website updates, templates, accessibility and the monthly dashboard (page {{page:team}})."
+      - "We have not yet worked for a community action agency, and we have no client references or comparable examples to give. We prefer to say that plainly. The samples on pages {{page:samples}} and {{page:dashboard}} were written for this proposal, and TCCA can end the contract on 30 days' notice."
+      - "The annual base, including the Mothers &amp; Families Brunch, is **$61,800**, not to exceed: $4,200 a month for 70 hours of core work plus $11,400 of one-time projects. Every option is priced separately (pages {{page:pricing}}–{{page:options}})."
+      - "Contact: julio@twoandhuman.com · +54 381 509 8972 (two hours ahead of Eastern Time in winter, one in summer)."
+  - type: heard
+    id: understanding
+    kick: 1 · Understanding of TCCA and the outsourcing objective
+    h: A partner for one year, ==a foundation for many.==
+    stats:
+      - ["3", "counties served: Cumberland, Dauphin and Perry, in central Pennsylvania"]
+      - ["12 months", "of day-to-day communications, January 4 to December 31, 2027"]
+      - ["Month 9", "when we recommend the scope and onboarding of the future Communications Manager"]
+      - ["60 days", "of full handoff at the end of the year: files, accounts, metrics and orientation"]
+    left_title: What we read
+    left: TCCA builds on the strengths of individuals and families, from early childhood to housing and financial empowerment. Its communications have to make complex issues clear, respect the dignity of the people it serves, and show both the realities of poverty and the paths to lasting change.
+    right_title: What this year has to leave behind
+    right: Timely, accurate communications while the role is outsourced, and a foundation that outlasts us. That means an approved plan, a recognizable voice, reusable templates, documented workflows, clean metrics and a full handoff to the Communications Manager TCCA hires.
+    sources: "Source: TCCA RFP, 2027 Outsourced Communications Management & Capacity-Building Partnership (November 19, 2026)."
+  - type: cards
+    id: experience
+    kick: 2 · Relevant experience and examples of comparable work
+    h: Who we are, ==and what we can and cannot show.==
+    icon: chat-bubble
+    cols: 3
+    items:
+      - ["TWO&amp;HUMAN", "A marketing and software studio founded in 2026 in San Miguel de Tucumán, Argentina: a two-person small business owned and run by its co-founders, working in English and Spanish.", Firm]
+      - ["What we do in-house", "Communications plans, writing and editing, social media, newsletters and email, collateral and templates, websites, accessibility and analytics dashboards.", Services]
+      - ["Founders' experience", "Julio has coordinated marketing deliverables, revisions and quality control for international B2B and B2C clients. Mariam is a software engineer who leads websites, analytics and accessibility.", Individual]
+      - ["Nonprofit and Community Action work", "We have not yet worked for a community action agency or a U.S. nonprofit. We will learn TCCA's programs from its staff in the first 30 days, before we write for them.", Honest answer]
+      - ["Three examples of comparable work", "We have no client examples to show. Pages {{page:samples}} and {{page:dashboard}} show work made for this proposal: strengths-based language, a sample post and a sample dashboard.", Samples]
+      - ["Why a small remote team can work", "Two named people doing the work, one shared task board, written status every week, and every account and file kept in TCCA's hands from the first day.", Fit]
+  - type: timeline
+    id: plan
+    kick: 3 · First 30/60/90 days and 12-month approach
+    h: Plan first, produce every week, ==hand off by December.==
+    phases:
+      - ["First 30 days", "Kickoff and inventory", ["Interviews with leadership and program staff", "Channel and account inventory", "Interim production plan; posting continues"]]
+      - ["By day 60", "Audit and proposed plan", ["Website, social, newsletter and accessibility audit", "Baseline metrics", "Proposed integrated 2027 plan"]]
+      - ["By day 90", "Approved plan", ["Plan, editorial calendar and workflows", "Initial templates", "First quarterly review"]]
+      - ["Months 4 to 12", "Run, build, hand off", ["Monthly production and dashboard", "Library by month 6; role advice by month 9", "Full handoff in the final 60 days"]]
+    note: "Balance: 12 of the 70 monthly hours are reserved for strategy, measurement and capacity-building and protected on the task board. Production follows the editorial calendar. Brunch dates are set by TCCA."
+    kpis: [Plan approved by day 90, Library by month 6, Role advice by month 9, Full handoff by December 31]
+  - type: matrix
+    id: deliverables
+    kick: 4 · Deliverables matrix
+    h: What TCCA gets, ==how often, and what we need from you.==
+    columns: [Deliverable, Frequency and volume, Responsible, TCCA input]
+    last_right: false
+    rows:
+      - ["Social media", "16 posts a month on 3 agreed channels; weekday monitoring", "Mariam; Julio writes", "Photos, consents, program news"]
+      - ["Newsletter and e-blasts", "1 newsletter and up to 2 e-blasts a month", "Julio writes; Mariam builds", "Program news; approval"]
+      - ["Website updates", "Up to 6 hours a month", "Mariam", "Requests; approval"]
+      - ["Collateral and design", "2 pieces a month: flyers, one-pagers, infographics, slides", "Mariam designs; Julio writes", "Content; brand files"]
+      - ["Stories and impact narratives", "1 a month, with consent", "Julio", "Introductions; consent forms"]
+      - ["Press releases and media", "Up to 1 a month, plus routine requests", "Julio", "Spokesperson time; approval"]
+      - ["Dashboard and report", "Monthly; quarterly review", "Mariam; Julio", "Account access; 1 hour a quarter"]
+      - ["Coordination meetings", "Weekly for 90 days, then every two weeks", "Julio", "Primary contact's time"]
+      - ["Mothers & Families Brunch", "One full campaign, pre and post event", "Julio, Mariam", "Event details; sponsor list"]
+      - ["Annual impact report", "One digital report and summary", "Julio, Mariam", "Data, stories, approvals"]
+      - ["Library, playbook, handoff", "Month 6, month 9, final 60 days", "Julio, Mariam", "Shared drive; leadership time"]
+  - type: team
+    id: team
+    kick: 5 · Named team, roles, effort and subcontractors
+    h: Two co-founders, ==one dependable contact.==
+    julio_role: Senior strategic lead · day-to-day account contact
+    julio_bio: Leads strategy, writing, stories, media relations and the Brunch campaign, and runs the coordination meetings. About 45 hours a month, plus one-time projects.
+    mariam_role: Co-founder · Digital and design lead
+    mariam_bio: Leads social scheduling, the newsletter, website updates, design templates, accessibility and the monthly dashboard. About 25 hours a month, plus one-time projects.
+    qa:
+      - ["Who covers absences?", "The other co-founder. Both of us know every account, calendar and file, and the shared task board shows the status of every request."]
+      - ["Subcontractors?", "None in the base scope. If TCCA selects on-site event coverage, a local photographer chosen with TCCA, billed at cost with no markup."]
+      - ["Nonprofit references?", "We have not yet run communications for a community action agency or another nonprofit, and we have no client references to give. TCCA can end the contract on 30 days' notice."]
+      - ["What about time zones?", "Tucumán is two hours ahead of Harrisburg in winter and one in summer, so our working day covers yours. Meetings by Teams, Zoom or Google Meet."]
+  - type: concept
+    id: samples
+    kick: 6 · Inclusive, accessible, strengths-based communications · samples
+    h: Strengths first, ==dignity always.==
+    grid: 1.2fr 1fr
+    cols:
+      - - kind: list
+          url: TCCA voice guide · sample
+          search: Strengths-based language
+          chips: [Dignity, Plain language, Consent, Accessible]
+          rows: [["Instead of “the needy”", "people and families we work with"], ["Instead of “escaping poverty”", "building financial stability"], ["Instead of “at-risk youth”", "young people growing their skills"], ["Instead of “clients we helped”", "families who reached their goals"]]
+        - kind: promo
+          eyebrow: ACCESSIBILITY CHECK · EVERY PIECE
+          title: Alt text, captions, contrast and plain language
+          text: Every post, email and PDF is checked against WCAG 2.1 AA before it goes out.
+          chips: [Alt text, Captions, Contrast, Reading level]
+      - - kind: phone
+          handle: Tri County Community Action
+          headline: Families arrive with strengths. We help turn them into a plan.
+          tag: Sample post · program spotlight
+          captions: ["Financial empowerment, step by step", "Built on what families already know"]
+          cta: Learn about our programs
+    note: Samples written for this proposal to show our approach. They are not TCCA materials; any real story would use approved consent and TCCA review.
+  - type: concept
+    id: dashboard
+    kick: 7 · Measurement, reporting and quality assurance · sample
+    h: One page a month, ==and four checks before anything goes out.==
+    grid: 1fr 1fr
+    cols:
+      - - kind: report
+          eyebrow: MONTHLY DASHBOARD · MARCH 2027 · SAMPLE
+          title: Reach, engagement and actions
+          tiles: [["9,800", "people reached on social"], ["41%", "newsletter open rate"], ["126", "clicks to program pages"], ["38", "donation page visits"]]
+          note: Illustrative figures for this sample only
+        - kind: report
+          eyebrow: QUARTERLY REVIEW
+          title: Continue, change, stop
+          tiles: [["Continue", "program spotlights on Instagram"], ["Change", "newsletter send day"], ["Stop", "low-reach weekend posts"], ["Next", "Brunch sponsor push"]]
+          note: Recommendations agreed with TCCA each quarter
+      - - kind: list
+          url: Quality checks · every piece
+          search: Before publishing
+          chips: [Facts, Consent, Accessibility, Approval]
+          rows: [["Facts and names checked", "Against the source or program staff"], ["Consent on file", "For every story, photo and quote"], ["Accessibility checked", "Alt text, captions, contrast, plain language"], ["TCCA approval", "Final sign-off on every external piece"]]
+    note: Sample prepared for this proposal; figures are illustrative. Real baselines are set by day 60 and reported monthly against the approved plan.
+  - type: cards
+    id: handoff
+    kick: 8 · Capacity-building plan and handoff materials
+    h: Everything the next manager needs, ==already in place.==
+    icon: puzzle
+    cols: 3
+    items:
+      - ["Months 1 to 3 · Systems", "Shared task board, intake form, editorial calendar and approval workflow set up in TCCA's own tools, so the future manager inherits systems that already work.", Systems]
+      - ["By month 6 · Library", "A TCCA-owned library of editable templates, design files, photo permissions, stories, campaign materials and approved messaging, named and filed consistently.", Library]
+      - ["Playbook", "Intake, priorities, editorial review, approvals, publishing, media requests, accounts, analytics and file naming, written as step-by-step guides.", Playbook]
+      - ["By month 9 · The future role", "Recommended scope, competencies, tools, workload and onboarding plan for the Communications Manager, based on nine months of real volume.", Recommendations]
+      - ["Final 60 days · Handoff", "Access inventory, vendor contacts, source files, metrics, open work, a 12-month rolling calendar and orientation sessions for TCCA and the new hire.", Handoff]
+      - ["Final month · 2028 roadmap", "A year-end outcomes review and a prioritized 2028 communications roadmap for leadership.", Roadmap]
+  - type: cards
+    id: questions
+    kick: Questions for respondents · our answers
+    h: Six questions, ==six straight answers.==
+    icon: bulb
+    cols: 3
+    items:
+      - ["1 · Protecting strategic time", "Strategy has 12 fixed hours a month and its own deadlines on the board. New requests go through intake and the editorial calendar, so urgent production does not quietly eat the plan.", Question 1]
+      - ["2 · What the monthly fee includes", "The volumes on page {{page:deliverables}}. Brunch covers planning, promotion, sponsor and donor collateral, email, social and web, pre and post event. Options never raise the core fee.", Question 2]
+      - ["3 · Impact without stereotypes", "We lead with people's strengths and goals, use their own words with consent, show systems rather than blame, and pair stories with data, as on page {{page:samples}}.", Question 3]
+      - ["4 · Urgent needs and absences", "Urgent requests answered within 2 business hours under an escalation protocol agreed in month 1. Each co-founder covers the other; event deadlines live on one shared calendar.", Question 4]
+      - ["5 · What stays with TCCA", "Every account, file and template, plus the library, playbook, editorial calendar, dashboard, campaign materials and 2028 roadmap, all in TCCA's own systems.", Question 5]
+      - ["6 · Ready to hire", "When volume, processes and templates are stable and documented, usually by month 9. Our month-9 report recommends the timing, with a role description and onboarding plan.", Question 6]
+  - type: price_table
+    id: pricing
+    kick: 10 · Itemized pricing · required core and one-time services
+    h: $61,800 for the 2027 base, ==not to exceed.==
+    tables:
+      - head: ["Required core services · monthly", USD]
+        currency: "$"
+        total_label: Per month · 70 hours
+        total: 4200
+        rows:
+          - ["Core account management", "Strategy, meetings, task board, monthly report · 12 h", 720]
+          - ["Social media", "16 posts on 3 agreed channels, weekday monitoring · 20 h", 1200]
+          - ["Monthly newsletter and email", "1 newsletter and up to 2 e-blasts · 10 h", 600]
+          - ["Website updates", "Copy, program pages, announcements · up to 6 h", 360]
+          - ["Writing and collateral design", "2 collateral pieces and 1 story · 16 h", 960]
+          - ["Media relations", "Up to 1 press release, routine media · 6 h", 360]
+      - head: ["One-time and required projects", USD]
+        currency: "$"
+        total_label: One-time total · 190 hours
+        total: 11400
+        rows:
+          - ["Discovery and audit", "Interviews, audits, baselines · by day 60 · 40 h", 2400]
+          - ["2027 marketing plan", "Integrated plan and 90-day plan · by day 90 · 30 h", 1800]
+          - ["Mothers & Families Brunch campaign", "Planning, promotion, collateral, pre and post · 40 h", 2400]
+          - ["Annual impact report", "Writing and design, digital report and summary · 40 h", 2400]
+          - ["Documentation and handoff", "Library, playbook, month-9 report, handoff, roadmap · 40 h", 2400]
+    note: "Annual base and not-to-exceed: $61,800 = 12 × $4,200 + $11,400. Additional work at $60 an hour, approved in writing. Monthly volumes can move between lines; unused hours do not roll over. Prices hold for 2027."
+  - type: matrix
+    id: options
+    kick: 10 · Itemized pricing · optional services, selectable one by one
+    h: Options TCCA can add, ==without touching the core fee.==
+    columns: [Optional service, Fee, Volume and frequency, Additional work]
+    last_right: false
+    rows:
+      - ["Great Harrisburg Litter Cleanup", "$1,200", "Promotion, email, social and web content · 20 h", "$60/h"]
+      - ["Taste of the Hill", "$1,200", "Promotion, email, social and web content · 20 h", "$60/h"]
+      - ["Other events", "Quoted per event", "Scoped in writing before work starts", "$60/h"]
+      - ["On-site coverage, photo and video", "At cost, no markup", "Local photographer or videographer chosen with TCCA; our coordination and editing", "$60/h; written approval"]
+      - ["Annual report enhancements", "$1,800", "Interactive web version of the impact report · 30 h", "$60/h"]
+      - ["Major web development", "Quoted after the audit", "Separate scope and estimate", "$60/h"]
+      - ["Paid advertising", "$360 a month", "Setup and management · 6 h; media at net cost", "$60/h"]
+      - ["Printing", "At cost, no markup", "Quotes from local printers", "Estimate; written approval"]
+      - ["Software, licences and travel", "$0", "TCCA's own tools and accounts; remote work, no travel billed", "At cost if TCCA adds a licence"]
+      - ["**Minimum viable package**", "**$39,240 a year**", "Management, social and newsletter monthly, plus discovery, plan, Brunch and handoff", "Options on top"]
+    note: "Items at cost are estimates and need TCCA's written approval before any spend. Options can be added or dropped at any time."
+  - type: cards
+    id: terms
+    kick: Standard terms · ownership, access and safeguards
+    h: TCCA's accounts, files and stories ==stay in TCCA's hands.==
+    icon: lock
+    cols: 3
+    items:
+      - ["Ownership", "TCCA owns all paid-for final work and editable source files. Third-party licences for fonts, stock or tools are disclosed before use and bought in TCCA's name.", Ownership]
+      - ["Account control", "Website, domain, social, email and analytics stay under TCCA's administrative control; we use named logins with multifactor authentication.", Access]
+      - ["Consent and sensitive information", "No identifiable client story, image or detail without approved consent and TCCA review; consent forms are filed in the library.", Consent]
+      - ["Data security and retention", "Files live only in TCCA's shared drive, with no client data on personal devices. At the end we hand everything over and delete our copies within 30 days.", Security]
+      - ["Term and termination", "January 4 to December 31, 2027. Either party may end the contract with 30 days' written notice; TCCA pays only for work delivered. No exit charges.", Terms]
+      - ["Invoicing", "Monthly invoices in U.S. dollars for the core fee and any approved one-time work; IRS Form W-8BEN-E as a foreign vendor.", Payments]
+  - type: close
+    id: close
+    kick: 9 · References, conflicts of interest and signature
+    h: Ready to start on ==January 4, 2027.==
+    rows:
+      - ["Client references", "Not yet for comparable work (page {{page:team}})"]
+      - ["Conflicts of interest", "None"]
+      - ["Subcontractors", "None in the base scope"]
+      - ["Annual base, not to exceed", "$61,800"]
+      - ["Proposal valid", "90 days"]
+      - ["Authorized representative", "<span style=\"font:italic 700 13pt Georgia,serif\">Julio Briones</span> · Co-founder · electronic signature"]
+    next:
+      - [Submission, "One PDF to communications@cactricounty.org, subject “TCCA 2027 Communications RFP”."]
+      - [Interview, "Available by video for TCCA's leadership and fund development team."]
+      - [Start, "January 4, 2027: kickoff and account inventory in the first week."]
