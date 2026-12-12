@@ -1,7 +1,7 @@
 id: usp-dppc
 client: Utility Safety Partners — DPPC
 title: DPPC Brand Development RFP + Addendum 25/11
-status: ready
+status: sent
 mode: standard
 deadline: 2026-12-11 23:59 America/Edmonton
 submit:
@@ -51,3 +51,4 @@ log:
 - 2026-12-10 · rehecha con el motor (spec propuestas/usp-dppc/proposal.yaml, 12 págs.): firma, viajes CAD 0, impuestos, dedicación del equipo, referencias, perfil de la empresa y detalle por fase; QA sin alertas.
 - 2026-12-11 · Julio confirmó que la envió.
 - 2026-12-11 · Corrección: Gmail no muestra el envío; vuelve a 'ready'. Borrador con el PDF creado en Gmail, sin enviar.
+- 2026-12-12 · Julio la envió a las 05:01 de Tucumán (08:01 UTC), una hora después del cierre (23:59 de Alberta = 02:59 de Tucumán).
