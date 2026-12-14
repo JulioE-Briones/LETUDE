@@ -1,0 +1,144 @@
+slug: sernapesca-soporte-web-php
+title: Oferta técnica — TWO&HUMAN × Sernapesca · Soporte y mantenimiento del sitio web y sistemas PHP
+foot: Sernapesca · Licitación 701-34-LE26 · Soporte y mantenimiento web y PHP
+pdf: TWO_HUMAN_Oferta_Tecnica_701-34-LE26_Sernapesca.pdf
+lang: es
+numbers: es
+format: letter
+theme: {preset: teal-coral}
+table_css: ".ft2 td{padding:6px 12px;font-size:9pt}.ft2 td small{font-size:7.8pt}"
+limits: {max_pages: 11, max_mb: 20}
+checks: {must_include: ["701-34-LE26", "UF 1.140", "UF 1,5", "impuestos incluidos"]}
+pages:
+  - type: cover
+    kick: Oferta técnica · Licitación 701-34-LE26
+    title: Su sitio y sus sistemas, ==al día durante 36 meses.==
+    sub: Soporte y mantenimiento integral del sitio web de Sernapesca y de sus sistemas en PHP, con plazos de respuesta por severidad y un reporte mensual de cada hora usada.
+    for: Servicio Nacional de Pesca y Acuicultura<br>Valparaíso, Chile
+    date: Diciembre de 2026
+    icons: [setting, null, chart]
+  - type: letter
+    id: carta
+    kick: Carta de presentación
+    h: Un servicio con reglas claras, ==de principio a fin.==
+    salutation: "Estimada Comisión Evaluadora:"
+    size: 9.6pt
+    sign: 'Atentamente,<br><span style="font:italic 700 16pt Georgia,serif;color:var(--p1)">Julio Briones</span><br>Julio Briones · Cofundador, TWO&amp;HUMAN · firma electrónica'
+    paragraphs:
+      - "Somos TWO&amp;HUMAN, un estudio de software y marketing fundado en 2026 en San Miguel de Tucumán, Argentina, dirigido por sus dos cofundadores. Presentamos nuestra oferta para la licitación 701-34-LE26: soporte y mantenimiento integral del sitio web de Sernapesca y de sus sistemas en PHP durante 36 meses, incluidos los servicios externos que dependen de ellos."
+      - "Proponemos un mes de transición para conocer y documentar cada sistema, una mesa de ayuda con plazos de respuesta por severidad (página {{page:sla}}), mantenimiento preventivo mensual y una bolsa de horas para mejoras, con un reporte mensual de cada hora usada."
+      - "Les decimos con franqueza que, como empresa, todavía no tenemos proyectos ejecutados para acreditar en el Anexo B. Respondemos con lo que sí podemos comprometer: plazos medibles, información mensual completa y la ejecución directa de los dos cofundadores, sin subcontratación, como exige la licitación."
+      - "Precio total: **UF 1.140**, impuestos incluidos, por los 36 meses: UF 60 por la transición y UF 30 mensuales con una bolsa de 20 horas; la hora adicional, UF 1,5 (página {{page:precio}})."
+      - "Contacto: julio@twoandhuman.com · +54 381 509 8972. Tucumán tiene la misma hora que Santiago en verano y una hora más en invierno."
+  - type: heard
+    id: entendimiento
+    kick: 1 · Entendimiento del servicio
+    h: Mantener vigentes ==el sitio y los sistemas.==
+    stats:
+      - ["36", "meses de servicio, sin renovación"]
+      - ["PHP", "lenguaje de código abierto de los sistemas en operación"]
+      - ["1", "sitio web institucional, con aplicaciones, módulos y servicios externos dependientes"]
+      - ["0", "subcontratación: el servicio lo prestan los dos cofundadores"]
+    left_title: Lo que pide Sernapesca
+    left: "Un servicio integral de soporte y mantenimiento del sitio web de Sernapesca y de los sistemas desarrollados en PHP, tanto de las aplicaciones y módulos en operación como de los servicios externos y complementarios que dependen de ellos y apoyan su gestión."
+    right_title: Cómo se ve el éxito
+    right: "El sitio y los sistemas siguen disponibles y seguros; cada incidencia tiene responsable y plazo; las versiones de PHP y las dependencias están al día; y Sernapesca sabe, por un reporte mensual, en qué se usó cada hora."
+    sources: "Fuente: ficha de la licitación 701-34-LE26 en Mercado Público, leída en diciembre de 2026."
+  - type: steps
+    id: modelo
+    kick: 2 · Modelo de servicio
+    h: Cuatro piezas, ==un solo responsable.==
+    icon: setting
+    items:
+      - [map-pin, "Transición · mes 1", "Inventario de sistemas, accesos, respaldos verificados, documentación y plan de mantenimiento aprobado."]
+      - [chat-bubble, "Mesa de ayuda", "Un solo canal para requerimientos, con número de ticket, severidad y plazo comprometido."]
+      - [tick, "Mantenimiento", "Correctivo según severidad, preventivo mensual y evolutivo con la bolsa de horas."]
+      - [chart, "Reporte y mejora", "Informe mensual de incidencias, horas y riesgos, con una reunión de seguimiento."]
+    chips: ["Días hábiles, 9:00 a 18:00, hora de Chile", "Bolsa de 20 horas al mes", "Sin subcontratación", "Traspaso documentado al cierre"]
+  - type: cards
+    id: servicios
+    kick: 3 · Alcance del mantenimiento
+    h: Correctivo, preventivo y evolutivo, ==más seguridad.==
+    icon: computer
+    cols: 3
+    items:
+      - ["Mantenimiento correctivo", "Diagnóstico y corrección de errores del sitio, de los sistemas PHP y de sus integraciones con servicios externos, en los plazos de la página {{page:sla}}.", Correctivo]
+      - ["Mantenimiento preventivo", "Actualización planificada de PHP, librerías, gestor de contenidos y dependencias, siempre probada antes en un ambiente de pruebas.", Preventivo]
+      - ["Mantenimiento evolutivo", "Ajustes y nuevas funciones que Sernapesca prioriza con la bolsa mensual, cada una con orden de trabajo, estimación y aprobación previa.", Evolutivo]
+      - ["Seguridad", "Parches de seguridad, revisión de vulnerabilidades según OWASP, control de accesos y respaldos con pruebas de restauración.", Seguridad]
+      - ["Monitoreo", "Monitoreo de disponibilidad del sitio y de los sistemas, con aviso inmediato al equipo de Sernapesca ante una caída.", Monitoreo]
+      - ["Documentación", "Manual técnico de cada sistema, registro de cambios y control de versiones en el repositorio de Sernapesca.", Documentación]
+  - type: matrix
+    id: sla
+    kick: 4 · Niveles de servicio
+    h: Plazos por severidad, ==medidos en cada reporte.==
+    icon: chart
+    columns: [Severidad, Cuándo aplica, Primera respuesta, Solución o contingencia]
+    last_right: false
+    rows:
+      - ["**Crítica**", "Sitio o sistema caído, o una falla de seguridad", "2 horas hábiles", "8 horas hábiles"]
+      - ["**Alta**", "Una función principal no opera", "4 horas hábiles", "2 días hábiles"]
+      - ["**Media**", "Error con una alternativa de uso", "1 día hábil", "5 días hábiles"]
+      - ["**Baja**", "Consultas, ajustes menores y contenidos", "2 días hábiles", "Según la planificación acordada"]
+    note: "Horario hábil: lunes a viernes de 9:00 a 18:00, hora de Chile continental; el plazo corre desde el ingreso del ticket. Si la solución definitiva toma más tiempo, dejamos una contingencia operativa y acordamos la fecha por escrito. El reporte mensual informa el cumplimiento de cada plazo."
+  - type: timeline
+    id: cronograma
+    kick: 5 · Plan de trabajo
+    h: Transición, operación ==y un traspaso ordenado.==
+    phases:
+      - ["Mes 1", "Transición", ["Inventario y accesos", "Respaldos verificados", "Plan de mantenimiento aprobado"]]
+      - ["Meses 2 a 35", "Operación", ["Mesa de ayuda y correctivo", "Preventivo mensual", "Evolutivo con la bolsa"]]
+      - ["Cada mes", "Seguimiento", ["Reporte de incidencias y horas", "Reunión de seguimiento", "Prioridades del mes siguiente"]]
+      - ["Mes 36", "Traspaso", ["Documentación final", "Entrega de accesos y código", "Acompañamiento en el traspaso"]]
+    note: "La mesa de ayuda atiende desde el primer día del contrato, también durante la transición. Reuniones por videollamada con el equipo de Sernapesca."
+    kpis: ["Plan aprobado · mes 1", "Reporte cada mes", "Disponibilidad monitoreada", "Traspaso · mes 36"]
+  - type: team
+    id: equipo
+    kick: 6 · Equipo de trabajo
+    h: Dos cofundadores, ==sin subcontratación.==
+    julio_role: Jefe de servicio · mesa de ayuda y reportes
+    julio_bio: Coordina la mesa de ayuda, las prioridades, las órdenes de trabajo, el reporte mensual y las reuniones de seguimiento, y es el único punto de contacto de Sernapesca. Ha coordinado entregables, revisiones y control de calidad para clientes internacionales.
+    mariam_role: Cofundadora · Ingeniera de software
+    mariam_bio: Lidera el soporte técnico del sitio y de los sistemas PHP, con diagnóstico, correcciones, actualizaciones, seguridad, respaldos y documentación técnica.
+    qa:
+      - ["¿Proyectos similares para el Anexo B?", "Como empresa, todavía no: nacimos en 2026 y preferimos decirlo. Lo compensamos con plazos medibles, reporte mensual y pagos solo contra recepción conforme."]
+      - ["¿Subcontratan?", "No. El servicio lo prestan directamente los dos cofundadores, como exige la licitación."]
+      - ["¿Qué pasa en vacaciones o feriados?", "Avisamos con anticipación, evitamos los períodos críticos que indique Sernapesca y cada sistema queda documentado en su repositorio y en el registro de tickets."]
+      - ["¿De quién es el código?", "De Sernapesca: código, accesos, documentación y registro de cambios quedan en sus repositorios y servidores."]
+  - type: price_table
+    id: precio
+    kick: 7 · Oferta económica
+    h: UF 1.140 por 36 meses, ==impuestos incluidos.==
+    tables:
+      - head: ["Componente", "UF"]
+        currency: "UF "
+        total_label: Precio total · 36 meses, impuestos incluidos
+        total: 1140
+        rows:
+          - ["Transición · mes 1", "Inventario, accesos, respaldos, documentación y plan · 40 h", 60]
+          - ["Servicio mensual · 36 meses", "Mesa de ayuda, correctivo, preventivo y evolutivo; bolsa de 20 h al mes · UF 30 por mes", 1080]
+      - head: ["Valores unitarios y condiciones", "UF"]
+        rows:
+          - ["Valor mensual", "Incluye la bolsa de 20 horas", "UF 30"]
+          - ["Valor hora adicional", "Sobre la bolsa, solo con orden de trabajo aprobada", "UF 1,5"]
+          - ["Horas no usadas", "Pasan al mes siguiente", "Incluido"]
+          - ["Reporte mensual", "Incidencias, horas y cumplimiento de plazos", "Incluido"]
+          - ["Traspaso final", "Documentación y acompañamiento, mes 36", "Incluido"]
+    note: "Montos en UF, impuestos incluidos; se facturan mes a mes al valor de la UF del día de emisión. Pago a 30 días contra recepción conforme de la factura, por transferencia electrónica. Validez de la oferta: 90 días."
+  - type: close
+    id: cierre
+    kick: Resumen de la oferta
+    h: Listos para la transición ==desde el primer día.==
+    rows:
+      - ["Licitación", "701-34-LE26 · Sernapesca"]
+      - ["Precio total", "UF 1.140 · impuestos incluidos"]
+      - ["Valor mensual", "UF 30 · bolsa de 20 horas"]
+      - ["Valor hora adicional", "UF 1,5"]
+      - ["Plazo", "36 meses desde la firma del contrato"]
+      - ["Subcontratación", "Ninguna"]
+      - ["Validez de la oferta", "90 días"]
+      - ["Firma", "<span style=\"font:italic 700 13pt Georgia,serif\">Julio Briones</span> · Cofundador · firma electrónica"]
+    next:
+      - [Consultas, "Disponibles por videollamada para presentar el modelo de servicio a la Comisión."]
+      - [Contrato, "Inscripción en el Registro de Proveedores y documentos en los plazos de las bases."]
+      - [Transición, "Inventario, accesos y respaldos en la primera semana."]

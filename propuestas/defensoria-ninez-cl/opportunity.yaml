@@ -2,7 +2,7 @@ id: defensoria-ninez-cl
 client: Defensoría de los Derechos de la Niñez, Santiago, Chile
 title: Desarrollo e implementación de plataforma tecnológica escalable y aplicativos integrados ESNNA, seguimiento de recomendaciones y reclamaciones
 ref: 1062018-37-LE26
-status: research
+status: ready_pending_bases
 mode: standard
 deadline: 2026-12-17 12:02 America/Santiago (= 12:02 Tucumán)
 submit:
@@ -58,8 +58,14 @@ risks:
 - Garantía del 5 % emitida desde Argentina con un instrumento aceptado en Chile.
 - Desarrollo de 6 meses para un equipo de 2 personas.
 pending_for_julio:
-- Bajar en el navegador las bases técnico administrativas y los anexos editables (botón 'Ver adjuntos', con reCAPTCHA) antes del miércoles 16/12.
-- Decidir si puede constituir la garantía del 5 % y registrarse como proveedor en Mercado Público.
+- 'Bajar en el navegador las bases y los anexos (Ver adjuntos, con reCAPTCHA) y cotejar el PDF: formato de anexos, requisitos técnicos mínimos, experiencia o equipo mínimo exigido, cómo se puntúan las mejoras,
+  calendario de pagos y si el precio va neto o con impuestos.'
+- Registrarse como proveedor en Mercado Público y firmar la Declaración Jurada de Requisitos para Ofertar antes del jue 17/12 12:02; cargar los anexos y la oferta económica en el portal.
+- 'Aprobar el precio: CLP 52.080.000 (840 h × CLP 62.000) y las mejoras sin costo (garantía y 40 h hasta el 30/09/2027).'
+- 'Si adjudica: garantía de fiel cumplimiento del 5 % (≈ CLP 2.604.000) vigente hasta el 30/09/2027 e inscripción en ChileProveedores.'
+- 'Tratamiento tributario en Chile de servicios prestados desde el extranjero (impuesto adicional o IVA): cuánto recibe neto TWO&HUMAN.'
+- 'Capacidad: 840 h en 6 meses (unas 600 h de Mariam) y acuerdos de confidencialidad por datos ESNNA.'
+- 'El presupuesto disponible no está publicado: el precio puede superarlo.'
 triage:
   scores:
     eligibility: 2
@@ -81,9 +87,12 @@ triage:
     deadline_tucuman: Thu 17/12 12:02
     days_left: 2.8
 pricing:
-  basis: ''
-  hours: null
-  total: null
+  basis: 840 h × CLP 62.000 (≈ USD 60/h a CLP 1.030 por USD, 14/12/2026)
+  hours: 840
+  total: 52080000
+  currency: CLP
   approved_by_julio: false
+  detalle: 800 h de desarrollo e implementación + 40 h de bolsa evolutiva hasta el 30/09/2027 (mejora adicional). Garantía correctiva hasta el 30/09/2027 sin horas cobradas. Hitos 20/40/40.
 log:
 - '2026-12-14 · Ficha desde la página de Mercado Público (acceso pedido y aprobado). Bases protegidas por reCAPTCHA: no se bajaron.'
+- '2026-12-14 · Julio pidió armar las propuestas que faltan para enviarlas: oferta técnica hecha con el alcance de la ficha y supuestos explícitos; bases sin leer. PDF de 11 págs., 2,06 MB, QA limpio.'

@@ -1,15 +1,18 @@
 id: maof
-client: MAOF
-title: RFQ 2026 Annual Impact Report
+client: Mexican American Opportunity Foundation (MAOF), Montebello / Los Ángeles, California
+title: RFQ 2026 Annual Impact Report — Content Development, Design and Web Production Services
 ref: PlanetBids 148789
-status: blocked
-deadline: 2026-12-17 16:00 America/Los_Angeles
+status: ready_pending_rfq
+deadline: 2026-12-17 16:00 America/Los_Angeles (= 21:00 Tucumán; 7:00 p.m. ET según BiddingSimple)
 sources:
 - doc: Brief 'Propuestas que faltan armar' 09/12
   where: p.7
   read: '2026-12-09'
 pending_for_julio:
-- Crear cuenta gratuita en PlanetBids y bajar el RFQ, o autorizar pedirlo por mail a Melissa Keeney
+- Bajar el RFQ y los addenda (cuenta gratuita de PlanetBids) y pasármelos para ajustar formato, asunto y formularios antes de enviar.
+- 'Aprobar el precio: USD 9.840 (164 h); opción en español USD 1.440; entrevista extra USD 240.'
+- 'Decidir seguros (texto estándar del kb: certificados según lo exija MAOF).'
+- W-8BEN-E y datos fiscales (no inventar).
 triage:
   scores:
     eligibility: 2
@@ -21,22 +24,50 @@ triage:
     competitiveness: 1
     contract_risk: 1
     time: 2
-  blockers:
-  - Falta el RFQ (solo en PlanetBids con registro)
-  - Seguro de responsabilidad profesional USD 1M
+  blockers: []
   result:
     score: 14/27
-    priority: Descartada
-    mode_suggested: standard
-    blockers:
-    - Falta el RFQ (solo en PlanetBids con registro)
-    - Seguro de responsabilidad profesional USD 1M
+    priority: Baja
+    mode_suggested: express
+    blockers: []
     missing: []
-    deadline_tucuman: Fri 18/12 00:00
-    days_left: 8.5
+    deadline_tucuman: Thu 17/12 21:00
+    days_left: 3.2
 log:
 - 2026-12-09 · ficha y triage desde el brief y el pliego (lote de 12)
 - 2026-12-10 · Gmail 1a246462e966a6dd: Melissa Keeney (08/12) confirma que pueden participar empresas internacionales si cumplen el RFQ y el contrato. Sigue bloqueada por falta del RFQ.
 - 2026-12-11 · Gmail: sin RFQ todavía (el mail del 08/12 solo trae imágenes de firma). Borrador de pedido del RFQ creado en el hilo, sin enviar; Julio decide.
 - 2026-12-12 · Julio pidió el RFQ a Melissa Keeney (05:00 de Tucumán).
 - 2026-12-14 · Brief del 14/12: sin respuesta de Melissa Keeney al 14/12 15:50. Sigue bloqueada; la vía rápida es la cuenta gratuita de PlanetBids (solicitación 148789).
+- '2026-12-14 · Julio pidió armar las propuestas que faltan para enviarlas: cotización hecha con el alcance publicado y supuestos explícitos; RFQ todavía sin leer.'
+- '2026-12-14 · PDF generado (12 págs., 2,43 MB, QA limpio): TWO_HUMAN_MAOF_2026_Annual_Impact_Report_Quotation.pdf. Antes de enviar: cotejar con el RFQ de PlanetBids 148789.'
+mode: standard
+submit:
+  channel: email o PlanetBids 148789
+  to: procurement@maof.org
+  subject: ''
+  format: Cotización en PDF (formato exacto del RFQ, sin leer)
+  notes: Asunto, anexos y formularios salen del RFQ
+budget:
+  amount: no publicado
+  currency: USD
+  usd: 9840
+  notes: 'cotización propia: 164 h a USD 60'
+eligibility:
+  foreign_ok: true
+  evidence: 'Melissa Keeney, 08/12 19:02 (UTC-3): ''International firms may participate and submit quotations provided they are able to comply with the RFQ requirements and contractual obligations.'''
+  blockers: []
+key_facts:
+- Fundada en 1963 por Dionicio Morales (maof.org/about-us/history; Wikipedia), leído 14/12/2026.
+- 'Cuatro áreas: early child education, senior services, community development services, community partnership services (maof.org), leído 14/12/2026.'
+- 'Condados según GuideStar: Kern, Los Angeles, Monterey, San Bernardino, San Diego (guidestar.org/profile/95-2594166), leído 14/12/2026.'
+- 'Entregables publicados: reporte web con scroll, PDF de 5 páginas y resumen de 1 página; contenido y entrevistas, diseño, visualización de datos y producción web (listado PlanetBids/BiddingSimple).'
+risks:
+- 'RFQ sin leer: formato, formularios, fechas, cantidad de entrevistas y seguros pueden cambiar la cotización.'
+- Seguro de responsabilidad profesional USD 1M (nota original, sin confirmar en el RFQ).
+- Sin referencias de clientes.
+pricing:
+  basis: 164 h × USD 60
+  hours: 164
+  total: 9840
+  approved_by_julio: false

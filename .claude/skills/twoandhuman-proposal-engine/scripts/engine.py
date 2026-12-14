@@ -124,6 +124,7 @@ def md(s):
     return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
 
 LANG = "en"   # idioma del spec en curso (lo fija render); en francés: 6 000 € y decimales con coma
+NUMS = "en"   # separadores (spec `numbers`): "es" = 1.140,5 para Chile o Argentina; por defecto 1,140.5
 
 def money(x, cur=""):
     if isinstance(x, (int, float)):
@@ -131,6 +132,8 @@ def money(x, cur=""):
         if LANG == "fr":
             s = s.replace(",", "\u202f").replace(".", ",")
             return s + ("\u00a0" + cur.strip() if cur.strip() else "")
+        if NUMS == "es":
+            s = s.replace(",", "\x00").replace(".", ",").replace("\x00", ".")
         return cur + s
     return str(x)
 
@@ -364,10 +367,11 @@ def prepare(spec):
 
 def render(spec, out_dir=None, kb=None):
     """Devuelve (html, info). Escribe <out_dir>/<slug>.html si out_dir."""
-    global REL, LANG
+    global REL, LANG, NUMS
     out_dir = out_dir or os.path.dirname(spec.get("_path", os.getcwd()))
-    old_rel, old_lang = REL, LANG
+    old_rel, old_lang, old_nums = REL, LANG, NUMS
     LANG = spec.get("lang", "en")
+    NUMS = spec.get("numbers", "en")
     REL = os.path.relpath(ASSETS, out_dir).replace(os.sep, "/") + "/"
     try:
         kb = kb or load_kb()
@@ -399,7 +403,7 @@ def render(spec, out_dir=None, kb=None):
                 f.write(h)
         return h, dict(errors=errs, pages=len(spec["pages"]), ids=ids)
     finally:
-        REL, LANG = old_rel, old_lang
+        REL, LANG, NUMS = old_rel, old_lang, old_nums
 
 def json_dumps(o):
     import json

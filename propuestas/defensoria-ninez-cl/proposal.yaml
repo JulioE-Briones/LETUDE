@@ -1,0 +1,184 @@
+slug: defensoria-ninez-plataforma
+title: Oferta técnica — TWO&HUMAN × Defensoría de los Derechos de la Niñez · Plataforma ESNNA, recomendaciones y reclamaciones
+foot: Defensoría de los Derechos de la Niñez · Licitación 1062018-37-LE26 · Plataforma tecnológica
+pdf: TWO_HUMAN_Oferta_Tecnica_1062018-37-LE26_Defensoria_Ninez.pdf
+lang: es
+numbers: es
+format: letter
+theme: {preset: navy-orange}
+table_css: ".ft2 td{padding:5px 12px;font-size:9pt}.ft2 td small{font-size:7.6pt}"
+limits: {max_pages: 12, max_mb: 20}
+checks: {must_include: ["1062018-37-LE26", "$52.080.000", "30 de septiembre de 2027", "Ley N.° 19.628"]}
+pages:
+  - type: cover
+    kick: Oferta técnica · Licitación 1062018-37-LE26
+    title: Una plataforma, ==tres aplicativos, datos protegidos.==
+    sub: Desarrollo e implementación de una plataforma tecnológica escalable con los aplicativos integrados ESNNA, de seguimiento de recomendaciones y de reclamaciones, en seis meses.
+    for: Defensoría de los Derechos de la Niñez<br>Santiago, Chile
+    date: Diciembre de 2026
+    icons: [computer, null, heart]
+  - type: letter
+    id: carta
+    kick: Carta de presentación
+    h: Tecnología al servicio ==de los derechos de la niñez.==
+    salutation: "Estimada Comisión Evaluadora:"
+    size: 9.5pt
+    sign: 'Atentamente,<br><span style="font:italic 700 16pt Georgia,serif;color:var(--p1)">Julio Briones</span><br>Julio Briones · Cofundador, TWO&amp;HUMAN · firma electrónica'
+    paragraphs:
+      - "Somos TWO&amp;HUMAN, un estudio de software y marketing fundado en 2026 en San Miguel de Tucumán, Argentina, dirigido por sus dos cofundadores. Presentamos nuestra oferta para la licitación 1062018-37-LE26: diseñar, desarrollar e implementar en seis meses una plataforma tecnológica escalable que integre los aplicativos ESNNA, de seguimiento de recomendaciones y de reclamaciones."
+      - "Proponemos una base común (usuarios, perfiles, bitácora de auditoría y reportes) sobre la que funcionan los tres aplicativos, que comparten datos sin duplicarlos. Usamos tecnologías de código abierto, sin licencias que la Defensoría deba renovar; el código fuente y la documentación son de la Defensoría desde el primer día."
+      - "Sabemos que la información sobre explotación sexual de niñas, niños y adolescentes exige el máximo cuidado. Por eso la seguridad y la protección de datos se diseñan desde el inicio (página {{page:seguridad}}): acceso por perfil, cifrado, doble factor de autenticación y registro de cada consulta."
+      - "Les decimos con franqueza que, como empresa, todavía no tenemos proyectos de clientes ejecutados para mostrar. Para que puedan evaluarnos con hechos, incluimos un concepto de la plataforma (página {{page:concepto}}), mejoras adicionales sin costo (página {{page:mejoras}}) y pagos solo contra la recepción conforme de cada hito."
+      - "Precio total: **$52.080.000** (pesos chilenos) por 840 horas, con una bolsa de 40 horas evolutivas y la garantía técnica hasta el 30 de septiembre de 2027 incluidas (página {{page:precio}}). Contacto: julio@twoandhuman.com · +54 381 509 8972 (la misma hora que Santiago en verano)."
+  - type: heard
+    id: entendimiento
+    kick: 1 · Entendimiento del servicio
+    h: Tres aplicativos ==sobre una misma base.==
+    stats:
+      - ["1", "plataforma tecnológica escalable que integra los aplicativos"]
+      - ["3", "aplicativos: ESNNA, seguimiento de recomendaciones y reclamaciones"]
+      - ["6", "meses de contrato para desarrollar e implementar la solución"]
+      - ["20 %", "del puntaje para mejoras adicionales: las nuestras, en la página {{page:mejoras}}"]
+    left_title: Lo que pide la Defensoría
+    left: "Desarrollar e implementar una plataforma tecnológica escalable con tres aplicativos integrados: uno para el trabajo sobre explotación sexual de niñas, niños y adolescentes (ESNNA), uno para el seguimiento de las recomendaciones y uno para las reclamaciones."
+    right_title: Cómo se ve el éxito
+    right: "Su equipo registra, sigue y reporta en un solo lugar, con datos sensibles protegidos y trazables; los plazos de cada recomendación y reclamación están a la vista; y la Defensoría puede sumar nuevos aplicativos sin rehacer la base."
+    sources: "Fuente: ficha de la licitación 1062018-37-LE26 en Mercado Público, leída en diciembre de 2026."
+  - type: cards
+    id: solucion
+    kick: 2 · Solución propuesta
+    h: Una base común ==y tres aplicativos integrados.==
+    icon: computer
+    cols: 3
+    items:
+      - ["Base de la plataforma", "Usuarios, perfiles y permisos por aplicativo; inicio de sesión con doble factor; bitácora de auditoría; gestor de documentos; notificaciones y una API para integrar futuros aplicativos.", Base]
+      - ["Aplicativo ESNNA", "Registro y seguimiento de la información que la Defensoría gestiona sobre explotación sexual de niñas, niños y adolescentes, con acceso muy restringido, campos sensibles cifrados y trazas de cada consulta.", ESNNA]
+      - ["Seguimiento de recomendaciones", "Cada recomendación con su órgano destinatario, plazos, respuestas y estado de cumplimiento; alertas de vencimiento y un tablero para el equipo.", Recomendaciones]
+      - ["Reclamaciones", "Ingreso por los canales que defina la Defensoría, análisis, derivación, plazos y respuesta, con el historial completo de cada caso y comunicaciones registradas.", Reclamaciones]
+      - ["Reportes y tableros", "Indicadores por aplicativo, filtros por período, región y estado, y exportación a planillas y PDF para informes y rendición de cuentas.", Reportes]
+      - ["Tecnología abierta", "Propuesta base: TypeScript (Next.js) y PostgreSQL en contenedores, en la infraestructura o nube que defina la Defensoría. El stack final se valida con su equipo de TI en el primer mes.", Stack]
+    note_label: "Alcance:"
+    note: "las funciones de cada aplicativo se confirman en el levantamiento del primer mes contra las bases técnicas y los procesos de la Defensoría; cualquier cambio de alcance se acuerda por escrito."
+  - type: cards
+    id: seguridad
+    kick: 3 · Seguridad y protección de datos
+    h: Datos de niñas, niños y adolescentes, ==protegidos desde el diseño.==
+    icon: setting
+    cols: 3
+    items:
+      - ["Acceso mínimo necesario", "Perfiles por aplicativo y por función; cada persona ve solo lo que necesita. Doble factor de autenticación y cierre de sesión por inactividad.", Acceso]
+      - ["Cifrado", "Conexiones cifradas (TLS), campos sensibles cifrados en la base de datos y respaldos cifrados con pruebas periódicas de restauración.", Cifrado]
+      - ["Trazabilidad", "Bitácora inalterable de quién consultó, creó o modificó cada registro y cuándo, disponible para auditoría interna.", Auditoría]
+      - ["Desarrollo seguro", "Revisión de código, análisis de dependencias y pruebas según OWASP antes de cada entrega. Datos de prueba ficticios: nunca datos reales en desarrollo.", OWASP]
+      - ["Marco legal chileno", "Tratamiento de datos conforme a la Ley N.° 19.628 y preparado para las exigencias de la Ley N.° 21.719; alineado con la Ley N.° 21.180 de Transformación Digital del Estado.", Normativa]
+      - ["Confidencialidad", "Ambos cofundadores firman acuerdos de confidencialidad. Accedemos a datos reales solo si la Defensoría lo autoriza, y retiramos todos los accesos al cierre.", Equipo]
+  - type: concept
+    id: concepto
+    kick: 4 · Concepto preparado para la Defensoría
+    h: Plazos a la vista, ==cada caso con su historia.==
+    grid: 1.35fr 1fr
+    cols:
+      - - kind: browser
+          url: plataforma.defensoria · concepto
+          brand: Defensoría · Plataforma
+          nav: [ESNNA, Recomendaciones, Reclamaciones, Reportes]
+          cta: Nueva
+          eyebrow: SEGUIMIENTO DE RECOMENDACIONES
+          headline: Cada recomendación, con su plazo y su respuesta.
+          sub: Estado de cumplimiento por órgano, con alertas antes de cada vencimiento.
+          cards: [["Por vencer", "Alertas automáticas al equipo"], ["Con respuesta", "Documento del órgano adjunto"], ["Cumplidas", "Estado validado por la Defensoría"]]
+      - - kind: list
+          url: Reclamaciones · bandeja
+          search: Buscar por folio, región o estado
+          chips: [Ingresadas, En análisis, Derivadas, Cerradas]
+          rows: [["Reclamación de ejemplo · folio 0001", "Ver ficha"], ["Reclamación de ejemplo · folio 0002", "Ver ficha"]]
+        - kind: form
+          eyebrow: INGRESO DE RECLAMACIÓN
+          title: Nueva reclamación
+          fields: [Canal de ingreso, Descripción, Región]
+          consent: Datos tratados conforme a la Ley N.° 19.628.
+          submit: Registrar
+    note: "Concepto preliminar preparado para esta oferta; no es un diseño oficial de la Defensoría. Los nombres, folios y estados son de ejemplo y se definen en el levantamiento. No mostramos pantallas del aplicativo ESNNA por la sensibilidad de su información."
+  - type: timeline
+    id: cronograma
+    kick: 5 · Metodología y cronograma
+    h: Seis meses, ==con entregas cada dos semanas.==
+    phases:
+      - ["Mes 1", "Levantamiento y diseño", ["Reunión de inicio y accesos", "Procesos y requisitos validados", "Arquitectura y diseño aprobados"]]
+      - ["Meses 2 y 3", "Base y primer aplicativo", ["Base de la plataforma", "Seguimiento de recomendaciones", "Demostración cada dos semanas"]]
+      - ["Meses 3 y 4", "ESNNA y reclamaciones", ["Aplicativo ESNNA", "Aplicativo de reclamaciones", "Reportes y tableros"]]
+      - ["Meses 5 y 6", "Pruebas e implementación", ["Pruebas funcionales y de seguridad", "Marcha blanca con su equipo", "Capacitación y puesta en producción"]]
+    note: "Trabajo ágil en iteraciones de dos semanas: al cierre de cada una, la Defensoría revisa lo construido en un ambiente de pruebas y prioriza lo siguiente. Reuniones por videollamada; Santiago y Tucumán comparten huso horario en verano."
+    kpis: ["Diseño aprobado · mes 1", "Aplicativos en pruebas · mes 4", "Marcha blanca · mes 5", "Producción · mes 6"]
+  - type: team
+    id: equipo
+    kick: 6 · Equipo de trabajo
+    h: Dos cofundadores, ==un solo punto de contacto.==
+    julio_role: Jefe de proyecto · levantamiento y capacitación
+    julio_bio: Dirige el levantamiento de procesos, el plan de trabajo, las revisiones, la documentación de usuario y la capacitación, y es el único punto de contacto de la Defensoría. Ha coordinado entregables, revisiones y control de calidad para clientes internacionales.
+    mariam_role: Cofundadora · Ingeniera de software
+    mariam_bio: Lidera la arquitectura, el desarrollo de la base y de los tres aplicativos, la seguridad, las pruebas y la puesta en producción, y entrega el código fuente y la documentación técnica.
+    qa:
+      - ["¿Tienen proyectos similares ejecutados?", "Como empresa, todavía no: nacimos en 2026 y preferimos decirlo. Por eso ofrecemos el concepto de la página {{page:concepto}}, demostraciones cada dos semanas y pagos solo contra recepción conforme."]
+      - ["¿Dos personas alcanzan?", "Sí, para este alcance: 840 horas en seis meses, unas 32 horas semanales entre ambos. Si la Defensoría pide más alcance, lo planificamos por escrito."]
+      - ["¿Un equipo remoto desde Argentina?", "Trabajamos en el mismo huso horario que Santiago en verano, con reuniones por videollamada en cada iteración y respuesta en el día hábil."]
+      - ["¿De quién es la plataforma?", "De la Defensoría: código fuente, base de datos, documentación y cuentas quedan a su nombre, sin licencias ni dependencias de TWO&amp;HUMAN."]
+  - type: cards
+    id: mejoras
+    kick: 7 · Mejoras adicionales sin costo
+    h: Más de lo que piden las bases, ==incluido en el precio.==
+    icon: medal
+    cols: 3
+    items:
+      - ["Garantía hasta el 30/09/2027", "Corregimos sin costo cualquier error de la plataforma hasta el 30 de septiembre de 2027, la misma fecha de la garantía de fiel cumplimiento.", Garantía]
+      - ["40 horas evolutivas", "Una bolsa de 40 horas para ajustes y mejoras que la Defensoría priorice después de la puesta en producción, hasta el 30 de septiembre de 2027.", Evolutivo]
+      - ["Código y documentación", "Código fuente, manual técnico, manual de usuario y guía de despliegue entregados a la Defensoría, sin licencias propietarias.", Propiedad]
+      - ["Accesibilidad WCAG 2.1 AA", "Contraste, navegación con teclado, compatibilidad con lectores de pantalla y lenguaje claro en todas las pantallas.", Accesible]
+      - ["Capacitación ampliada", "Talleres por perfil para usuarios y administradores, grabados para nuevas personas del equipo, y una guía de traspaso para su equipo de TI.", Capacitación]
+      - ["Lista para crecer", "Base modular y API documentada para que la Defensoría sume nuevos aplicativos sin rehacer la plataforma.", Escalable]
+  - type: price_table
+    id: precio
+    kick: 8 · Oferta económica
+    h: $52.080.000 por el servicio completo, ==pagados contra hitos.==
+    tables:
+      - head: ["Componente · horas", "CLP"]
+        currency: "$"
+        total_label: Precio total · 840 h × $62.000
+        total: 52080000
+        rows:
+          - ["Levantamiento, arquitectura y seguridad", "Procesos, requisitos, diseño técnico, perfiles y cifrado · 110 h", 6820000]
+          - ["Diseño de experiencia y accesibilidad", "Pantallas de los tres aplicativos, WCAG 2.1 AA · 70 h", 4340000]
+          - ["Base de la plataforma", "Usuarios, permisos, auditoría, documentos y API · 100 h", 6200000]
+          - ["Aplicativo ESNNA", "Registro, seguimiento y reportes restringidos · 110 h", 6820000]
+          - ["Seguimiento de recomendaciones", "Plazos, respuestas, alertas y tablero · 100 h", 6200000]
+          - ["Reclamaciones", "Ingreso, derivación, plazos y respuesta · 100 h", 6200000]
+          - ["Reportes y tableros", "Indicadores y exportaciones · 50 h", 3100000]
+          - ["Pruebas, implementación y capacitación", "Pruebas de seguridad y carga, producción y talleres · 110 h", 6820000]
+          - ["Gestión del proyecto", "Iteraciones, reuniones e informes · 50 h", 3100000]
+          - ["Bolsa evolutiva", "40 h hasta el 30/09/2027 · mejora adicional", 2480000]
+      - head: ["Pagos por hito · recepción conforme", "CLP"]
+        rows:
+          - ["Hito 1 · 20 %", "Levantamiento, arquitectura y diseño aprobados · mes 1", "$10.416.000"]
+          - ["Hito 2 · 40 %", "Base y tres aplicativos en ambiente de pruebas · mes 4", "$20.832.000"]
+          - ["Hito 3 · 40 %", "Puesta en producción, capacitación y documentación · mes 6", "$20.832.000"]
+          - ["Garantía técnica", "Corrección de errores hasta el 30/09/2027", "Incluida"]
+          - ["Licencias", "Tecnologías de código abierto", "$0"]
+          - ["Infraestructura", "Servidores o nube que defina la Defensoría", "No incluida"]
+    note: "Montos en pesos chilenos. Pago a 30 días contra recepción conforme de la factura, por transferencia. Si las bases fijan otro calendario de pagos, rige el de las bases. Validez de la oferta: 90 días."
+  - type: close
+    id: cierre
+    kick: Resumen de la oferta
+    h: Listos para empezar ==en enero de 2027.==
+    rows:
+      - ["Licitación", "1062018-37-LE26 · Defensoría de los Derechos de la Niñez"]
+      - ["Precio total", "$52.080.000 · 840 horas"]
+      - ["Plazo", "Seis meses desde la firma del contrato"]
+      - ["Mejoras adicionales", "Garantía y 40 horas hasta el 30/09/2027 (página {{page:mejoras}})"]
+      - ["Propiedad", "Código fuente y documentación de la Defensoría"]
+      - ["Datos personales", "Ley N.° 19.628 y preparada para la Ley N.° 21.719"]
+      - ["Validez de la oferta", "90 días"]
+      - ["Firma", "<span style=\"font:italic 700 13pt Georgia,serif\">Julio Briones</span> · Cofundador · firma electrónica"]
+    next:
+      - [Consultas, "Disponibles por videollamada para presentar el concepto y el plan a la Comisión."]
+      - [Contrato, "Inscripción en ChileProveedores y garantía de fiel cumplimiento en los plazos de las bases."]
+      - [Inicio, "Reunión de inicio y levantamiento en la primera semana."]

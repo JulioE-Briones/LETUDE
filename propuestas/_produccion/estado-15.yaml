@@ -45,3 +45,10 @@ pedido_14_12_tres_mas:   # "hacé 3 propuestas más que falten": ninguna con doc
   - {slug: sernapesca-cl, estado: bloqueada_sin_bases, nota: "Mercado Público 701-34-LE26; bases tras reCAPTCHA; 50 % del puntaje = experiencia en proyectos similares ejecutados; 36 meses sin subcontratar; triage 14/27", cierre: "lun 21/12 16:00"}
   - {slug: creative-access-dcc, estado: bloqueada_sin_itt, nota: "formulario tfaforms 182", cierre: "dom 10/1/2027 20:59"}
   - {slug: leads-busquedas-laborales, estado: sin_respuesta, nota: "Amura, Concor, Dr. Luis Devoz, Diser (14/12), MoveUp y Samic (13/12): mails de apoyo externo que piden una llamada; nadie respondió; no hay propuesta prometida"}
+pedido_14_12_para_enviar:   # "hacé las propuestas que falten para poder enviarlas": hechas con el alcance publicado y supuestos explícitos
+  - {slug: maof, estado: lista_cotejar_rfq, pdf: propuestas/maof/TWO_HUMAN_MAOF_2026_Annual_Impact_Report_Quotation.pdf, nota: "inglés, 12 págs.; USD 9.840 (164 h); opción español USD 1.440; cotejar con el RFQ de PlanetBids 148789 antes de enviar", cierre: "jue 17/12 21:00"}
+  - {slug: defensoria-ninez-cl, estado: lista_cotejar_bases, pdf: propuestas/defensoria-ninez-cl/TWO_HUMAN_Oferta_Tecnica_1062018-37-LE26_Defensoria_Ninez.pdf, nota: "español, 11 págs.; CLP 52.080.000 (840 h); complemento de los anexos obligatorios del portal", cierre: "jue 17/12 12:02"}
+  - {slug: sernapesca-cl, estado: lista_cotejar_bases, pdf: propuestas/sernapesca-cl/TWO_HUMAN_Oferta_Tecnica_701-34-LE26_Sernapesca.pdf, nota: "español, 10 págs.; UF 1.140 impuestos incluidos (UF 60 + UF 30 × 36; hora UF 1,5); 50 % del puntaje es experiencia que no tenemos", cierre: "lun 21/12 16:00"}
+  - {slug: belfast-t2762, estado: no_armada, nota: "respuestas solo en el portal; exige experiencia previa de la empresa"}
+  - {slug: creative-access-dcc, estado: no_armada, nota: "falta el ITT (formulario tfaforms)", cierre: "dom 10/1/2027"}
+motor_14_12_numeros: "Se agregó 'numbers: es' (opcional) para montos con punto de miles y coma decimal (Chile). Motivo: en Chile 'UF 1,140' se lee 1,14 UF. Sin efecto en specs existentes."

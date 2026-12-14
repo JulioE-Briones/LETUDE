@@ -2,7 +2,7 @@ id: sernapesca-cl
 client: Servicio Nacional de Pesca y Acuicultura (Sernapesca), Valparaíso, Chile
 title: Servicio de soporte y mantenimiento del sitio web Sernapesca y sistemas informáticos en PHP
 ref: 701-34-LE26
-status: research
+status: ready_pending_bases
 mode: standard
 deadline: 2026-12-21 16:00 America/Santiago (= 16:00 Tucumán; Chile en horario de verano UTC-3). Se amplía 2 días hábiles si llegan 2 ofertas o menos
 submit:
@@ -27,8 +27,8 @@ budget:
   notes: Contrato de 36 meses sin renovación; pago a 30 días por transferencia
 eligibility:
   foreign_ok: null
-  evidence: 'La ficha no restringe país. Para contratar: estar hábil en el Registro de Proveedores y documentos chilenos (RUT legalizado, certificado de vigencia, boletín comercial,
-    quiebras) o equivalentes a confirmar en las bases'
+  evidence: 'La ficha no restringe país. Para contratar: estar hábil en el Registro de Proveedores y documentos chilenos (RUT legalizado, certificado de vigencia, boletín comercial, quiebras) o equivalentes
+    a confirmar en las bases'
   blockers: []
 format_limits:
   max_pages: null
@@ -77,8 +77,14 @@ risks:
 - Registro de Proveedores y documentos legales chilenos o equivalentes para contratar.
 - 'Bases no leídas: puede haber requisitos mínimos de experiencia o de equipo que la vuelvan inadmisible.'
 pending_for_julio:
-- Bajar en el navegador las bases y los anexos (botón 'Ver adjuntos', con reCAPTCHA) y dejarlos en el repo o el chat.
-- Decidir si conviene ofertar con 50 % del puntaje atado a experiencia que no tenemos.
+- 'Bajar en el navegador las bases y los anexos (Ver adjuntos, con reCAPTCHA) y cotejar el PDF: requisitos técnicos esenciales (inadmisibilidad), formato de los anexos A y B y del Anexo C. La fórmula de
+  precio usa ''PHA'' (probablemente precio hora): si el Anexo C pide valor hora, va UF 1,5.'
+- Leer las respuestas a consultas (vie 18/12 18:00) antes de cargar.
+- 'Decidir si conviene ofertar: el 50 % del puntaje es experiencia en proyectos similares ejecutados (Anexo B) y no tenemos ninguno.'
+- Registro de Proveedores y documentos legales chilenos o equivalentes; Declaración Jurada de Requisitos para Ofertar firmada en el portal.
+- Aprobar el precio (UF 1.140, impuestos incluidos) y los plazos de servicio comprometidos (crítica 2 h / 8 h hábiles).
+- 'Retenciones chilenas sobre servicios desde el extranjero: con ''impuestos incluidos'' bajan lo que recibe TWO&HUMAN.'
+- 'Capacidad: 36 meses de soporte con una sola desarrolladora (Mariam).'
 triage:
   scores:
     eligibility: 2
@@ -100,9 +106,12 @@ triage:
     deadline_tucuman: Mon 21/12 16:00
     days_left: 7.0
 pricing:
-  basis: ''
-  hours: null
-  total: null
+  basis: UF 1,5 por hora (≈ USD 60 con UF ≈ CLP 41.500 y USD ≈ CLP 1.030, 14/12/2026)
+  hours: 760
+  total: 1140
+  currency: UF
   approved_by_julio: false
+  detalle: Transición UF 60 (40 h) + UF 30 mensuales × 36 (bolsa de 20 h al mes); impuestos incluidos según la ficha; hora adicional UF 1,5; horas no usadas pasan al mes siguiente.
 log:
 - '2026-12-14 · Ficha desde la página de Mercado Público (acceso pedido y aprobado). Bases protegidas por reCAPTCHA: no se bajaron.'
+- '2026-12-14 · Julio pidió armar las propuestas que faltan para enviarlas: oferta técnica hecha con el alcance de la ficha y supuestos explícitos; bases sin leer. PDF de 10 págs., 2,25 MB, QA limpio.'

@@ -1,0 +1,183 @@
+slug: maof-impact-report-2026
+title: 2026 Annual Impact Report Quotation — TWO&HUMAN × MAOF
+foot: MAOF · RFQ 2026 Annual Impact Report · PlanetBids 148789
+pdf: TWO_HUMAN_MAOF_2026_Annual_Impact_Report_Quotation.pdf
+lang: en
+format: letter
+theme: {preset: sunset}
+limits: {max_pages: 12, max_mb: 20}
+checks: {must_include: ["$9,840", "148789"]}
+pages:
+  - type: cover
+    kick: Quotation · 2026 Annual Impact Report
+    title: Your 2026 impact, ==told by the people behind it.==
+    sub: Content development and interviews, design and data visualization, and web production for MAOF’s scrolling web report, five-page PDF report and one-page summary.
+    for: Mexican American Opportunity Foundation<br>Attn. Melissa Keeney, Procurement
+    date: December 2026
+    icons: [chart, null, heart]
+  - type: letter
+    id: letter
+    kick: Cover letter
+    h: Three formats, ==one story of opportunity.==
+    salutation: Dear Melissa Keeney and the MAOF selection team,
+    size: 9.5pt
+    esign: true
+    paragraphs:
+      - "TWO&amp;HUMAN is a two-person marketing and software studio founded in 2026 in San Miguel de Tucumán, Argentina, working remotely in English and Spanish. Thank you for confirming on December 8 that international firms may submit quotations. We quote the content development, design and web production of MAOF’s 2026 Annual Impact Report."
+      - "One content process feeds all three deliverables: we gather MAOF’s verified 2026 data, interview the people behind the programs, and write once for the scrolling web report, the five-page PDF report and the one-page summary. Each format is then designed for how it will be read: online, shared as a PDF, or handed out at a meeting."
+      - "We do not yet have client impact reports to show and we prefer to say so plainly. Instead, page {{page:concept}} shows our concept for MAOF, each deliverable is approved before it is invoiced, and every file, account and source document belongs to MAOF."
+      - "Our fixed price is **$9,840** for all three deliverables (page {{page:pricing}}), with a Spanish edition available as an option."
+      - "Contact: julio@twoandhuman.com · +54 381 509 8972. Tucumán is five hours ahead of Los Angeles in winter."
+  - type: heard
+    id: understanding
+    kick: 1 · Understanding of MAOF and the report
+    h: Six decades of service, ==a report people actually read.==
+    stats:
+      - ["1963", "the year MAOF was founded by Dionicio Morales"]
+      - ["4", "service areas: early childhood education, seniors, community development and community partnerships"]
+      - ["5", "California counties where MAOF operates: Kern, Los Angeles, Monterey, San Bernardino and San Diego"]
+      - ["3", "deliverables: a scrolling web report, a five-page PDF report and a one-page summary"]
+    left_title: What you asked for
+    left: "A 2026 Annual Impact Report produced from start to finish: content development and interviews, design and data visualization, and web production of a scrolling web report, a five-page PDF report and a one-page summary."
+    right_title: What success looks like
+    right: "Families, funders, partners and elected officials grasp MAOF’s 2026 impact in minutes; every figure traces back to MAOF’s own data; the stories sound like the people who lived them; and MAOF’s team can reuse every chart, quote and photo all year."
+    sources: "Sources: RFQ listing on PlanetBids (solicitation 148789); MAOF website, About us; GuideStar profile 95-2594166. Read December 2026."
+  - type: steps
+    id: approach
+    kick: 2 · Approach
+    h: One content process, ==three formats.==
+    icon: pencil
+    items:
+      - [file-text, "Discovery and data", "Kickoff, data request, story list, outline and interview plan approved by MAOF."]
+      - [mic, "Interviews and writing", "Up to six remote interviews, then one master text for the web, PDF and summary."]
+      - [paint-kit, "Design and data viz", "Art direction, up to eight data visuals and the PDF and summary layouts."]
+      - [computer, "Web production", "Scrolling report, responsive and accessible, tested and launched in MAOF’s accounts."]
+    chips: ["Two revision rounds per deliverable", "Every figure checked against MAOF’s source", "WCAG 2.1 AA for the web report", "English, Spanish edition optional"]
+  - type: concept
+    id: concept
+    kick: 2 · Concept prepared for MAOF
+    h: A scrolling report ==that leads with people.==
+    grid: 1.35fr 1fr
+    cols:
+      - - kind: browser
+          url: maof.org/impact-2026
+          brand: MAOF · 2026 Impact Report
+          nav: [Children, Seniors, Community, Partners]
+          cta: PDF
+          eyebrow: 2026 ANNUAL IMPACT REPORT
+          headline: Opportunity, one family at a time.
+          sub: How MAOF’s programs reached children, seniors and families across California in 2026.
+          cards: [["Early childhood education", "A parent’s story and the year in figures"], ["Senior services", "A day in one of our centers"], ["Community development", "From training to a first job"]]
+      - - kind: report
+          eyebrow: ONE-PAGE SUMMARY
+          title: 2026 at a glance
+          tiles: [["Children", "served in early education"], ["Seniors", "supported by our centers"], ["Families", "reached by community services"], ["Partners", "who made 2026 possible"]]
+          note: Figures come from MAOF’s verified 2026 data.
+    note: "Concept prepared for this quotation, not an approved MAOF design. Section names follow MAOF’s four service areas; stories and figures are placeholders until MAOF provides its 2026 data."
+  - type: matrix
+    id: deliverables
+    kick: 3 · Deliverables
+    h: What MAOF receives, ==ready to publish and reuse.==
+    icon: file-text
+    columns: [Deliverable, What is included, Format]
+    last_right: false
+    rows:
+      - ["Content and interviews", "Outline, up to 6 interviews, impact stories, all copy for the three formats, fact check against MAOF data", "Word document, approved by MAOF"]
+      - ["Scrolling web report", "Responsive single-page report, data visuals, stories, photos, PDF download, basic analytics", "Built on MAOF’s website or a MAOF subdomain"]
+      - ["Five-page PDF report", "Designed report with charts, stories, leadership message and partner acknowledgments", "Print-ready and accessible PDF"]
+      - ["One-page summary", "Key figures and one story on a single page", "PDF for print and email"]
+      - ["Data visual library", "Up to 8 charts and infographics", "PNG, SVG and editable source files"]
+      - ["Handoff", "All source files, fonts list, photo credits and a short update guide", "Shared folder in MAOF’s name"]
+    note: "Two revision rounds per deliverable. MAOF provides its 2026 program data, photos it has rights to, and access to the interviewees; we coordinate schedules and consent forms."
+  - type: timeline
+    id: timeline
+    kick: 4 · Timeline
+    h: Ten weeks ==from kickoff to launch.==
+    phases:
+      - ["Weeks 1–2", "Discovery and data", ["Kickoff and data request", "Story list and outline", "Interview plan approved"]]
+      - ["Weeks 2–5", "Interviews and writing", ["Up to 6 remote interviews", "Master text and fact check", "Copy approved by MAOF"]]
+      - ["Weeks 4–7", "Design and data viz", ["Art direction", "Charts and infographics", "PDF and summary layouts"]]
+      - ["Weeks 6–10", "Web and launch", ["Scrolling report build", "QA and accessibility checks", "Launch and handoff"]]
+    note: "Assumes kickoff the week after award, MAOF feedback within five business days and the 2026 data available by week 2. We align the plan to MAOF’s publication date."
+    kpis: ["Outline approved · week 2", "Copy approved · week 5", "PDF approved · week 8", "Launch · week 10"]
+  - type: team
+    id: team
+    kick: 5 · Team
+    h: Two co-founders, ==no subcontractors.==
+    julio_role: Project lead, content and interviews
+    julio_bio: Leads discovery, interviews, writing and editing, revisions and quality control, and is MAOF’s single point of contact. He has coordinated marketing deliverables, revisions and quality control for international B2B and B2C clients.
+    mariam_role: Co-founder · Software engineer
+    mariam_bio: Leads the scrolling web report build, data visuals for the web, accessibility testing, analytics and the handoff of every source file.
+    qa:
+      - ["Firm and location", "TWO&amp;HUMAN, a marketing and software studio founded in 2026 in San Miguel de Tucumán, Argentina. Two co-founders, both on this project."]
+      - ["Can a remote team keep your deadlines?", "Our working day overlaps Pacific business hours. Weekly written status, a call at each milestone and live meetings in English or Spanish."]
+      - ["Interviews in Spanish?", "Yes. We interview in English or Spanish and translate quotes faithfully, with each interviewee’s approval."]
+      - ["Contracts, insurance and payments?", "Invoices in U.S. dollars, IRS Form W-8BEN-E as a foreign vendor, and certificates of insurance as required."]
+  - type: cards
+    id: experience
+    kick: 5 · Experience and references
+    h: What we can show, ==and what we cannot yet.==
+    icon: medal
+    cols: 3
+    items:
+      - ["Client impact reports", "We have not yet produced an impact report for a client and have no client references to give. We would rather say so than show work that is not ours.", Honest answer]
+      - ["Founders’ experience", "Julio has coordinated marketing deliverables, revisions and quality control for international clients. Mariam is a software engineer who builds websites, accessibility and analytics.", Individual]
+      - ["A concept for MAOF", "Page {{page:concept}} shows how we would open the web report and the one-page summary. It is a concept, not a delivered project.", Sample]
+      - ["How MAOF keeps control", "Each deliverable is approved in writing before it is invoiced. MAOF owns every account, file and source document from day one.", Safeguards]
+      - ["Bilingual by default", "We work in English and Spanish, so interviews, quotes and the optional Spanish edition stay true to what people said.", Language]
+      - ["Before you decide", "We can walk your team through the concept by video and answer any question about the plan, the timeline or the price.", Next step]
+  - type: price_table
+    id: pricing
+    kick: 6 · Itemized quotation
+    h: $9,840 for all three deliverables, ==priced by deliverable.==
+    tables:
+      - head: ["Fixed price · by deliverable", USD]
+        currency: "$"
+        total_label: Total quotation · 164 hours
+        total: 9840
+        rows:
+          - ["Content development and interviews", "Discovery, data, up to 6 interviews, writing and fact check · 60 h", 3600]
+          - ["Art direction and data visual system", "Look and feel, up to 8 charts and infographics · 12 h", 720]
+          - ["Scrolling web report", "Design, build, accessibility, analytics, launch · 44 h", 2640]
+          - ["Five-page PDF report", "Layout, charts, accessible PDF · 24 h", 1440]
+          - ["One-page summary", "Layout for print and email · 8 h", 480]
+          - ["Quality control and launch", "Proofreading, link and accessibility checks · 8 h", 480]
+          - ["Project management", "Weekly status, milestones, approvals · 8 h", 480]
+      - head: ["Options · only if MAOF requests them", USD]
+        currency: "$"
+        rows:
+          - ["Spanish edition", "Web report language toggle, Spanish PDF and summary · 24 h", 1440]
+          - ["Each additional interview", "Interview, notes and one short story · 4 h", "$240"]
+          - ["Printing", "Quoted by a printer of MAOF’s choice", "At cost"]
+    note: "Prices in U.S. dollars, fixed for the scope on page {{page:deliverables}}. Hosting, stock photos and printing, if any, are paid by MAOF at cost with no markup."
+  - type: cards
+    id: terms
+    kick: 7 · Terms and assumptions
+    h: Clear terms, ==no surprises.==
+    icon: tick
+    cols: 3
+    items:
+      - ["Payments", "30 % when the outline is approved, 40 % when the copy and PDF are approved, 30 % at launch. Invoices in U.S. dollars, net 30.", Payment]
+      - ["Changes", "Any change to the scope is estimated in writing and approved by MAOF before work starts.", Scope]
+      - ["Ownership", "On final payment MAOF owns all copy, designs, data visuals and source files. No proprietary tools of ours.", Ownership]
+      - ["Data and consent", "Figures come only from MAOF’s data. Interviewees sign MAOF’s consent form; minors are featured only with guardian consent.", Integrity]
+      - ["Compliance", "We follow the requirements and contract terms of the RFQ, and provide IRS Form W-8BEN-E as a foreign vendor.", Contract]
+      - ["Validity", "This quotation is valid for 90 days from the submission date.", Validity]
+  - type: close
+    id: close
+    kick: Summary and signature
+    h: Ready to start ==the week after award.==
+    rows:
+      - ["Solicitation", "PlanetBids 148789 · 2026 Annual Impact Report"]
+      - ["Fixed price", "$9,840 · three deliverables"]
+      - ["Spanish edition", "$1,440 · optional"]
+      - ["Timeline", "Ten weeks from kickoff"]
+      - ["International firms", "Confirmed eligible by MAOF on December 8, 2026"]
+      - ["Client references", "Not yet (page {{page:experience}})"]
+      - ["Subcontractors", "None"]
+      - ["Quotation valid", "90 days"]
+      - ["Authorized representative", "<span style=\"font:italic 700 13pt Georgia,serif\">Julio Briones</span> · Co-founder · electronic signature"]
+    next:
+      - [Questions, "Available by video to walk MAOF through the concept and the plan."]
+      - [Contract, "MAOF’s agreement, with insurance and tax forms as required."]
+      - [Kickoff, "Data request and interview plan in the first week."]

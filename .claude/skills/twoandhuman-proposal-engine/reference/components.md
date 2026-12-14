@@ -23,7 +23,7 @@ Límites (caracteres) los controla `build.py`; superarlos suele desbordar. Máx.
 | `close` (closing) | h, rows[[requisito, estado]](11), next[[título, texto]](3) o sin next = checklist | contacto desde `kb` |
 | `raw` | html, h, cls | solo si nada de lo anterior sirve |
 
-Spec de nivel superior: `slug, title, foot, lang (en|es|fr), format (letter|a4), theme {preset | vars, spark, tex_light, tex_grad, tapes, icon_style}, css, table_css, auto_number, limits {max_pages, max_mb}, checks {must_include[], forbidden[]}, requirements[{id, text, covered_by}], pdf, base, pages[]`.
+Spec de nivel superior: `slug, title, foot, lang (en|es|fr), numbers (en|es: 1.140,5 para Chile o Argentina), format (letter|a4), theme {preset | vars, spark, tex_light, tex_grad, tapes, icon_style}, css, table_css, auto_number, limits {max_pages, max_mb}, checks {must_include[], forbidden[]}, requirements[{id, text, covered_by}], pdf, base, pages[]`.
 - `{{page:id}}` se reemplaza por el número real de página; `{{pages}}` por el total.
 - `auto_number: true` + `section: "Título"` numera las etiquetas solo (01, 02, …).
 
