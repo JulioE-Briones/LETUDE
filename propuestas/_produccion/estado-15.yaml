@@ -38,3 +38,10 @@ brief_14_12:   # PDF + ZIP del 14/12 15:50 (4 fichas, de la más urgente a la me
   - {n: "04", slug: creative-access-dcc, estado: bloqueada_sin_itt, nota: "Julio completa el formulario tfaforms 182 y baja la carpeta de Dropbox; pregunta de elegibilidad del 7/12 sin respuesta", cierre: "dom 10/1/2027 20:59"}
   - {n: "-", slug: calhfa, estado: descartada, nota: "5 años y 5 clientes mínimos (5.1.1), ingresos de 3 años, presencia en California", cierre: "mié 13/1/2027 22:00"}
 motor_14_12: "Se agregó francés (lang: fr): etiquetas, 'Cofondateur' y montos 6 000 €. Inglés y español sin cambios (paridad ConnexUs igual). Motivo: con lang fr el motor fallaba y en inglés los montos se leían 6,000 = seis en francés."
+pedido_14_12_tres_mas:   # "hacé 3 propuestas más que falten": ninguna con documentos completos
+  - {slug: defensoria-ninez-cl, estado: bloqueada_sin_bases, nota: "Mercado Público 1062018-37-LE26; bases tras reCAPTCHA; garantía 5 %; técnica 50 %, precio 30 %, mejoras 20 %; triage 11/27", cierre: "jue 17/12 12:02"}
+  - {slug: maof, estado: bloqueada_sin_rfq, nota: "sin respuesta de Melissa Keeney; cuenta gratuita de PlanetBids", cierre: "jue 17/12 21:00"}
+  - {slug: belfast-t2762, estado: bloqueada_sin_itt, nota: "portal e-sourcingni con registro; probabilidad baja", cierre: "vie 18/12 09:00"}
+  - {slug: sernapesca-cl, estado: bloqueada_sin_bases, nota: "Mercado Público 701-34-LE26; bases tras reCAPTCHA; 50 % del puntaje = experiencia en proyectos similares ejecutados; 36 meses sin subcontratar; triage 14/27", cierre: "lun 21/12 16:00"}
+  - {slug: creative-access-dcc, estado: bloqueada_sin_itt, nota: "formulario tfaforms 182", cierre: "dom 10/1/2027 20:59"}
+  - {slug: leads-busquedas-laborales, estado: sin_respuesta, nota: "Amura, Concor, Dr. Luis Devoz, Diser (14/12), MoveUp y Samic (13/12): mails de apoyo externo que piden una llamada; nadie respondió; no hay propuesta prometida"}

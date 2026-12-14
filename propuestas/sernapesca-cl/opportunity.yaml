@@ -1,0 +1,108 @@
+id: sernapesca-cl
+client: Servicio Nacional de Pesca y Acuicultura (Sernapesca), Valparaíso, Chile
+title: Servicio de soporte y mantenimiento del sitio web Sernapesca y sistemas informáticos en PHP
+ref: 701-34-LE26
+status: research
+mode: standard
+deadline: 2026-12-21 16:00 America/Santiago (= 16:00 Tucumán; Chile en horario de verano UTC-3). Se amplía 2 días hábiles si llegan 2 ofertas o menos
+submit:
+  channel: portal www.mercadopublico.cl (cuenta de proveedor + Declaración Jurada de Requisitos para Ofertar firmada electrónicamente)
+  to: ''
+  subject: ''
+  format: Anexos A.1, A.2, A.5, A.6 (administrativos); Anexo B (admisibilidad técnica y propuesta técnica); Anexo C (oferta económica en UF, impuestos incluidos)
+  notes: Consultas cerradas 14/12 16:00; respuestas 18/12 18:00. Julio consultó por mail a fvargas@sernapesca.cl el 14/12 10:00 (fuera del foro oficial); sin respuesta
+sources:
+- doc: Ficha de la licitación 701-34-LE26
+  where: www.mercadopublico.cl DetailsAcquisition.aspx?idlicitacion=701-34-LE26
+  read: '2026-12-14'
+  notes: 'Secciones 1 a 10 leídas. Bases y anexos: solo con reCAPTCHA, no bajados'
+- doc: Hilo Gmail 1a274a3c3eae4483
+  where: Gmail
+  read: '2026-12-14'
+  notes: Consulta de Julio sobre agencia argentina remota; sin respuesta
+budget:
+  amount: Presupuesto disponible no publicado en la ficha; tipo LE (100 a 1.000 UTM)
+  currency: UF
+  usd: null
+  notes: Contrato de 36 meses sin renovación; pago a 30 días por transferencia
+eligibility:
+  foreign_ok: null
+  evidence: 'La ficha no restringe país. Para contratar: estar hábil en el Registro de Proveedores y documentos chilenos (RUT legalizado, certificado de vigencia, boletín comercial,
+    quiebras) o equivalentes a confirmar en las bases'
+  blockers: []
+format_limits:
+  max_pages: null
+  max_mb: null
+  language: es
+  order: Anexos A, B y C de las bases
+  forms:
+  - A.1 Aceptación de bases
+  - A.2 Declaración jurada de socios
+  - A.5 Pacto de integridad
+  - A.6 Prácticas sustentables
+  - B Admisibilidad técnica y propuesta técnica
+  - C Oferta económica (UF)
+mandatory:
+- id: B
+  text: Propuesta técnica según Bases Técnicas y formato de anexos; requisitos técnicos esenciales (inadmisible si no cumple)
+  source: Ficha §4
+  status: gap
+  page: ''
+- id: C
+  text: Oferta económica en UF, impuestos incluidos
+  source: Ficha §4
+  status: gap
+  page: ''
+evaluation:
+- criterion: 'Propuesta técnica: experiencia acreditada con una ficha por cada proyecto similar ejecutado (Anexo B)'
+  weight: 50%
+- criterion: Precio
+  weight: 35%
+- criterion: Comportamiento contractual (nota en Mercado Público)
+  weight: 5%
+- criterion: Prácticas sustentables (Anexo A.6, acreditadas)
+  weight: 5%
+- criterion: Enfoque de género (Sello Empresa Mujer)
+  weight: 2%
+- criterion: Cumplimiento de requisitos
+  weight: 2%
+- criterion: Pacto de integridad
+  weight: 1%
+key_facts:
+- Soporte y mantenimiento integral del sitio web y de sistemas PHP en operación, más servicios externos dependientes (ficha §1).
+- No permite subcontratación (ficha §7). Sin garantías exigidas (ficha §8).
+risks:
+- 'El 50 % del puntaje es experiencia en proyectos similares ejecutados: TWO&HUMAN no tiene ninguno; puntaje técnico cercano a cero.'
+- 36 meses de soporte para un equipo de 2 personas.
+- Registro de Proveedores y documentos legales chilenos o equivalentes para contratar.
+- 'Bases no leídas: puede haber requisitos mínimos de experiencia o de equipo que la vuelvan inadmisible.'
+pending_for_julio:
+- Bajar en el navegador las bases y los anexos (botón 'Ver adjuntos', con reCAPTCHA) y dejarlos en el repo o el chat.
+- Decidir si conviene ofertar con 50 % del puntaje atado a experiencia que no tenemos.
+triage:
+  scores:
+    eligibility: 2
+    service_fit: 3
+    budget_value: 2
+    experience_gap: 0
+    capacity: 2
+    evaluation_fit: 0
+    competitiveness: 1
+    contract_risk: 2
+    time: 2
+  blockers: []
+  result:
+    score: 14/27
+    priority: Baja
+    mode_suggested: standard
+    blockers: []
+    missing: []
+    deadline_tucuman: Mon 21/12 16:00
+    days_left: 7.0
+pricing:
+  basis: ''
+  hours: null
+  total: null
+  approved_by_julio: false
+log:
+- '2026-12-14 · Ficha desde la página de Mercado Público (acceso pedido y aprobado). Bases protegidas por reCAPTCHA: no se bajaron.'
