@@ -101,7 +101,13 @@ LABELS = {"en": dict(prepared_for="Prepared for", prepared_by="Prepared by", dat
                      confirm="Lo confirmamos juntos al inicio:", assume="Supuestos que cuidan su presupuesto:", recommended="Recomendado",
                      brand_kick="Presencia de marca", brand_card="Presencia, no solo un logo",
                      brand_note="Marcas conceptuales creadas por TWO&amp;HUMAN para mostrar nuestra dirección de arte y nivel de ejecución. Marcas ficticias, no clientes.",
-                     established="Fundada en 2026 · Tucumán, Argentina · trabajo remoto en español e inglés · los fundadores hacen el trabajo.")}
+                     established="Fundada en 2026 · Tucumán, Argentina · trabajo remoto en español e inglés · los fundadores hacen el trabajo."),
+          "fr": dict(prepared_for="Préparé pour", prepared_by="Préparé par", date="Date", asked="Ce que vous demandez", success="Ce que nous visons",
+                     confirm="À valider ensemble lors du cadrage :", assume="Hypothèses qui protègent votre budget :", recommended="Recommandé",
+                     brand_kick="Présence de marque", brand_card="Une présence, pas seulement un logo",
+                     brand_note="Marques conceptuelles créées par TWO&amp;HUMAN pour montrer notre direction artistique et notre niveau d’exécution. Marques fictives, pas des clients.",
+                     established="Fondée en 2026 · Tucumán, Argentine · travail à distance · les associés réalisent eux-mêmes la mission.",
+                     cofounder="Cofondateur")}
 COVER_POS = {"trio": ["width:3in;right:0.6in;top:1.0in", "width:1.5in;right:2.9in;top:5.0in", "width:1.4in;right:0.8in;top:5.2in"],
              "duo": ["width:2.8in;right:0.9in;top:0.9in", "width:1.5in;right:0.9in;top:5.3in"],
              "hero": ["width:3.6in;right:0.7in;top:1.4in"]}
@@ -117,9 +123,14 @@ def md(s):
     s = re.sub(r"==(.+?)==", r'<span class="mk">\1</span>', s)
     return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
 
+LANG = "en"   # idioma del spec en curso (lo fija render); en francés: 6 000 € y decimales con coma
+
 def money(x, cur=""):
     if isinstance(x, (int, float)):
         s = f"{x:,.0f}" if float(x).is_integer() else f"{x:,.2f}"
+        if LANG == "fr":
+            s = s.replace(",", "\u202f").replace(".", ",")
+            return s + ("\u00a0" + cur.strip() if cur.strip() else "")
         return cur + s
     return str(x)
 
@@ -234,7 +245,7 @@ def _who(name, img, role, bio):
 
 def c_team(p, ctx):
     t = ctx["kb"]["team"]; j, m = t["julio"], t["mariam"]
-    jrole = "Co-founder · " + md(p.get("julio_role", j["role"])); mrole = md(p.get("mariam_role", "Co-founder · Software engineer"))
+    jrole = ctx["L"].get("cofounder", "Co-founder") + " · " + md(p.get("julio_role", j["role"])); mrole = md(p.get("mariam_role", "Co-founder · Software engineer"))
     jb, mb = md(p.get("julio_bio", j["bio"])), md(p.get("mariam_bio", m["bio"]))
     qa = [(md(q), md(a)) for q, a in p.get("qa", [])]
     if p.get("layout", "with_qa") == "two_up":
@@ -353,9 +364,10 @@ def prepare(spec):
 
 def render(spec, out_dir=None, kb=None):
     """Devuelve (html, info). Escribe <out_dir>/<slug>.html si out_dir."""
-    global REL
+    global REL, LANG
     out_dir = out_dir or os.path.dirname(spec.get("_path", os.getcwd()))
-    old_rel = REL
+    old_rel, old_lang = REL, LANG
+    LANG = spec.get("lang", "en")
     REL = os.path.relpath(ASSETS, out_dir).replace(os.sep, "/") + "/"
     try:
         kb = kb or load_kb()
@@ -387,7 +399,7 @@ def render(spec, out_dir=None, kb=None):
                 f.write(h)
         return h, dict(errors=errs, pages=len(spec["pages"]), ids=ids)
     finally:
-        REL = old_rel
+        REL, LANG = old_rel, old_lang
 
 def json_dumps(o):
     import json

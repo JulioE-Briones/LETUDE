@@ -1,0 +1,164 @@
+id: croixrouge-pirac
+client: Croix-Rouge française · PIRAC (Plateforme d'Intervention Régionale Amériques Caraïbes), Pointe-à-Pitre, Guadalupe
+title: Prestation de conseil et de mise en œuvre de campagnes de sponsoring digital et de référencement payant (SEA) · READY 360° / 3 Océans
+ref: PF274_ABY_ABY_2026_0206
+status: ready
+mode: standard
+deadline: '2027-01-03 00:00 Europe/Paris (límite seguro: sáb 2/1/2027 20:00 UTC-3; aviso: ''remise de dossier 03/01/2027 00:00''; texto: ''avant le 03/01/2027 inclus'')'
+submit:
+  channel: email
+  to: severine.couchy@croix-rouge.fr; cc emmeline.dasilva@croix-rouge.fr, sandrine.desire@croix-rouge.fr
+  subject: PF274_ABY_ABY_2026_0206 sponsoring 3 Océans
+  format: Sin formato ni límite de páginas fijados; todo en francés (pedido de la compradora 14/12)
+  notes: Adjuntar prueba de regularidad de la actividad económica al enviar (TDR §7). Enviar idealmente entre el 28 y el 30/12.
+sources:
+- doc: TDR PF272/PF274 Sponsoring 3 Océans (8 págs.)
+  where: zip-1214/03-CroixRouge-PIRAC-FRANCES/TDR-PF272-PF274-Sponsoring-3-Oceans.pdf
+  read: '2026-12-14'
+  notes: Leído completo
+- doc: Página oficial del aviso
+  where: zip-1214/03-CroixRouge-PIRAC-FRANCES/aviso-croix-rouge-2026-12-14.md
+  read: '2026-12-14'
+  notes: Apertura 08/12/2026, remise 03/01/2027 00:00, referencia 0206
+- doc: Hilo Gmail 1a2749ee0d6e48fb
+  where: Gmail
+  read: '2026-12-14'
+  notes: 'Consulta 14/12 09:54; respuesta de Séverine Couchy 11:29: prefiere la propuesta en francés'
+- doc: Brief Two&Human 14/12
+  where: uploads/a436f2a3-...-2026-12-14.pdf, ficha 03
+  read: '2026-12-14'
+  notes: ''
+- doc: Tipo de cambio BCE
+  where: 'ecb.europa.eu (referencia 11/12/2026: 1 EUR = 1,082 USD) vía búsqueda web'
+  read: '2026-12-14'
+  notes: 'Trading Economics 14/12: 1,0752. Rango diciembre 1,0759–1,0902'
+- doc: 'Meta: fin de anuncios políticos, electorales y de temas sociales en la UE (TTPA)'
+  where: about.fb.com/news/2025/07/ending-political-electoral-and-social-issue-advertising-in-the-eu/ y developers.facebook.com/blog/post/2025/10/06/...
+  read: '2026-12-14'
+  notes: 'Vigente desde 06/10/2025. Guadalupe y Martinica son regiones ultraperiféricas de la UE: vigilar mensajes de clima'
+budget:
+  amount: 6000 (solo réserve de sponsoring); honorarios sin monto publicado
+  currency: EUR
+  usd: 10500
+  notes: 'TDR §6: la réserve es distinta de los honorarios. Separar réserve / honoraires / option Google Ad Grants; indicar gastos e impuestos. usd = reserva + honorarios + opción aprox.'
+eligibility:
+  foreign_ok: true
+  evidence: 'TDR §7: abierta a agencias, consultores o prestadores; regularidad ''selon le pays de référence dans lequel il est établi''. Sin restricción de país.'
+  blockers: []
+format_limits:
+  max_pages: null
+  max_mb: null
+  language: fr
+  order: 'TDR §7: méthodologie (compréhension, approche, plateformes, gestion, reporting) · références · devis (réserve / honoraires / option Ad Grants)'
+  forms:
+  - Prueba de regularidad de la actividad económica (documentos fiscales argentinos)
+mandatory:
+- id: M1
+  text: 'Proposition méthodologique: compréhension des objectifs'
+  source: TDR §7
+  status: ok
+  page: understanding
+- id: M2
+  text: Approche proposée y plataformas recomendadas
+  source: TDR §7, §3.1
+  status: ok
+  page: approach
+- id: M3
+  text: Ciblage géographique et linguistique (8 territoires, FR/EN)
+  source: TDR §2, §3.1
+  status: ok
+  page: targeting
+- id: M4
+  text: Répartition indicative de la réserve par plateforme et support
+  source: TDR §3.1, §6
+  status: ok
+  page: reserve
+- id: M5
+  text: Modalités de gestion des campagnes
+  source: TDR §7, §3.2
+  status: ok
+  page: management
+- id: M6
+  text: Dispositif de reporting (rapport par support, point intermédiaire, bilan, KPI par plateforme/territoire/langue)
+  source: TDR §5, §7
+  status: ok
+  page: reporting
+- id: M7
+  text: Références professionnelles d'expériences similaires
+  source: TDR §7
+  status: gap
+  page: references
+- id: M8
+  text: 'Devis détaillé: réserve / honoraires / option Google Ad Grants; frais et taxes'
+  source: TDR §6, §7
+  status: ok
+  page: devis
+- id: M9
+  text: Preuve de régularité de l'activité économique, al enviar
+  source: TDR §7
+  status: gap
+  page: ''
+- id: M10
+  text: Asunto con la mención 'PF274_ABY_ABY_2026_0206 sponsoring 3 Océans'
+  source: TDR §7 p.8
+  status: ok
+  page: mail
+evaluation:
+- criterion: 'No publicados; se infiere del §7: experiencia en Meta/YouTube/Google/LinkedIn Ads, ciblage geo/lingüístico, análisis y reporting, francés e inglés'
+  weight: ''
+key_facts:
+- 'PIRAC: delegación regional de la CRF creada en 2005, con base en Guadalupe (TDR §1.1).'
+- 'READY 360°/3 Océans: cofinanciado por INTERREG Caraïbes y la AFD; socios OECO y CDEMA; 8 territorios (TDR §1.2).'
+- 'Objetivo 1: canción y clip (FR, EN y criollo) + spot TV; plataformas previstas Meta y YouTube; opción SEA del portal Caribbean Risks (FR, EN, ES; 6 riesgos) (TDR §1.2, §1.3).'
+- 'Objetivo 2: 4 cápsulas de ~1 min (LinkedIn), en apoyo de relaciones de prensa; video motion design ''¿Qu''est-ce que la PIRAC ?'' en abril (TDR §1.3, §4).'
+- 'Excluye: creación de contenidos, gestión diaria intensiva, tests A/B avanzados, ingeniería de datos (TDR §3.2).'
+- 'Calendario: ene chanson/clip; ene–abr SEA; feb spot TV; mar–abr cápsulas; abr motion design (TDR §4). La ficha dice ''11 janvier 2026 au 31 avril 2027'': error evidente.'
+- Ninguna compra de espacio sin validación previa; la répartition final se valida antes del lanzamiento (TDR §6).
+- Guadalupe UTC-4, una hora menos que Tucumán.
+differentiators:
+- 'Reserva pagada directamente por la PIRAC desde sus cuentas: sin comisión ni intermediación del dinero.'
+- Ficha de lanzamiento por campaña para validación escrita antes de cada gasto.
+- Plan concreto ya en la propuesta (plataformas, ciblage por territorio, reparto indicativo, KPI).
+- Vigilancia TTPA/Meta en territorios UE y YouTube como relevo.
+risks:
+- 'Sin referencias de clientes (requisito obligatorio §7): puntaje bajo en ese ítem.'
+- 'Prueba de regularidad: depende de documentos reales de Julio.'
+- 'Idioma: los fundadores trabajan en inglés y español; la propuesta y los informes en francés deben sostenerse en la ejecución.'
+- 'Cobro en EUR desde Francia a Argentina: banco, comisiones y régimen cambiario.'
+- 'Inconsistencia TDR §1.2 (''création de spots radio et TV'') vs §3.2 (excluye creación): se cotiza solo gestión y sponsoring.'
+- 'Referencias del TDR (PF272/PF274, archivo ''0205'') vs aviso (0206): se usa 0206.'
+pending_for_julio:
+- 'Aprobar precios: honorarios 3.465 EUR (63 h a 55 EUR/h) y opción Ad Grants 1.320 EUR (24 h). 55 EUR/h = USD 59,5 al tipo BCE 1,082 (11/12/2026).'
+- Prueba de regularidad de la actividad (constancia de inscripción fiscal argentina u otro documento real) para adjuntar al mail.
+- Confirmar que puede facturar y cobrar en EUR por transferencia internacional, y que no se agregan impuestos argentinos al precio.
+- Confirmar idioma de las reuniones (inglés o español con acta escrita en francés) y que puede sostener informes en francés.
+- Si tiene experiencia personal real en publicidad paga (clínicas) con fechas y para quién, para sumarla como experiencia individual.
+- OK para enviar (asunto y destinatarios del TDR), idealmente 28–30/12.
+triage:
+  scores:
+    eligibility: 3
+    service_fit: 3
+    budget_value: 1
+    experience_gap: 1
+    capacity: 3
+    evaluation_fit: 2
+    competitiveness: 1
+    contract_risk: 2
+    time: 3
+  blockers: []
+  result:
+    score: 19/27
+    priority: Media
+    mode_suggested: standard
+    blockers: []
+    missing: []
+    deadline_tucuman: Sat 02/01 20:00
+    days_left: 19.2
+pricing:
+  basis: 63 h × 55 EUR (honorarios) + opción 24 h × 55 EUR; réserve 6.000 EUR pagada por la PIRAC
+  hours: 87
+  total: 4785
+  approved_by_julio: false
+log:
+- '2026-12-14 · Ficha creada desde el brief del 14/12, el TDR completo y el hilo Gmail. Motor: se agregó francés (etiquetas y montos 6 000 €).'
+- 2026-12-14 · PDF de 15 págs. en francés (A4, 2,71 MB, QA limpio). Borrador de Gmail creado (asunto del TDR, PDF adjunto, sin enviar). Falta: prueba de regularidad adjunta, OK de precios y envío 28–30/12.
