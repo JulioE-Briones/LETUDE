@@ -256,7 +256,8 @@ def m_letter(p, ctx):
     E = ctx["E"]; kb = ctx["kb"]
     paras = "".join(f"<p>{md(x)}</p>" for x in p["paragraphs"])
     sign = (f'<div class="sig"><div>{E["sincerely"]}</div><div class="sn">{kb["contact"]["name"]}</div>'
-            f'<div class="small" style="color:var(--mut)">{kb["contact"]["name"]} · {E["cofounder"]}, TWO&amp;HUMAN' + (f' · {E["esign"]}' if p.get("esign") else "") + "</div></div>")
+            f'<div class="small" style="color:var(--mut)">{kb["contact"]["name"]} · {E["cofounder"]}, TWO&amp;HUMAN' + (f' · {E["esign"]}' if p.get("esign") else "") + "</div>"
+            + "".join(f'<div class="small" style="color:var(--mut)">{md(x)}</div>' for x in p.get("sign_lines", [])) + "</div>")  # contacto si no hay portada
     body = (heading(p) + f'<div class="letter" style="font-size:{p.get("size", "9.6pt")}"><p class="sal">{md(p.get("salutation", ""))}</p>{paras}{sign}</div>')
     return (f'<section class="ed">'
             f'<div class="amp" style="right:-150pt;top:240pt;color:{IVORY};font-size:460pt">&amp;</div>'
@@ -356,7 +357,7 @@ def m_concept(p, ctx):
             blocks += f'<div style="transform:rotate({rot}deg)">{mockups.BLOCKS[b["kind"]](b, colors)}</div>'
         cols += f'<div class="mcol">{blocks}</div>'
     a, b = split_h(p["h"])
-    inner = (heading(p, c1=WHITE, c2=NAVY, kc=NAVY) + (f'<div class="body" style="color:{NAVY}">{md(p["intro"])}</div>' if p.get("intro") else "")
+    inner = (heading(p, c1=WHITE, c2=NAVY, kc=NAVY, hw=400) + (f'<div class="body" style="color:{NAVY}">{md(p["intro"])}</div>' if p.get("intro") else "")
              + f'<div class="mgrid" style="grid-template-columns:{grid}">{cols}</div>'
              + (f'<div class="note" style="color:{NAVY};margin-top:auto">{md(p["note"])}</div>' if p.get("note") else ""))
     return (f'<section class="ed orange">'
@@ -388,8 +389,8 @@ def m_timeline(p, ctx):
         inner += f'<p class="small" style="color:{IVORY};opacity:.8;margin:0">{md(p["note"])}</p>'
     if p.get("kpis"):
         inner += '<div class="pills inv">' + "".join(f"<span>{md(k)}</span>" for k in p["kpis"]) + "</div>"
-    return (f'<section class="ed navy">' + shape("curva-der", "orange", 468, 470, 140, op=.95) + corner_icon(p, ctx, "right:56pt;top:64pt;width:64pt;transform:rotate(8deg)")
-            + mark(IVORY, 56, 40) + ct(inner, gap=18) + foot(ctx, IVORY) + "</section>\n")
+    return (f'<section class="ed navy">' + shape("curva-der", "orange", 488, 470, 140, op=.95) + corner_icon(p, ctx, "right:56pt;top:64pt;width:64pt;transform:rotate(8deg)")
+            + mark(IVORY, 56, 40) + ct(inner, gap=18, right=p.get("right", 134)) + foot(ctx, IVORY) + "</section>\n")  # margen derecho libre para el trazo
 
 def ptable(t):
     cur = t.get("currency", "")
@@ -401,7 +402,7 @@ def m_price_table(p, ctx):
     inner = heading(p) + "".join(ptable(t) for t in p["tables"])
     if p.get("note"):
         inner += f'<div class="nt">{md(p["note"])}</div>'
-    return (f'<section class="ed">' + shape("lazo-d", "orange", 500, -26, 96, rot=-18) + corner_icon(p, ctx)
+    return (f'<section class="ed">' + ("" if p.get("icon") else shape("lazo-d", "orange", 500, -26, 96, rot=-18)) + corner_icon(p, ctx)
             + mark(NAVY, 56, 40) + ct(inner, gap=14) + foot(ctx) + "</section>\n")
 
 def m_matrix(p, ctx):
@@ -411,7 +412,7 @@ def m_matrix(p, ctx):
     inner = heading(p) + f'<table class="mx"><tr>{head}</tr>{rows}</table>'
     if p.get("note"):
         inner += f'<div class="nt">{md(p["note"])}</div>'
-    return (f'<section class="ed">' + shape("curva-grande", "orange", 440, -34, 186, rot=-4) + corner_icon(p, ctx)
+    return (f'<section class="ed">' + ("" if p.get("icon") else shape("curva-grande", "orange", 440, -34, 186, rot=-4)) + corner_icon(p, ctx)  # ícono o trazo, no los dos
             + mark(NAVY, 56, 40) + ct(inner, gap=16) + foot(ctx) + "</section>\n")
 
 def m_close(p, ctx):

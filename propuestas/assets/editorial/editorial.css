@@ -221,3 +221,4 @@ table.mx .r { text-align: right; white-space: nowrap; }
 .op.rec { background: var(--navy); color: var(--ivory); }
 .op.rec .pm { color: rgba(243,235,224,.75); }
 .op .bd { position: absolute; top: -9pt; left: 15pt; background: var(--orange); color: var(--white); border-radius: 20pt; padding: 3pt 9pt; font: 800 6.8pt IT; letter-spacing: .08em; text-transform: uppercase; }
+table.mx td small { display: block; font: 400 7.6pt/1.4 IT; color: var(--mut); margin-top: 1.5pt; }
