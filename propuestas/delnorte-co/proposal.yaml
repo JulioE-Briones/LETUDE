@@ -1,0 +1,225 @@
+slug: delnorte-municipal-website
+title: Proposal — TWO&HUMAN × Town of Del Norte · Municipal Website Design, Development, Hosting & Administration
+foot: Town of Del Norte · RFP Municipal Website Design, Development, Hosting & Administration
+pdf: TWO_HUMAN_Del_Norte_Municipal_Website_Proposal.pdf
+lang: en
+format: letter
+theme: {preset: navy-gold}
+table_css: ".ft2 td{padding:6px 12px;font-size:9pt;vertical-align:top}.ft2 td small{display:block;font-size:7.8pt;color:#6b7480}"
+limits: {max_pages: 16, max_mb: 20}
+checks: {must_include: ["$10,440", "$5,640", "$27,360", "delnortecolorado.com", "WCAG 2.1"]}
+pages:
+  - type: cover
+    kick: Proposal · Municipal Website Design, Development, Hosting & Administration
+    title: Town Hall, ==open online for Del Norte.==
+    sub: A modern, accessible WordPress website for the Town of Del Norte, designed, built, hosted and administered for three years, with the Town owning its content, design, data and domain.
+    for: Town of Del Norte, Colorado<br>Attn. Bernadette Martinez
+    date: December 2026
+    icons: [computer, null, map-pin]
+  - type: letter
+    id: letter
+    kick: Cover letter
+    h: Easy to find, easy to update, ==and always the Town’s.==
+    salutation: Dear Bernadette Martinez and the Town of Del Norte,
+    size: 9.6pt
+    esign: true
+    paragraphs:
+      - "TWO&amp;HUMAN is a two-person web and marketing studio founded in 2026 in San Miguel de Tucumán, Argentina, working remotely in English and Spanish. We propose to design, develop, host, maintain and administer the Town’s official website, launching on March 1, 2027."
+      - "We propose WordPress, so designated staff can update pages, post agendas and notices and add events without technical knowledge, and so the Town is never tied to us. Content, design, data and the delnortecolorado.com domain remain the Town’s, with full exports at any time (page {{page:ownership}})."
+      - "The site is built and tested to WCAG 2.1 Level AA, the standard in Colorado’s accessibility law for local governments and in the federal ADA Title II web rule (page {{page:service}})."
+      - "We will be direct on experience: we have not yet built a municipal website and cannot provide the three references the RFP requests. Page {{page:concept}} shows a homepage concept for Del Norte, and one-time costs are paid only at milestones the Town approves."
+      - "Costs: **$10,440** one-time and **$5,640** a year for hosting, administration, maintenance and support, or **$27,360** over the three-year initial term (page {{page:costs}}). Contact: julio@twoandhuman.com · +54 381 509 8972."
+  - type: matrix
+    id: company
+    kick: A · Company and proposer information
+    h: Who we are, ==in the RFP’s order.==
+    icon: file-text
+    columns: [Item, Response]
+    last_right: false
+    rows:
+      - ["**Name of proposer**", "TWO&amp;HUMAN"]
+      - ["**Business address**", "San Miguel de Tucumán, Tucumán, Argentina (remote studio)"]
+      - ["**Telephone**", "+54 381 509 8972 (WhatsApp available)"]
+      - ["**Email**", "julio@twoandhuman.com"]
+      - ["**Website**", "twoandhuman.com"]
+      - ["**Primary contact**", "Julio Briones, Co-founder"]
+      - ["**Years in business**", "Founded in 2026; this is our first year in business"]
+      - ["**Business structure**", "Founder-led studio owned by its two co-founders, Julio Briones and Mariam Neme; not yet incorporated"]
+    note: "As a foreign vendor we invoice in U.S. dollars and provide the applicable IRS Form W-8. Our working day overlaps Mountain Time business hours."
+  - type: cards
+    id: qualifications
+    kick: B · Qualifications and experience
+    h: What we bring, ==and what we do not have yet.==
+    icon: medal
+    cols: 3
+    items:
+      - ["Municipal and government websites", "We have not yet built or maintained a municipal or government website, and we will not claim otherwise. Page {{page:concept}} shows a homepage concept prepared for Del Norte.", Honest answer]
+      - ["Design and development", "Mariam Neme, software engineer, leads the build: website development, integrations, accessible front ends and performance.", Development]
+      - ["Website administration", "Julio Briones manages content, publishing and quality control, and would post the Town’s agendas, minutes, notices and events.", Administration]
+      - ["Accessibility", "Designed and tested to WCAG 2.1 AA with automated tools, keyboard checks and screen reader checks before launch and after major updates.", Accessibility]
+      - ["Hosting and security", "Managed WordPress hosting in a U.S. data center, daily backups, firewall and malware scanning, all monitored by us.", Hosting]
+      - ["Content management", "WordPress, a widely used open-source CMS, so staff edit pages and post documents easily and any provider can take over.", CMS]
+  - type: concept
+    id: concept
+    kick: B · Homepage concept prepared for Del Norte
+    h: The answers residents look for, ==on the first screen.==
+    grid: 1.35fr 1fr
+    cols:
+      - - kind: browser
+          url: delnortecolorado.com · concept
+          brand: Town of Del Norte
+          nav: [Government, Services, Meetings, Community]
+          cta: Alerts
+          eyebrow: TOWN OF DEL NORTE · RIO GRANDE COUNTY
+          headline: Your Town Hall, open online.
+          sub: Agendas, notices, forms and services in one place, on any phone.
+          cards: [["Meetings", "Agendas and minutes by date"], ["Public notices", "Hearings and announcements"], ["Forms and permits", "Download or submit online"]]
+      - - kind: editor
+          url: WordPress · staff view
+          blocks: [["Agenda", "Town Council · PDF"], ["Notice", "Public hearing"], ["Event", "Calendar entry"]]
+          add: + Add a document or event
+          badges: ["Accessibility check passed"]
+          actions: [Preview, Publish]
+        - kind: list
+          url: Meetings · archive
+          search: Search agendas and minutes
+          chips: [Agendas, Minutes, Notices, Ordinances]
+          rows: [["Town Council · regular meeting", "Agenda (PDF) · Minutes (PDF)"], ["Town Council · special meeting", "Agenda (PDF)"]]
+    note: "Concept prepared for this proposal; it is not an approved Town design. Section names, meetings and documents are placeholders until the Town’s content is migrated and its branding, logo and photographs are applied."
+  - type: steps
+    id: approach
+    kick: C · Proposed approach
+    h: Four stages, ==Town approval at each one.==
+    icon: setting
+    items:
+      - [map-pin, "Discover and plan", "Kickoff with staff, review of the current site and documents, sitemap and content plan approved by the Town."]
+      - [paint-kit, "Design", "Homepage and page designs with the Town’s branding, logos and photos, tested on phones first."]
+      - [computer, "Build and migrate", "WordPress build, calendar, document library, notices, alerts and search; content and documents migrated."]
+      - [tick, "Test, train and launch", "Accessibility and device testing, staff training and launch on delnortecolorado.com."]
+    chips: ["Staging site the Town reviews before launch", "Written approval at each stage", "Content migration included", "Launch on March 1, 2027"]
+  - type: cards
+    id: platform
+    kick: C · CMS, hosting, domain and security
+    h: A platform staff can run, ==on hosting we watch.==
+    icon: computer
+    cols: 3
+    items:
+      - ["CMS: WordPress", "Block editor for pages; roles and permissions for each staff member; document uploads; event calendar; site search; and pages any trained staff member can add or change.", CMS]
+      - ["Hosting", "Kinsta, a managed WordPress host on Google Cloud, in a U.S. data center. Sized for 25,000 visits a month and 10 GB of storage, with no extra fees within those limits.", Hosting]
+      - ["Reliability and recovery", "99.9 % uptime target with checks every five minutes. Daily backups kept for 14 days plus a weekly off-site copy; restore within four hours if needed.", Backups]
+      - ["Domain and SSL", "delnortecolorado.com stays registered in the Town’s name and account. We change DNS records only with the Town’s authorization. Free SSL certificate, renewed automatically.", Domain]
+      - ["Security", "Weekly tested updates, firewall and malware scanning, two-factor login for every account, least-privilege roles and an activity log.", Security]
+      - ["Security incidents", "If an incident occurs we isolate the site, restore a clean backup, close the cause, reset passwords and send the Town a written report within 48 hours.", Response]
+  - type: cards
+    id: service
+    kick: C · Accessibility, integrations, training and support
+    h: Accessible for residents, ==supported for staff.==
+    icon: chat-bubble
+    cols: 3
+    items:
+      - ["Accessibility", "WCAG 2.1 AA, the standard in Colorado’s HB21-1110 rules and the ADA Title II web rule (compliance date for towns under 50,000: April 26, 2028). Accessibility page and feedback form included.", WCAG 2.1 AA]
+      - ["Integrations", "Links or embeds for social media, the Town’s online payment provider, maps, forms, newsletter and meeting video. No paid integration is required for the base site.", Integrations]
+      - ["Staff training", "Two live online sessions of two hours, a written guide and short how-to videos covering every task in RFP section 10. Extra sessions at the hourly rate.", Training]
+      - ["Administration", "Staff send us agendas, minutes, notices, events and updates; we post them within one business day, urgent notices within two business hours. Up to 4 hours a month included.", Administration]
+      - ["Support hours", "Monday to Friday, 8:00 a.m. to 5:00 p.m. Mountain Time, by email, phone or WhatsApp. Routine requests answered within one business day.", Support]
+      - ["Emergencies", "Site down or security incident: response within two hours during support hours and within four hours outside them, seven days a week, alerted automatically by monitoring.", Emergency]
+  - type: timeline
+    id: timeline
+    kick: C · Project timeline
+    h: From notice to proceed ==to launch on March 1.==
+    phases:
+      - ["Jan 15–29", "Discover and plan", ["Kickoff with staff", "Content and document inventory", "Sitemap approved"]]
+      - ["Jan 25 – Feb 12", "Design", ["Homepage and page designs", "Review with staff", "Designs approved"]]
+      - ["Feb 8–24", "Build and migrate", ["WordPress build on staging", "Content and documents migrated", "Staging review by the Town"]]
+      - ["Feb 22 – Mar 1", "Test, train and launch", ["Accessibility and device tests", "Two training sessions", "Launch on delnortecolorado.com"]]
+    note: "Follows the RFP schedule: award January 13, project start January 15, contract February 10 and launch March 1, 2027. Assumes staff feedback within three business days and access to the current site and documents in week one."
+    kpis: ["Sitemap · Jan 29", "Designs · Feb 12", "Staging review · Feb 24", "Launch · Mar 1"]
+  - type: team
+    id: team
+    kick: D · Project team
+    h: Two co-founders, ==no subcontractors.==
+    julio_role: Project lead, content and website administration
+    julio_bio: Leads discovery, the sitemap, content migration, staff training and ongoing administration, and is the Town’s single point of contact. He has coordinated marketing deliverables, revisions and quality control for international B2B and B2C clients.
+    mariam_role: Co-founder · Software engineer
+    mariam_bio: Leads the WordPress build, integrations, accessibility testing, hosting, security, backups and technical support.
+    qa:
+      - ["Can a remote team serve a Colorado town?", "Yes. Our day overlaps Mountain Time business hours, meetings run by video and the support hours on page {{page:service}} are commitments."]
+      - ["Spanish-speaking residents?", "We work in English and Spanish and can add Spanish pages if the Town wishes, quoted at the hourly rate."]
+      - ["Who owns the site?", "The Town: content, design, data, accounts and domain, with full exports at any time (page {{page:ownership}})."]
+      - ["Contracts and payments?", "Invoices in U.S. dollars against approved milestones, with the applicable IRS Form W-8 as a foreign vendor."]
+  - type: cards
+    id: references
+    kick: E · References
+    h: No references yet, ==so we offer proof instead.==
+    icon: tick
+    cols: 3
+    items:
+      - ["Three references for similar work", "TWO&amp;HUMAN was founded in 2026 and cannot provide three references for similar municipal or government work. We prefer to say so plainly.", Honest answer]
+      - ["Founders’ experience", "Julio has coordinated marketing deliverables, revisions and quality control for international B2B and B2C clients. Mariam is a software engineer focused on websites and accessibility.", Individual]
+      - ["What the Town can check", "The homepage concept on page {{page:concept}}, a live CMS demonstration in an interview and a staging site the Town reviews before launch.", Evidence]
+      - ["Payments tied to approval", "One-time costs are paid at milestones the Town approves in writing; annual services are billed quarterly in arrears.", Safeguards]
+      - ["No lock-in", "Standard WordPress, Town-owned accounts and full exports mean the Town can move to another provider at any time.", Ownership]
+      - ["Interview or demonstration", "Available by video to present the concept and the CMS to staff and the Town Council.", Next step]
+  - type: matrix
+    id: costs
+    kick: Section 14 · Cost proposal
+    h: $10,440 one-time, ==$5,640 a year.==
+    icon: false
+    columns: [Service, One-time cost, Annual cost]
+    rows:
+      - ["**Website Design**<small>Discovery, sitemap and page designs · 36 h</small>", "$2,160", "—"]
+      - ["**Website Development**<small>WordPress build, calendar, documents, notices, alerts, search · 70 h</small>", "$4,200", "—"]
+      - ["**Content Migration**<small>Up to 60 pages and 300 documents · 40 h</small>", "$2,400", "—"]
+      - ["**Hosting**<small>Managed WordPress, U.S. data center; free during the build</small>", "—", "$600"]
+      - ["**Domain/SSL**<small>SSL included; domain renewal paid by the Town to its registrar</small>", "—", "$0"]
+      - ["**Website Administration**<small>Posting and updates, up to 4 h a month</small>", "—", "$2,880"]
+      - ["**Maintenance**<small>Updates, backups, monitoring, 2 h a month</small>", "—", "$1,440"]
+      - ["**Technical Support**<small>Staff support and troubleshooting, 1 h a month</small>", "—", "$720"]
+      - ["**Staff Training**<small>Two live sessions, written guide and videos · 8 h</small>", "$480", "—"]
+      - ["**Other Costs**<small>Accessibility testing, quality checks and launch · 20 h</small>", "$1,200", "—"]
+      - ["**Total**", "**$10,440**", "**$5,640**"]
+    note: "Three-year initial term: $27,360 ($10,440 one-time plus $5,640 a year). Annual services start at launch. Prices in U.S. dollars, fixed for the initial term."
+  - type: cards
+    id: rates
+    kick: Section 14 · Rates and additional fees
+    h: Every possible fee, ==disclosed up front.==
+    icon: money-bag
+    cols: 3
+    items:
+      - ["Hourly rate", "$60 an hour for services not included: new features, design changes, administration beyond 4 hours a month, extra training or Spanish pages. Always quoted and approved first.", Rate]
+      - ["Third-party fees", "None required for the base site. Optional paid services, such as payment processing fees or a newsletter plan, are billed by the provider to the Town.", Third parties]
+      - ["Migration assumptions", "Up to 60 pages and 300 documents from the current site. Anything beyond is quoted at the hourly rate before work starts.", Scope]
+      - ["Payment schedule", "One-time costs: 30 % at design approval, 40 % at staging review, 30 % at launch. Annual services billed quarterly in arrears. Net 30.", Payments]
+      - ["Unused hours", "Administration and support hours not used in a month roll over within the same quarter.", Flexibility]
+      - ["Price stability", "Annual prices stay fixed for the three-year initial term. Renewal terms are agreed with the Town in advance.", Stability]
+  - type: cards
+    id: ownership
+    kick: Section 15 · Website ownership and data
+    h: The Town owns it all, ==and can leave any time.==
+    icon: setting
+    cols: 3
+    items:
+      - ["Content", "All pages, documents, photographs, notices and branding belong to the Town of Del Norte.", Content]
+      - ["Design", "On payment, the website design, theme and templates belong to the Town, with no license fees.", Design]
+      - ["Data", "Form entries, user accounts and site data belong to the Town and are never used for any other purpose.", Data]
+      - ["Access to files", "The Town receives administrator access to WordPress and, on request, full copies of files and database at any time.", Access]
+      - ["Transfer to another provider", "Standard WordPress files and database move to any host. We provide a full export and up to 4 hours of transfer help at no charge.", Transfer]
+      - ["Ending the agreement", "Either party may end the service with 30 days’ written notice. We hand over all files, accounts and credentials and then remove our access.", Exit]
+  - type: close
+    id: close
+    kick: Summary and signature
+    h: Ready to start ==on January 15, 2027.==
+    rows:
+      - ["RFP", "Municipal Website Design, Development, Hosting & Administration"]
+      - ["One-time cost", "$10,440"]
+      - ["Annual cost", "$5,640 · hosting, administration, maintenance and support"]
+      - ["Three-year total", "$27,360"]
+      - ["Launch", "March 1, 2027"]
+      - ["Accessibility", "WCAG 2.1 Level AA"]
+      - ["Ownership", "Content, design, data and domain stay with the Town"]
+      - ["Proposal valid", "90 days"]
+      - ["Authorized representative", "<span style=\"font:italic 700 13pt Georgia,serif\">Julio Briones</span> · Co-founder · electronic signature"]
+    next:
+      - [Questions, "Available by video before December 23 or at an interview."]
+      - [Kickoff, "Content inventory and sitemap in the first two weeks."]
+      - [Launch, "Trained staff and a live site on March 1, 2027."]

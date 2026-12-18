@@ -52,3 +52,10 @@ pedido_14_12_para_enviar:   # "hacé las propuestas que falten para poder enviar
   - {slug: belfast-t2762, estado: no_armada, nota: "respuestas solo en el portal; exige experiencia previa de la empresa"}
   - {slug: creative-access-dcc, estado: no_armada, nota: "falta el ITT (formulario tfaforms)", cierre: "dom 10/1/2027"}
 motor_14_12_numeros: "Se agregó 'numbers: es' (opcional) para montos con punto de miles y coma decimal (Chile). Motivo: en Chile 'UF 1,140' se lee 1,14 UF. Sin efecto en specs existentes."
+brief_18_12:   # PDF + ZIP del 18/12 (5 fichas; de a 3 por mensaje)
+  - {n: "01", slug: eldetergente-cl, estado: lista_borrador_gmail, pdf: propuestas/eldetergente-cl/TWO_HUMAN_Propuesta_Agencia_2027_El_Detergente.pdf, nota: "español, 4 págs., sin precio; Julio ya mandó primer contacto el 18/12 09:47 (hilo 1a2893183159f67a)", cierre: "vie 19/12 sin hora (enviar hoy 18/12)"}
+  - {n: "02", slug: acw-brand-refresh, estado: lista_borrador_gmail, pdf: propuestas/acw-brand-refresh/TWO_HUMAN_ACW_Brand_Refresh_Response.pdf, nota: "inglés, 11 págs. A4; £11.224 sin IVA (244 h × £46)", cierre: "lun 21/12 14:00"}
+  - {n: "03", slug: delnorte-co, estado: lista_sin_borrador, pdf: propuestas/delnorte-co/TWO_HUMAN_Del_Norte_Municipal_Website_Proposal.pdf, nota: "inglés, 15 págs.; USD 10.440 + 5.640/año; sin las 3 referencias", cierre: "lun 28/12 21:00"}
+  - {n: "04", slug: lowestoft-town-hall, estado: proximo_lote_a_decidir, nota: "riesgo alto: seguros £5m de aseguradoras del RU, prefieren empresa británica y reuniones presenciales, máx. 2 A4; el brief sugiere reemplazar por MontanaBIA", cierre: "lun 4/1/2027"}
+  - {n: "05", slug: socs-rfp-2027-001, estado: proximo_lote, nota: "acepta estudios internacionales (17/12); Q&A consolidadas el 22/12", cierre: "vie 8/1/2027 15:00"}
+  - {n: "06", slug: montanabia, estado: proximo_lote_reemplazo, nota: "acepta remotos y trabajos propios aclarados; máx. 12 págs.; hasta USD 6.000; cobro solo ACH o cheque", cierre: "vie 8/1/2027 21:00"}

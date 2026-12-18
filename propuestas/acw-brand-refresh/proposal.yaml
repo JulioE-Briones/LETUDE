@@ -1,0 +1,176 @@
+slug: acw-brand-refresh
+title: Brand Refresh response — TWO&HUMAN × Arts Council of Wales
+foot: Arts Council of Wales · Cyngor Celfyddydau Cymru · Brand Refresh response
+pdf: TWO_HUMAN_ACW_Brand_Refresh_Response.pdf
+lang: en
+format: a4
+theme: {preset: maroon-gold}
+table_css: ".ft2 td{padding:6px 12px;font-size:9pt}.ft2 td small{font-size:7.8pt}"
+limits: {max_pages: 12, max_mb: 20}
+checks: {must_include: ["£11,224", "£12,000", "FS Me", "WCAG 2.2 AA"]}
+pages:
+  - type: cover
+    kick: Response · Arts Council of Wales Brand Refresh
+    title: A house style with flex, ==in Welsh and English.==
+    sub: Approach, examples of relevant work and deliverables against budget for a refreshed identity, brand guidelines, a bilingual deck and key templates, co-created with your Communications team.
+    for: Arts Council of Wales · Cyngor Celfyddydau Cymru<br>Attn. Gwen Siôn, Head of Communications
+    date: December 2026
+    icons: [paint-kit, null, star]
+  - type: letter
+    id: letter
+    kick: Cover letter
+    h: Confidence and ambition, ==in both languages.==
+    salutation: Dear Gwen Siôn,
+    size: 9.6pt
+    esign: true
+    paragraphs:
+      - "TWO&amp;HUMAN is a two-person brand, design and digital studio founded in 2026 in San Miguel de Tucumán, Argentina, working remotely. This is our response to the Arts Council of Wales Brand Refresh brief: an adaptable house style with flex, co-created with your Communications team, accessible and bilingual from the first sketch."
+      - "We read the brief as a system, not a makeover. FS Me, the logo and the website stay; what changes is how colour, the logo mark as a motif, a secondary typeface, images and video work together, so ACW can speak with confidence to very different people, audiences and cultural moments."
+      - "Welsh and English are designed in together. Every template is tested with real Welsh text supplied or approved by ACW, the secondary typeface supports every Welsh character, and colour pairings meet WCAG 2.2 AA contrast."
+      - "On examples of relevant work we will be direct: we do not yet have completed brand refresh projects to show. Instead, page {{page:concept}} shows an exploration prepared for this response, and each stage is approved by your team before the next one starts."
+      - "Our fixed price is **£11,224** excluding VAT, within the £12,000 + VAT budget, with all assets delivered within three months of award (page {{page:budget}}). Contact: julio@twoandhuman.com · +54 381 509 8972. Tucumán is three hours behind the UK in winter."
+  - type: heard
+    id: understanding
+    kick: 1 · Understanding of objectives
+    h: The beating creative heart of Wales, ==with room to flex.==
+    stats:
+      - ["2", "languages, Welsh and English, designed in from the start"]
+      - ["1", "primary typeface that stays: FS Me, joined by a secondary font"]
+      - ["4", "template families: stationery, email signatures, social posts and corporate deck"]
+      - ["3", "months from award to receipt of all assets"]
+    left_title: What ACW asked for
+    left: "A refreshed identity and comprehensive guidelines for staff and external stakeholders, built on ACW’s strategy and values: a rethought palette informed by staff feedback, the logo mark as a motif, the logo in mono, a secondary font, images and video, a bilingual deck and key templates."
+    right_title: What success looks like
+    right: "Staff and partners use the house style with confidence; Welsh and English stand side by side with equal care; the identity flexes from a funding announcement to a festival post; and every template works for people who use assistive technology."
+    sources: "Source: Arts Council of Wales, Request for responses: Brand Refresh (Design Brief), December 2026."
+  - type: steps
+    id: approach
+    kick: 2 · Strategy and approach
+    h: Co-created with your team, ==stage by stage.==
+    icon: chat-bubble
+    items:
+      - [chat-bubble, "Listen and co-create", "Kickoff, review of strategy, values and staff feedback, and a first online workshop with Communications."]
+      - [paint-kit, "Explore", "Two or three creative routes for palette, motif and type, tested on real ACW content."]
+      - [tick, "Refine and test", "One route refined with your team and checked for contrast, colour blindness and Welsh text."]
+      - [file-text, "Guide and equip", "Guidelines, bilingual deck and templates, with a handover session for staff."]
+    chips: ["Online workshops at each stage", "Your approval before each next step", "WCAG 2.2 AA contrast", "Welsh and English with equal care"]
+  - type: cards
+    id: detail
+    kick: 2 · What the refresh covers
+    h: Every element in the brief, ==working as one system.==
+    icon: paint-kit
+    cols: 3
+    items:
+      - ["A rethought palette", "Built from staff feedback and ACW’s values: a core palette plus flexible accents for different audiences and moods, every pairing checked for contrast and colour blindness.", Colour]
+      - ["The logo mark as a motif", "Ways to crop, repeat and frame the mark as a graphic device, with clear rules so it supports the logo and never competes with it.", Motif]
+      - ["The logo in mono", "Rules for single-colour use on photography, colour fields and print, with minimum sizes and clear space.", Mono]
+      - ["A secondary typeface", "A companion to FS Me with full Welsh character support, including ŵ and ŷ, chosen for clarity on screen and in print. Licence costs agreed before choosing.", Type]
+      - ["Images and video", "Direction for photography and video: whose stories we see, framing and colour treatment, bilingual titles and subtitles, and alt text guidance.", Imagery]
+      - ["Bilingual by design", "Welsh-first or side-by-side layouts as ACW’s language policy sets, room for different text lengths, and Welsh never smaller or less prominent than English.", Bilingual]
+    note_label: "Out of scope, as the brief sets:"
+    note: "redesigning the ACW logo, the primary typeface FS Me and the website. The house style is designed to apply easily to the website and social feeds."
+  - type: concept
+    id: concept
+    kick: 3 · Creativity · an exploration for this response
+    h: One identity, ==many moments.==
+    grid: 1fr 1.25fr
+    cols:
+      - - kind: phone
+          handle: Cyngor Celfyddydau Cymru · Arts Council of Wales
+          headline: The beating creative heart of Wales.
+          tag: Post
+          captions: ["Welsh and English with equal prominence", "Motif cropped from the logo mark"]
+      - - kind: promo
+          eyebrow: PALETTE IN USE
+          title: Core colours, flexible accents
+          text: "One core palette carries every message; accents shift for celebration, reflection or information. Every pairing with text passes WCAG 2.2 AA."
+          chips: [Core, Celebrate, Reflect, Inform]
+          cta: Guidelines
+          cta_text: Rules for staff and partners
+        - kind: report
+          eyebrow: TEMPLATE SET
+          title: Ready for Monday morning
+          tiles: [["Letterhead", "Welsh and English"], ["Email signature", "bilingual"], ["Social posts", "square, story, wide"], ["Slide deck", "corporate master"]]
+    note: "Exploration prepared for this response with placeholder colours. It is not an ACW design and does not use the ACW logo; all Welsh copy in the final work would be supplied or approved by ACW."
+  - type: cards
+    id: examples
+    kick: 4 · Examples of relevant work
+    h: What we can show, ==and what we cannot yet.==
+    icon: medal
+    cols: 3
+    items:
+      - ["Brand refresh projects", "TWO&amp;HUMAN was founded in 2026 and does not yet have completed brand refresh projects to show. We would rather say so than present work that is not ours.", Honest answer]
+      - ["Founders’ experience", "Julio has coordinated marketing deliverables, revisions and quality control for international B2B and B2C clients. Mariam is a software engineer focused on websites and accessibility.", Individual]
+      - ["An exploration for ACW", "Page {{page:concept}} shows how the house style could flex across a social post, the palette and the template set. It is a concept, not delivered work.", Sample]
+      - ["How ACW keeps control", "Each stage is approved in writing before the next starts, and payments follow approved milestones.", Safeguards]
+      - ["Two languages, every day", "We work daily in two languages and design layouts that give both equal weight, which is how we approach Welsh and English.", Language]
+      - ["At interview", "We can walk the panel through the exploration and our process online, and answer any question on the plan or the budget.", Next step]
+  - type: timeline
+    id: timeline
+    kick: 5 · Timeline
+    h: Twelve weeks, ==from kickoff to handover.==
+    phases:
+      - ["Weeks 1–2", "Listen", ["Kickoff and brand audit", "Staff feedback review", "Workshop 1 with Comms"]]
+      - ["Weeks 3–5", "Explore", ["Two or three creative routes", "Palette, motif and type tests", "Workshop 2: choose a route"]]
+      - ["Weeks 6–9", "Refine", ["Palette and motif rules", "Secondary font and imagery", "Guidelines for review"]]
+      - ["Weeks 10–12", "Equip", ["Templates and bilingual deck", "Final guidelines", "Handover session for staff"]]
+    note: "Assumes the decision on 29 January 2027, kickoff the following week and ACW feedback within five working days. All assets are delivered within three months of award."
+    kpis: ["Route chosen · week 5", "Guidelines for review · week 9", "Templates · week 11", "All assets · week 12"]
+  - type: team
+    id: team
+    kick: 6 · Team
+    h: Two co-founders, ==an extension of your team.==
+    julio_role: Project lead, brand strategy and workshops
+    julio_bio: Runs the workshops with your Communications team, leads the creative direction, the guidelines and the bilingual deck, and is ACW’s single point of contact. He has coordinated marketing deliverables, revisions and quality control for international B2B and B2C clients.
+    mariam_role: Co-founder · Software engineer
+    mariam_bio: Builds the digital templates, social and slide masters, and tests every file for accessibility, contrast and Welsh characters before handover.
+    qa:
+      - ["Can a team in Argentina work as part of ours?", "Yes. Our working day overlaps every UK afternoon. Workshops and reviews online, with a weekly written status."]
+      - ["Who writes the Welsh?", "ACW supplies or approves all Welsh text. We never machine-translate; we design and test every layout with real Welsh copy."]
+      - ["Who owns the work?", "On final payment ACW owns the guidelines, templates and source files. Any font licence is bought in ACW’s name."]
+      - ["Invoices and VAT?", "Invoices in pounds sterling against approved milestones. TWO&amp;HUMAN is not VAT-registered in the UK and adds no VAT to its invoices."]
+  - type: price_table
+    id: budget
+    kick: 7 · Deliverables against budget
+    h: £11,224 for the full refresh, ==priced by deliverable.==
+    tables:
+      - head: ["Fixed price · by deliverable", GBP]
+        currency: "£"
+        total_label: Total fixed price · 244 hours, excluding VAT
+        total: 11224
+        rows:
+          - ["Discovery and co-creation", "Kickoff, strategy and staff feedback review, two online workshops · 30 h", 1380]
+          - ["Colour palette", "Core and accent palette, contrast and colour-blindness checks · 22 h", 1012]
+          - ["Logo as motif and in mono", "Motif system and single-colour rules · 20 h", 920]
+          - ["Secondary typeface", "Selection, pairing with FS Me and Welsh character tests · 10 h", 460]
+          - ["Images and video", "Photography and video direction, bilingual titles and subtitles · 20 h", 920]
+          - ["Brand guidelines", "Comprehensive guidelines for staff and partners, accessible PDF · 44 h", 2024]
+          - ["Bilingual identity deck", "Slides to present the identity inside ACW and to stakeholders · 20 h", 920]
+          - ["Template set", "Stationery, email signatures, social posts and corporate deck · 48 h", 2208]
+          - ["Accessibility and bilingual QA", "Final checks, source files and a staff handover session · 14 h", 644]
+          - ["Project management", "Planning, weekly status and approvals · 16 h", 736]
+      - head: ["Outside the fixed price · only if needed", GBP]
+        rows:
+          - ["Secondary font licence", "Only if ACW chooses a paid typeface; quoted before purchase", "At cost"]
+          - ["Stock images or footage", "Each purchase approved by ACW first", "At cost"]
+          - ["Welsh translation", "Supplied or approved by ACW", "By ACW"]
+          - ["Printing", "Quoted by ACW’s printer", "At cost"]
+    note: "Prices in pounds sterling, fixed for the deliverables listed, excluding VAT, with two revision rounds per deliverable. Payments against approved milestones (page {{page:close}})."
+  - type: close
+    id: close
+    kick: Summary and signature
+    h: Ready to start ==the week after the decision.==
+    rows:
+      - ["Brief", "Arts Council of Wales Brand Refresh"]
+      - ["Fixed price", "£11,224 excluding VAT · within £12,000 + VAT"]
+      - ["Timeline", "Twelve weeks · within three months of award"]
+      - ["Languages", "Welsh and English, with Welsh copy from ACW"]
+      - ["Accessibility", "WCAG 2.2 AA contrast and accessible files"]
+      - ["Payments", "30 % route chosen · 40 % guidelines for review · 30 % delivery"]
+      - ["Ownership", "ACW owns all final files on final payment"]
+      - ["Proposal valid", "90 days"]
+      - ["Authorised representative", "<span style=\"font:italic 700 13pt Georgia,serif\">Julio Briones</span> · Co-founder · electronic signature"]
+    next:
+      - [Interview, "Available online on 25–27 January 2027 to present the exploration and the plan."]
+      - [Kickoff, "Workshop 1 with your Communications team in the first two weeks."]
+      - [Delivery, "All assets, guidelines and templates within three months of award."]

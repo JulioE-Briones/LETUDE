@@ -1,0 +1,99 @@
+id: eldetergente-cl
+client: El Detergente.cl (marcas Ultra Labs y Odelia), Chile
+title: Búsqueda de agencia de marketing digital para 2027 (publicación de LinkedIn, no es licitación)
+ref: Agencia 2027
+status: ready_draft_gmail
+mode: express
+deadline: 2026-12-19 08:00 America/Santiago (sin hora publicada; enviar el 18/12)
+submit:
+  channel: email
+  to: ventas@eldetergente.cl
+  subject: Agencia 2027
+  format: 'Sin formato ni límite; brief: 2 a 4 páginas en PDF'
+  notes: Trato de usted, español neutro. Julio ya mandó un primer contacto el 18/12 09:47 (hilo 1a2893183159f67a, asunto 'Agencia digital para enero 2027'); sin respuesta.
+sources:
+- doc: Publicación de LinkedIn de Jorge Gehrkue S (~07/12/2026)
+  where: 01-ElDetergente/publicacion-LinkedIn-Jorge-Gehrkue-texto.txt
+  read: '2026-12-18'
+  notes: texto completo
+- doc: Brief PROPUESTAS-PENDIENTES-2026-12-18 (PDF de Julio)
+  where: ficha 01, pág. 2
+  read: '2026-12-18'
+  notes: ''
+- doc: Gmail 1a2893183159f67a
+  where: Gmail
+  read: '2026-12-18'
+  notes: primer contacto de Julio, sin respuesta
+budget:
+  amount: no publicado
+  currency: CLP
+  usd: null
+  notes: Precio solo si Julio lo decide (brief)
+eligibility:
+  foreign_ok: null
+  evidence: Sin restricción de país ni de trabajo remoto en la publicación
+  blockers: []
+format_limits:
+  max_pages: 4
+  max_mb: null
+  language: es
+  order: quiénes son · dos casos similares · primeros 90 días
+  forms: []
+mandatory:
+- id: P1
+  text: Quiénes son
+  source: publicación
+  status: ok
+  page: carta
+- id: P2
+  text: Dos casos similares (e-commerce y consumo, con resultados)
+  source: publicación
+  status: gap
+  page: 'carta y concepto: se dice con franqueza'
+- id: P3
+  text: Cómo trabajarían los primeros 90 días
+  source: publicación
+  status: ok
+  page: plan
+evaluation:
+- criterion: Experiencia comprobable en e-commerce y consumo; foco en contribución; trabajo en equipo con revisión mensual; dos marcas con identidades distintas
+  weight: sin pesos
+key_facts:
+- Fabrican y venden Ultra Labs (limpieza) y Odelia (aromas para el hogar) en eldetergente.cl, Mercado Libre y a empresas, con despacho a todo Chile; calificación 4,9 de 5 (publicación).
+- 'Alcance: redes (Instagram, Facebook, TikTok), Meta Ads y Google Ads, tienda Shopify (conversión, SEO, email, análisis) (publicación).'
+- '''Medimos por contribución, no por clics''; revisión mensual; partir en enero (publicación).'
+risks:
+- 'Piden dos casos similares con resultados: no los tenemos para mostrar.'
+- Sin presupuesto publicado.
+- Volumen de trabajo de dos marcas y tres frentes para un equipo de dos.
+pending_for_julio:
+- Aprobar el PDF y enviarlo hoy (borrador en Gmail, asunto exacto 'Agencia 2027').
+- 'Decidir si se agrega precio; sugerencia interna: plan mensual de 40 h (USD 2.400) o 68 h (USD 4.080), pauta aparte.'
+- Si hay casos reales autorizados para citar, reemplazar la respuesta franca sobre casos.
+triage:
+  scores:
+    eligibility: 3
+    service_fit: 3
+    budget_value: 2
+    experience_gap: 0
+    capacity: 2
+    evaluation_fit: 1
+    competitiveness: 1
+    contract_risk: 3
+    time: 1
+  blockers: []
+  result:
+    score: 16/27
+    priority: Media
+    mode_suggested: standard
+    blockers: []
+    missing: []
+    deadline_tucuman: Sat 19/12 08:00
+    days_left: 0.8
+pricing:
+  basis: sin precio en el PDF (brief)
+  hours: null
+  total: null
+  approved_by_julio: false
+log:
+- 2026-12-18 · PDF de 4 págs. (0,72 MB, QA limpio), sin precio por indicación del brief. Borrador en Gmail r1746281408964496732 a ventas@eldetergente.cl, asunto 'Agencia 2027'; no enviado.

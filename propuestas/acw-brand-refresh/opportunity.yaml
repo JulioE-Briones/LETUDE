@@ -1,0 +1,125 @@
+id: acw-brand-refresh
+client: Arts Council of Wales / Cyngor Celfyddydau Cymru
+title: 'Request for responses: Arts Council of Wales Brand Refresh (Design Brief)'
+ref: ''
+status: ready_draft_gmail
+mode: standard
+deadline: 2026-12-21 17:00 Europe/London (= 14:00 Tucumán)
+submit:
+  channel: email
+  to: gwen.sion@arts.wales
+  subject: ACW Brand Refresh – TWO&HUMAN response (sugerido por el brief; el pliego no fija asunto)
+  format: Sin formato ni límite de páginas
+  notes: Preguntas cerradas (8–11/12). Primer contacto de Julio 17/12 10:05 sin respuesta (hilo 1a2841b72f03086e).
+sources:
+- doc: Request for responses Brand Refresh (3 págs.)
+  where: 02-ArtsCouncilWales/ACW-Request-for-responses-Brand-Refresh.pdf
+  read: '2026-12-18'
+  notes: leído completo
+- doc: Brief PROPUESTAS-PENDIENTES-2026-12-18 (PDF de Julio)
+  where: ficha 02, pág. 3
+  read: '2026-12-18'
+  notes: ''
+- doc: Gmail 1a2841b72f03086e
+  where: Gmail
+  read: '2026-12-18'
+  notes: sin respuesta
+budget:
+  amount: £12,000 + VAT
+  currency: GBP
+  usd: 15600
+  notes: 'BCE 10/12/2026: USD 1,0855 y GBP 0,83418 por EUR → 1 GBP ≈ USD 1,30; USD 60/h ≈ £46/h'
+eligibility:
+  foreign_ok: null
+  evidence: Sin restricción de país; entrevistas online (pág. 2-3). Sin seguros ni registros.
+  blockers: []
+format_limits:
+  max_pages: null
+  max_mb: null
+  language: en
+  order: approach · examples of relevant work · deliverables against budget with detailed cost breakdown (pág. 2)
+  forms: []
+mandatory:
+- id: R1
+  text: Your approach
+  source: pág. 2
+  status: ok
+  page: approach, detail, timeline
+- id: R2
+  text: Examples of relevant work
+  source: pág. 2
+  status: gap
+  page: examples (franco) + concept
+- id: R3
+  text: Deliverables against budget with detailed cost breakdowns
+  source: pág. 2
+  status: ok
+  page: budget
+- id: S1
+  text: No rediseñar logo, FS Me ni web; aplicable a web y redes
+  source: pág. 1
+  status: ok
+  page: approach
+- id: S2
+  text: Accesible y bilingüe (galés e inglés) esencial
+  source: pág. 1
+  status: ok
+  page: detail
+- id: S3
+  text: Hasta 3 meses desde la adjudicación
+  source: pág. 2
+  status: ok
+  page: timeline
+evaluation:
+- criterion: Understanding of Objectives
+  weight: '20'
+- criterion: Strategy and Approach
+  weight: '30'
+- criterion: Experience and Expertise
+  weight: '20'
+- criterion: Creativity and Innovation
+  weight: '15'
+- criterion: Budget and Cost-Effectiveness
+  weight: '15'
+key_facts:
+- '''We support the beating creative heart of Wales''; arts that are ''creative, ambitious, inspiring, thoughtful, daring, transformative and Cymraeg'' (pág. 1).'
+- 'Entregables: paleta repensada con feedback del personal, logo como motivo, logo en mono, tipografía secundaria (FS Me sigue), imágenes y video, deck bilingüe, plantillas de papelería, firmas, posts y
+  deck corporativo (pág. 1-2).'
+- 'Co-creación: la agencia como extensión del equipo de Comunicaciones (pág. 2). Decisión 29/1/2027; entrevistas online 25–27/1 (pág. 2).'
+risks:
+- Experience and Expertise (20) sin proyectos de marca para mostrar.
+- 'Galés: ACW aporta o aprueba los textos.'
+- Facturación en GBP desde Argentina; sin registro de IVA en el RU.
+pending_for_julio:
+- Aprobar precio £11.224 (244 h × £46) y forma de pago 30/40/30.
+- Facturación y cobro en GBP; TWO&HUMAN no está registrada para IVA en el RU.
+- Si hay trabajos propios de identidad aprobados para mostrar, sumarlos a 'Examples of relevant work'.
+- OK para enviar antes del lun 21/12 14:00 (borrador en Gmail).
+triage:
+  scores:
+    eligibility: 3
+    service_fit: 3
+    budget_value: 2
+    experience_gap: 1
+    capacity: 3
+    evaluation_fit: 1
+    competitiveness: 1
+    contract_risk: 2
+    time: 2
+  blockers: []
+  result:
+    score: 18/27
+    priority: Media
+    mode_suggested: standard
+    blockers: []
+    missing: []
+    deadline_tucuman: Mon 21/12 14:00
+    days_left: 3.1
+pricing:
+  basis: 244 h × £46 (≈ USD 60)
+  hours: 244
+  total: 11224
+  currency: GBP
+  approved_by_julio: false
+log:
+- '2026-12-18 · PDF de 11 págs. A4 (2,13 MB, QA limpio): £11.224 sin IVA (244 h). Borrador en Gmail r993172832414619887 a gwen.sion@arts.wales; no enviado.'
