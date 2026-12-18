@@ -79,6 +79,10 @@ def main():
     path = args[0]; html_only = "--html" in args
     pages = args[args.index("--pages") + 1] if "--pages" in args else None
     spec = engine.load_spec(path); kb = engine.load_kb()
+    if spec.get("style") == "editorial":          # sistema editorial (aprobado 18/12/2026): mismo spec, otra composición
+        sys.path.insert(0, os.path.join(os.path.dirname(HERE), "editorial"))
+        import editorial
+        return editorial.build(path, args)
     out_dir = os.path.dirname(spec["_path"])
     html, info = engine.render(spec, out_dir, kb)
     warn, err = content_checks(spec, kb, html)

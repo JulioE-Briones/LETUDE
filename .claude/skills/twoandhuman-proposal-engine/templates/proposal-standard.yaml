@@ -5,7 +5,7 @@ title: TODO Nombre corto — TWO&HUMAN × Cliente
 foot: TODO Cliente · Ref. de la licitación
 lang: en
 format: letter                  # letter | a4
-theme: {preset: teal-coral}     # navy-gold · teal-coral · green-orange · maroon-gold · navy-orange · blue-red · sunset · transit (o vars propias)
+style: editorial                # estilo predeterminado (pop solo para propuestas viejas)
 limits: {max_pages: null, max_mb: 25}
 checks: {must_include: []}       # ej. el total y la fecha de cierre
 requirements: []                 # [{id: "4.2", text: "...", covered_by: id-de-página}]

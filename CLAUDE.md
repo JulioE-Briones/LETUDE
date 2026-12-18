@@ -215,7 +215,7 @@ Fuente de las skills de anuncios (licencia MIT): github.com/zubair-trabzada/ai-a
 
 ## Propuestas comerciales y licitaciones (motor aprobado)
 
-Toda propuesta en PDF se hace con la skill `twoandhuman-proposal-engine` (estilo pop aprobado; referencias maestras: ConnexUs e IACET). Cada propuesta es un spec YAML en `propuestas/<slug>/proposal.yaml` y se genera con el motor: no escribir HTML, CSS ni generadores nuevos por cliente. Institucional, tarifas y limitaciones: `.claude/skills/twoandhuman-proposal-engine/kb/twoandhuman.yaml`.
+Toda propuesta en PDF se hace con la skill `twoandhuman-proposal-engine`. Desde el 18/12/2026 el estilo predeterminado es el **editorial** (`style: editorial`: azul marino, naranja y marfil, foto de los fundadores; aprobado por Julio con `propuestas/_editorial-prueba/`; plantilla `templates/proposal-editorial.yaml`; ejemplos en `propuestas/*/editorial/`). El estilo pop (referencias ConnexUs e IACET) queda solo para rehacer propuestas viejas. Cada propuesta es un spec YAML en `propuestas/<slug>/proposal.yaml` y se genera con el motor: no escribir HTML, CSS ni generadores nuevos por cliente. Al rehacer una propuesta ya hecha, la versión nueva va en `propuestas/<slug>/editorial/` y no se pisa la original. Institucional, tarifas y limitaciones: `.claude/skills/twoandhuman-proposal-engine/kb/twoandhuman.yaml`.
 
 Obligatorio antes de diseñar:
 1. Leer todos los hilos de Gmail del lead (lo que pidió y lo que le prometimos) y el pliego, las adendas y las respuestas a consultas. Volcar lo relevante a `propuestas/<slug>/opportunity.yaml` con fuente y página, y trabajar desde esa ficha.

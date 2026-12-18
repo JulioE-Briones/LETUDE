@@ -4,7 +4,7 @@ title: TODO — TWO&HUMAN × Cliente
 foot: TODO Cliente · Propuesta
 lang: es                         # es | en
 format: a4
-theme: {preset: sunset}
+style: editorial                # estilo predeterminado (pop solo para propuestas viejas)
 pages:
   - {type: cover, kick: Propuesta · TODO, title: "TODO ==resaltado.==", sub: TODO, for: TODO, date: TODO, icons: [rocket, chat-bubble, megaphone]}
   - {type: heard, kick: 01 · Diagnóstico, h: "TODO ==resaltado.==", stats: [[TODO, TODO], [TODO, TODO], [TODO, TODO], [TODO, TODO]], left: TODO, right: TODO, sources: "Fuentes: TODO"}

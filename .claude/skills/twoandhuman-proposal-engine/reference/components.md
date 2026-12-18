@@ -23,9 +23,18 @@ Límites (caracteres) los controla `build.py`; superarlos suele desbordar. Máx.
 | `close` (closing) | h, rows[[requisito, estado]](11), next[[título, texto]](3) o sin next = checklist | contacto desde `kb` |
 | `raw` | html, h, cls | solo si nada de lo anterior sirve |
 
-Spec de nivel superior: `slug, title, foot, lang (en|es|fr), numbers (en|es: 1.140,5 para Chile o Argentina), format (letter|a4), theme {preset | vars, spark, tex_light, tex_grad, tapes, icon_style}, css, table_css, auto_number, limits {max_pages, max_mb}, checks {must_include[], forbidden[]}, requirements[{id, text, covered_by}], pdf, base, pages[]`.
+Spec de nivel superior: `slug, title, foot, style (editorial: predeterminado; sin style = pop), lang (en|es|fr), numbers (en|es: 1.140,5 para Chile o Argentina), format (letter|a4), theme (solo pop) {preset | vars, spark, tex_light, tex_grad, tapes, icon_style}, css, table_css, auto_number, limits {max_pages, max_mb}, checks {must_include[], forbidden[]}, requirements[{id, text, covered_by}], pdf, base, pages[]`.
 - `{{page:id}}` se reemplaza por el número real de página; `{{pages}}` por el total.
 - `auto_number: true` + `section: "Título"` numera las etiquetas solo (01, 02, …).
+
+## Estilo editorial (predeterminado)
+Todos los tipos de la tabla tienen versión editorial con los mismos campos. Diferencias:
+- `cover`: `lines` [[texto, orange|navy, tamaño, it]] para fijar cada renglón (si no, se arma solo desde `title`), `top`, `sub_top`, `objects` [{icon, left, top, w, rot}] (o `icons`).
+- `team`: siempre con la foto de los fundadores; `mariam_role` y `julio_role` = rol en este proyecto (no repetir "Co-founder"); `qa` hasta 4 respuestas cortas (≤ 170 caracteres cada una para no desbordar).
+- `cards` y `steps`: `bg` (white | ivory | navy); sin `icon` llevan un trazo en la esquina. El título se limita a 400 pt de ancho (`h_w` lo cambia).
+- `heard`: `band_h`, `tiles_top`, `title_top`, `quote`, `arrow_x`, `arrow_y`.
+- Todas: `h_size` fija el tamaño del título (si no, depende del largo).
+Detalle completo en `editorial/README.md`.
 
 ## Bloques de mockup (`concept.cols`)
 Columnas de bloques; varios bloques en una columna se apilan. Colores del tema salvo `colors: {dark, main, accent, soft, hl}`.
