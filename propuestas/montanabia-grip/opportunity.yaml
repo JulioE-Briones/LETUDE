@@ -1,0 +1,124 @@
+id: montanabia-grip
+client: Montana Building Industry Association (MontanaBIA) y GRIP Safety Program, Helena, Montana (EE. UU.)
+title: 'Brand Identity RFP: marca MontanaBIA + marca GRIP, paleta, tipografía y hoja de estándares'
+ref: MontanaBIA and GRIP Brand Identity RFP (9/11/2026)
+status: ready_blocked
+mode: standard
+deadline: 2027-01-08 17:00 America/Denver (21:00 Tucumán)
+submit:
+  channel: email
+  to: ExecDir@MontanaBIA.com
+  subject: sin asunto exigido
+  format: Un solo PDF, máx. 12 págs. US Letter (portada no cuenta; índice y separadores sí); sin archivos extra
+  notes: 'Sin conceptos especulativos de logo (no se revisan). Q&A: preguntas hasta 18/12.'
+sources:
+- doc: RFP (10 págs.)
+  where: _otras-abiertas/06-MontanaBIA/MontanaBIA-and-GRIP-Brand-Identity-RFP.pdf
+  read: '2026-12-18'
+  notes: completo
+- doc: Página del RFP con Q&A al 16/12
+  where: pagina-montanabia-brand-rfp-con-QA.txt
+  read: '2026-12-18'
+  notes: completo
+- doc: Gmail 1a28420f14d08789
+  where: Gmail
+  read: '2026-12-18'
+  notes: '17/12 Andy Shirtliff: abierta, remoto OK, pago ACH/cheque en USD'
+budget:
+  amount: hasta 6000 en efectivo + beneficios Gold (~USD 5.000)
+  currency: USD
+  usd: 6000
+  notes: Precio fijo por las 3 áreas; opcionales aparte; declarar licencias de fuentes. Pagos 1/3 firma, 1/3 conceptos finales, 1/3 entrega.
+eligibility:
+  foreign_ok: true
+  evidence: Q&A 12/11, 14/12 y mail 17/12
+  blockers: []
+format_limits:
+  max_pages: 12
+  max_mb: null
+  language: en
+  order: 1 carta (1 pág., membresía) · 2 enfoque (1–2) · 3 trabajos 3–5 · 4 equipo · 5 precio · 6 cronograma · 7 dos referencias
+  forms: []
+mandatory:
+- id: R1
+  text: Carta 1 pág. con membresía
+  status: ok
+- id: R2
+  text: Enfoque 1–2 págs.; uso de IA si es significativo
+  status: ok
+- id: R3
+  text: 3–5 trabajos de identidad con problema, solución y resultado
+  status: gap
+  page: 'franco: solo la marca propia; estudios autoiniciados solo si Julio los aporta'
+- id: R4
+  text: Equipo y contacto
+  status: ok
+- id: R5
+  text: Precio fijo por 3 áreas + opcionales + licencias
+  status: ok
+- id: R6
+  text: Cronograma
+  status: ok
+- id: R7
+  text: Dos referencias con contacto EN el PDF (Q&A 8/12)
+  status: blocker
+  page: 'faltan: Julio'
+evaluation:
+- criterion: Calidad y relevancia de trabajos de identidad
+  weight: 30
+- criterion: Enfoque y comprensión
+  weight: 25
+- criterion: Valor
+  weight: 20
+- criterion: Cronograma y trabajo con staff y voluntarios
+  weight: 15
+- criterion: Membresía y presencia en Montana
+  weight: 10
+key_facts:
+- 1.625 empresas socias, más de 18.000 empleados, 8 asociaciones locales; afiliada a NAHB (RFP p1).
+- 'GRIP: 30 años con Montana State Fund; más de USD 514.000 devueltos el último año y más de USD 7 millones en tres décadas (p1).'
+- 'Retirar "MBIA"; nombres: Montana Building Industry Association, MontanaBIA, MTBIA (p2–3).'
+- 'Paleta de trabajo: navy #1B4D7A, gold #D4A017, naranja #E86A1A; actual #01456A y #E6BE49 (p4).'
+- 'Hitos: contrato 29/1; kickoff 1.ª semana de feb.; dirección fines de feb.; conceptos marzo; aprobación 16/4; entrega 14/5; revelación en junio (p7–8).'
+- 'Q&A: sin seguros ni registro; W-8 tras la selección; pago solo ACH o cheque en USD; IA: no puede ser la fuente de las marcas entregadas; no subir material no público a IA sin consentimiento.'
+risks:
+- 'Trabajos de identidad 30 %: casi nada para mostrar.'
+- 'Dos referencias obligatorias en el PDF: no hay.'
+- 'Cobro: hace falta cuenta ACH en USD a nombre del contratante.'
+- No somos socios ni estamos en Montana (10 %).
+pending_for_julio:
+- 'BLOQUEO: dos referencias profesionales (nombre, cargo, relación, mail, teléfono) para incluir en el PDF.'
+- 'Trabajos de identidad reales: marca TWO&HUMAN (archivos del logo) y, si existen, estudios autoiniciados o trabajos previos con fechas y rol.'
+- Cuenta ACH en USD (o cheque) y W-8BEN / W-8BEN-E.
+- Aprobar USD 5.400 (90 h) + opcional plantillas USD 840; pagos en tercios.
+- 'Confirmar que los logos de TRAZA, Atelier Lorenzo y El Taco Club se diseñaron a mano (solo la fotografía es IA, como dice la pág. 6); si no, se sacan esas fichas.'
+- Confirmar texto de IA y quién diseña (Julio dirección creativa y diseño; Mariam producción de archivos y accesibilidad).
+triage:
+  scores:
+    eligibility: 3
+    service_fit: 3
+    budget_value: 1
+    experience_gap: 0
+    capacity: 3
+    evaluation_fit: 1
+    competitiveness: 1
+    contract_risk: 2
+    time: 3
+  blockers: []
+  result:
+    score: 17/27
+    priority: Media
+    mode_suggested: express
+    blockers: []
+    missing: []
+    deadline_tucuman: Fri 08/01 21:00
+    days_left: 21.3
+pricing:
+  basis: USD 60/h
+  hours: 90
+  total: 5400
+  optional:
+    starter_templates: 840
+  approved_by_julio: false
+log:
+- '2026-12-18 PDF de 11 págs. carta (10 sin portada; QA sin problemas). No se envía: faltan las 2 referencias con contacto y confirmar el cobro por ACH en USD.'

@@ -1,0 +1,126 @@
+id: socs-summit-artwork
+client: Skin of Color Society (SOCS) y SOCS Foundation, Chicago (EE. UU.), sin fines de lucro
+title: RFP-2027-001 Visual Artwork Designer — identidad visual y artwork del 2027 SOCS Meeting the Challenge Summit
+ref: RFP-2027-001
+status: ready
+mode: standard
+deadline: 2027-01-08 12:00 America/Chicago (15:00 Tucumán; la tabla del RFP dice 2026 por error, el encabezado dice 2027)
+submit:
+  channel: email
+  to: RFPs@skinofcolorsociety.org
+  subject: RFP-2027-001 – TWO&HUMAN
+  format: Un solo PDF, máx. 15 págs. sin apéndices
+  notes: Sin entregas tardías. Q&A consolidadas el 22/12 (nos incluyen en la distribución).
+sources:
+- doc: SOCS RFP-2027-001 (4 págs.)
+  where: 05-SkinOfColorSociety/SOCS-RFP-2027-001-Visual-Artwork-Designer.pdf
+  read: '2026-12-18'
+  notes: leído completo
+- doc: Gmail 1a2841dd39ea8b08
+  where: Gmail
+  read: '2026-12-18'
+  notes: '17/12 16:42 Garrett Miller: aceptan estudios internacionales y trabajo remoto; Q&A el 22/12'
+- doc: Brief 18/12, ficha 05
+  where: PROPUESTAS-PENDIENTES-2026-12-18.pdf
+  read: '2026-12-18'
+  notes: ''
+budget:
+  amount: 4000-5500
+  currency: USD
+  usd: 5500
+  notes: 'RFP §7: precio fijo por entregable; identificar stock, fuentes e impresión. "Non-profit pricing would be highly appreciated": sin descuentos por iniciativa propia.'
+eligibility:
+  foreign_ok: true
+  evidence: Mail del 17/12 (Garrett Miller)
+  blockers: []
+format_limits:
+  max_pages: 15
+  max_mb: null
+  language: en
+  order: 1 carta · 2 perfil · 3 portfolio 4–6 · 4 enfoque · 5 plan y cronograma · 6 presupuesto por entregable · 7 tres referencias · 8 derechos (§6)
+  forms: []
+mandatory:
+- id: P1
+  text: Carta con contacto e interés
+  status: ok
+- id: P2
+  text: Perfil con integrantes y roles
+  status: ok
+- id: P3
+  text: Portfolio 4–6 muestras con rol
+  status: gap
+  page: franco + 4 conceptos preparados para esta propuesta, rotulados
+- id: P4
+  text: 'Enfoque: investigación, conceptos, revisión de mensajes, revisiones'
+  status: ok
+- id: P5
+  text: Plan y cronograma con hitos
+  status: ok
+- id: P6
+  text: Presupuesto por entregable, tarifas, rondas, gastos
+  status: ok
+- id: P7
+  text: Tres clientes recientes con contacto
+  status: gap
+  page: se dice con franqueza; ofrecemos el boceto pago que el RFP menciona
+- id: P8
+  text: Derechos y licencias; declarar terceros e IA (§9)
+  status: ok
+evaluation:
+- criterion: Portfolio
+  weight: 30
+- criterion: Comprensión y enfoque
+  weight: 25
+- criterion: Experiencia científica/salud/social/técnica
+  weight: 20
+- criterion: Presupuesto y valor
+  weight: 15
+- criterion: Cronograma y capacidad
+  weight: 10
+key_facts:
+- 'Summit 2027 "From Patient Journey to Patient Impact: Advancing Equitable Clinical Research"; ética en investigación clínica dermatológica, representación de pacientes, acceso equitativo
+  (§1).'
+- Alcance A identidad y guía de estilo; B portada, pósters y banner, diapositivas, kit de redes; vectores editables y raster; opcional exhibición/señalética; cotizar cada uno (§3).
+- 'Hitos: selección 19/1; kickoff 20–21/1 15:00 CT; 2–3 direcciones 26/1; dirección 2/2; borradores 8/2 y 10/2; revisiones 11–16/2; artwork principal 18/2 (1400x700 y 2450x800 px); todo
+  1/3/2027 (§4).'
+- SOCS dueña o licencia perpetua mundial; portfolio con aprobación previa; declarar elementos de terceros o IA (§9). Dos cuotas por hitos; contrato de servicios (§11).
+- 'Referencia de marca: SOCS Brand Style Guide (link en el RFP; no se pudo abrir).'
+risks:
+- 'Portfolio 30 %: no tenemos trabajos científicos ni de salud; solo conceptos para esta propuesta.'
+- 'Tres referencias de clientes: no las tenemos.'
+- 'Experiencia científica 20 %: ninguna de los fundadores.'
+pending_for_julio:
+- Aprobar precio USD 4.680 (78 h) + opcional USD 360 y pagos 50/50.
+- Referencias reales o profesionales, si existen (hoy el PDF lo dice con franqueza).
+- 'Confirmar la declaración de IA del PDF: herramientas de IA para redactar y diagramar; sin imágenes generadas con IA ni stock; nada de IA en entregables sin aprobación escrita de SOCS.'
+- Leer las Q&A del 22/12 antes de enviar.
+- OK para enviar antes del 8/1 15:00 (Tucumán).
+triage:
+  scores:
+    eligibility: 3
+    service_fit: 2
+    budget_value: 1
+    experience_gap: 0
+    capacity: 3
+    evaluation_fit: 1
+    competitiveness: 1
+    contract_risk: 3
+    time: 3
+  blockers: []
+  result:
+    score: 17/27
+    priority: Media
+    mode_suggested: express
+    blockers: []
+    missing: []
+    deadline_tucuman: Fri 08/01 15:00
+    days_left: 21.1
+pricing:
+  basis: USD 60/h
+  hours: 78
+  total: 4680
+  optional:
+    exhibition_signage: 360
+  approved_by_julio: false
+log:
+- '2026-12-18 PDF de 11 págs. carta (QA sin problemas); sin borrador de Gmail hasta leer las Q&A del 22/12 y el OK de Julio.'

@@ -1,0 +1,111 @@
+id: nihospice-brand-review
+client: Northern Ireland Hospice, Belfast (Reino Unido), organización benéfica
+title: 'Request for Proposals: Brand Review and Development (estrategia de marca, sin identidad visual)'
+ref: activelink 131089
+status: ready
+mode: standard
+deadline: 2027-01-08 17:00 Europe/London (sin hora publicada; 14:00 Tucumán)
+submit:
+  channel: email
+  to: conal.duffy@nihospice.org
+  subject: sin asunto exigido
+  format: Sin formato ni límite
+  notes: Consulta del 15/12 sobre sesiones remotas sin respuesta.
+sources:
+- doc: Aviso activelink (9/12/2026)
+  where: _otras-abiertas/07-NorthernIrelandHospice/aviso-activelink-NI-Hospice-brand-review.html
+  read: '2026-12-18'
+  notes: texto completo del pedido
+- doc: Gmail 1a279bdb8e54f9be
+  where: Gmail
+  read: '2026-12-18'
+  notes: 15/12 consulta de Julio a Conal Duffy; sin respuesta
+budget:
+  amount: no publicado
+  currency: GBP
+  usd: null
+  notes: Pide desglose de costos.
+eligibility:
+  foreign_ok: null
+  evidence: Sin restricción escrita; reunión tras preselección (modalidad no aclarada)
+  blockers: []
+format_limits:
+  max_pages: null
+  max_mb: null
+  language: en-GB
+  order: contacto · experiencia de las personas · comprensión · metodología, entregables y tiempos · costos · dos referencias
+  forms: []
+mandatory:
+- id: A1
+  text: Datos de contacto
+  status: ok
+- id: A2
+  text: Experiencia relevante de las personas
+  status: gap
+  page: franco
+- id: A3
+  text: Comprensión del brief
+  status: ok
+- id: A4
+  text: Metodología, entregables, tiempos; procesos éticos con pacientes y familias
+  status: ok
+- id: A5
+  text: Desglose de costos
+  status: ok
+- id: A6
+  text: Dos referencias de proyectos previos o similares
+  status: gap
+  page: franco
+evaluation:
+- criterion: Comprensión del brief
+  weight: 30
+- criterion: Experiencia relevante
+  weight: 20
+- criterion: Metodología y enfoque
+  weight: 30
+- criterion: Costo
+  weight: 20
+key_facts:
+- Más de 4.000 personas al año; Somerton House (adultos) y Horizon House (único hospice infantil de Irlanda del Norte); 7 equipos de enfermería comunitaria; Hospice at Home (aviso).
+- 'Productos: evaluación de marca con investigación y competencia; propósito, misión y rallying call; arquitectura y posicionamiento; tono de voz y mensajes por audiencia; hoja de ruta
+  con costos indicativos; presentación final, archivos editables.'
+- 'Fuera de alcance: identidad visual, logo, campañas, medios, web.'
+- Designación fin de enero; trabajo de febrero a fin de diciembre de 2027; reunión con preseleccionados a mediados de enero.
+risks:
+- 'Experiencia (20 %): sin proyectos de marca para organizaciones de salud o benéficas.'
+- 'Dos referencias: no hay.'
+- 'Investigación con pacientes y familias en cuidados paliativos: sensible; sin experiencia previa propia.'
+- Remoto sin confirmar; tal vez prefieran presencia en Irlanda del Norte.
+pending_for_julio:
+- Aprobar £20.240 (440 h × £46) y pagos por fase.
+- Decidir si se ofrece alguna sesión presencial en Belfast (viaje cotizado aparte).
+- Referencias reales, si existen.
+- Facturación en GBP; no registrados para IVA en el RU.
+triage:
+  scores:
+    eligibility: 2
+    service_fit: 2
+    budget_value: 2
+    experience_gap: 0
+    capacity: 2
+    evaluation_fit: 1
+    competitiveness: 1
+    contract_risk: 2
+    time: 3
+  blockers: []
+  result:
+    score: 15/27
+    priority: Media
+    mode_suggested: standard
+    blockers: []
+    missing: []
+    deadline_tucuman: Fri 08/01 14:00
+    days_left: 21.0
+pricing:
+  basis: USD 60/h ≈ £46/h (BCE 10/12/2026)
+  hours: 440
+  total: 20240
+  currency: GBP
+  approved_by_julio: false
+log:
+- '2026-12-18 PDF de 13 págs. A4 (QA sin problemas); sin borrador de Gmail hasta el OK de Julio.'
