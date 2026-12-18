@@ -1,0 +1,105 @@
+# Prueba de dirección de arte del sistema editorial (4 páginas). Contenido real de la propuesta a El Detergente.cl.
+slug: prueba-editorial
+title: TWO&HUMAN · Prueba editorial · El Detergente.cl
+pdf: TWO_HUMAN_Prueba_Editorial_4_paginas.pdf
+lang: es
+foot: El Detergente.cl · Agencia 2027
+pages:
+  - type: cover
+    top: 214
+    lines:
+      - {t: Agencia, c: orange}
+      - {t: digital, c: orange}
+      - {pill: "Ultra Labs &amp; Odelia", m: "-6pt 0 -4pt", h: 34}
+      - {t: propuesta, c: navy, it: true, size: 104, style: "margin-top:4pt"}
+      - {t: "2027", c: navy, size: 92}
+    objects:
+      - {icon: premium-front/bag, style: "left:452pt;top:150pt;width:96pt;transform:rotate(12deg)"}
+      - {icon: premium-front/chart, style: "left:58pt;top:548pt;width:84pt;transform:rotate(-10deg)"}
+    meta: [["Preparada para", "Jorge Gehrkue S. · El Detergente.cl"], ["Fecha", "Diciembre 2026"]]
+    web: twoandhuman.com
+  - type: diagnosis
+    kick: Lo que leímos en su publicación
+    h1: Diagnóstico
+    h2: y estrategia
+    title_top: 298
+    cols_top: 422
+    chart_top: 650
+    tiles_top: 132
+    tiles:
+      - {v: "2", l: "marcas propias: **Ultra Labs** (limpieza) y **Odelia** (aromas para el hogar)", tone: n}
+      - {v: "3", l: "canales de venta: tienda en Shopify, Mercado Libre y ventas a empresas", tone: w}
+      - {v: "4,9", l: "de 5 en calificación de clientes, según su publicación", tone: ""}
+    objects:
+      - {icon: premium-front/bag, style: "left:150pt;top:92pt;width:64pt;transform:rotate(8deg)"}
+      - {icon: premium-front/chart, style: "left:316pt;top:94pt;width:60pt;transform:rotate(-8deg)"}
+      - {icon: premium-front/star, style: "left:480pt;top:92pt;width:62pt;transform:rotate(10deg)"}
+    seen_title: Lo que vemos hoy
+    seen:
+      - ["Dos marcas, dos públicos", "Ultra Labs vende rendimiento y modo de uso; Odelia vende ambiente y regalo. No pueden hablar igual."]
+      - ["Tres canales que se cruzan", "La tienda, Mercado Libre y las ventas a empresas se miden distinto y conviene separarlas."]
+      - ["Una vara clara", "Ustedes miden por contribución, no por clics. Ese es el punto de partida del plan."]
+    strategy_title: Estrategia
+    strategy:
+      - ["Medir antes de invertir", "Contribución por producto y canal en los primeros 15 días."]
+      - ["Un método, dos tonos", "Calendario, piezas y reporte propios para cada marca."]
+      - ["Crecer donde hay margen", "Más pauta solo en lo que deja contribución; lo demás se ajusta o se apaga."]
+    chart:
+      title: Los primeros 90 días, por etapa
+      bars: [["1–15", 15], ["16–30", 15], ["31–60", 30], ["61–90", 30]]
+      max: 30
+      ticks: 3
+      w: 240
+      h: 98
+      note: Duración de cada etapa del plan, en días. No es un resultado ni una proyección de ventas.
+    quote: Primero entender el margen, después invertir más.
+    quote_note: Cada mes revisamos con ustedes la contribución por marca y canal; nosotros proponemos y medimos, ustedes deciden.
+  - type: solution
+    kick: Qué hacemos por ustedes
+    h1: Solución
+    h2: propuesta
+    intro: Un solo equipo para redes, pauta y tienda, con un reporte por marca y una reunión mensual para decidir el mes siguiente.
+    pillars:
+      - ["Contenido que vende", "Demostraciones y modo de uso para Ultra Labs; ambientes y regalos para Odelia."]
+      - ["Pauta medida por contribución", "Meta Ads y Google Ads por marca; se invierte más solo donde deja margen."]
+      - ["Tienda que convierte", "Fichas, packs y sets en Shopify, SEO de categorías y correos de reposición."]
+    mockups:
+      - kind: browser
+        pos: "left:292pt;top:262pt;width:290pt;transform:rotate(-3deg)"
+        url: eldetergente.cl · concepto
+        brand: EL DETERGENTE
+        nav: [Limpieza, Aromas, Packs]
+        cta: Comprar
+        eyebrow: ODELIA · SETS PARA REGALAR
+        headline: Un aroma para cada ambiente
+        sub: Notas aromáticas, sets y reseñas visibles en cada ficha.
+        gradient: ["#101E2E", "#D36528"]
+        cards: [["Ficha", "notas y modo de uso"], ["Sets", "para regalar"], ["Reseñas", "visibles"]]
+      - kind: report
+        pos: "left:250pt;top:560pt;width:168pt;transform:rotate(-2deg)"
+        eyebrow: REPORTE MENSUAL
+        title: Contribución por marca y canal
+        tiles: [["Ultra Labs", "por canal"], ["Odelia", "por colección"], ["Tienda", "conversión"], ["Pauta", "sobre contribución"]]
+      - kind: phone
+        pos: "left:438pt;top:476pt;transform:rotate(5deg)"
+        handle: Ultra Labs · concepto
+        headline: Rinde más, limpia mejor.
+        tag: Reel
+        captions: ["Antes y después en 15 segundos", "Modo de uso en pantalla"]
+        cta: Comprar en la tienda
+        gradient: ["#101E2E", "#D36528"]
+    objects:
+      - {icon: clay-dynamic/bag, style: "left:516pt;top:404pt;width:68pt;transform:rotate(12deg)"}
+      - {icon: clay-dynamic/megaphone, style: "left:300pt;top:470pt;width:62pt;transform:rotate(-14deg)"}
+    note: Piezas conceptuales preparadas para esta propuesta, sin material real de Ultra Labs ni de Odelia. No son trabajos para clientes.
+  - type: founders
+    kick: Quiénes somos
+    h: 'Mariam <span class="it" style="color:#D36528;font-size:68pt;vertical-align:-4pt">&amp;</span> Julio'
+    sub: Estudio de marketing y software fundado en 2026 en Tucumán, Argentina. Trabajamos en remoto, en español e inglés.
+    photo_w: 400
+    base: 600
+    podium_top: 322
+    people:
+      - {name: Mariam Neme, role: "Co-Founder | Software &amp; Technology", bio: "Ingeniera de software. Lidera el desarrollo web, las integraciones, la accesibilidad, la medición y el soporte."}
+      - {name: Julio Briones, role: "Co-Founder | Marketing &amp; Creative Strategy", bio: "Lidera la estrategia, el contenido y la pauta. Es su único punto de contacto y coordina entregas, revisiones y control de calidad."}
+    contact: [["ico-mail", "julio@twoandhuman.com"], ["ico-web", "twoandhuman.com"], ["ico-tel", "+54 381 509 8972"]]
