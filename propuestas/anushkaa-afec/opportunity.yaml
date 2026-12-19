@@ -1,0 +1,84 @@
+id: anushkaa-afec
+client: Anushkaa Foundation for Eliminating Clubfoot (AFEC)
+title: RFP AI assisted OCR for clinic forms
+ref: DevNetJobsIndia 309288
+status: ready
+mode: standard
+deadline: 2026-12-14 23:59 Asia/Kolkata
+submit:
+  channel: email
+  to: info@anushkaafoundation.org
+  subject: AFEC RFP – Clinic Form Digitisation
+  format: Técnica y comercial en archivos separados (§7)
+sources:
+- doc: devnetjobsindia-309288.html
+  where: ZIP 06
+  read: '2026-12-09'
+  notes: §1–7
+- doc: Gmail 1a255a5bbd78ed57
+  where: enviado 08/12
+  read: '2026-12-09'
+  notes: consulta firma extranjera sin GSTIN/CIN; sin respuesta
+budget:
+  amount: no publicado
+  currency: INR
+  usd: 28000
+  notes: estimación propia
+eligibility:
+  foreign_ok: null
+  evidence: §5 pide CIN 'where applicable' y GSTIN
+  blockers: []
+format_limits:
+  language: en
+  order: §5 agencia y equipo · enfoque y trabajos comparables · plan; §6 comercial en INR con GST aparte, TCO 3 y 5 años
+mandatory:
+- id: '5'
+  text: Razón social, registro, CIN si aplica, GSTIN
+  source: §5
+  status: 'gap: razón social pendiente; sin GSTIN/CIN'
+- id: 5b
+  text: Demo o ejemplos de digitalización de formularios manuscritos con resultados
+  source: §5
+  status: 'gap: ofrecer demo con muestras de AFEC'
+evaluation:
+- criterion: Ajuste técnico, evidencia comparable, piloto y plan, datos, soporte y traspaso, costo total
+  weight: sin pesos
+risks:
+- 'Datos de pacientes (niños) desde el exterior: DPDP Act 2023'
+- Sin trabajos comparables de OCR manuscrito
+- Tratamiento de GST para un proveedor extranjero
+- Competencia india con tarifas bajas
+pending_for_julio:
+- Precios INR (tarifa INR 5.000/h ≈ USD 60)
+- 'Condición de piloto: si no alcanza umbrales tras 1 reintento, AFEC solo paga el 30 %'
+- 'GST: tratamiento para proveedor desde Argentina (asesor)'
+- Facturación en INR o USD
+triage:
+  scores:
+    eligibility: 1
+    service_fit: 2
+    budget_value: 1
+    experience_gap: 1
+    capacity: 2
+    evaluation_fit: 2
+    competitiveness: 1
+    contract_risk: 1
+    time: 2
+  blockers: []
+  result:
+    score: 13/27
+    priority: Baja
+    mode_suggested: standard
+    blockers: []
+    missing: []
+    deadline_tucuman: Mon 14/12 15:29
+    days_left: 5.1
+log:
+- 2026-12-09 · ficha y triage desde el brief y el pliego (lote de 12)
+- 2026-12-09 · técnica 12 págs + comercial 4 págs listas (₹2,100,000 + GST); falta OK de Julio
+pricing:
+  basis: 420 h × tarifa equivalente a USD 60/h
+  hours: 420
+  total: 2100000
+  currency: INR
+  approved_by_julio: false

@@ -1,0 +1,81 @@
+# Versión editorial (estilo predeterminado desde el 18/12/2026). La versión pop anterior queda en ../proposal.yaml.
+slug: eldetergente-agencia-2027
+title: Propuesta — TWO&HUMAN × El Detergente.cl · Ultra Labs y Odelia · Agencia 2027
+foot: El Detergente.cl · Ultra Labs y Odelia · Agencia 2027
+pdf: TWO_HUMAN_Propuesta_Agencia_2027_El_Detergente.pdf
+lang: es
+numbers: es
+format: letter
+style: editorial
+limits: {max_pages: 4, max_mb: 15}
+checks: {must_include: ["90 días", "Ultra Labs", "Odelia", "contribución"]}
+pages:
+  - type: letter
+    id: carta
+    kick: Propuesta · Agencia 2027
+    h: Dos marcas, un solo equipo, ==medido por contribución.==
+    salutation: "Hola, Jorge:"
+    size: 9.6pt
+    sign_lines: ["julio@twoandhuman.com · +54 381 509 8972 · twoandhuman.com", "Mariam Neme · Cofundadora, TWO&amp;HUMAN"]
+    paragraphs:
+      - "Gracias por abrir la búsqueda. Somos **TWO&amp;HUMAN**, un estudio remoto de San Miguel de Tucumán, Argentina, fundado en 2026 por Julio Briones y Mariam Neme. Hacemos contenido para redes, campañas de Meta Ads y Google Ads y mejoras de tiendas online. Julio lleva la estrategia, el contenido y la pauta; Mariam, ingeniera de software, se ocupa de Shopify, la medición y las integraciones."
+      - "Sobre los dos casos similares, le respondemos con franqueza: no podemos mostrarle dos casos de e-commerce y consumo con resultados. Preferimos decírselo antes que presentar algo que no podamos respaldar. Lo que sí le mostramos es cómo trabajaríamos sus dos marcas: el plan de los primeros 90 días (página {{page:plan}}), lo que haríamos en cada frente (página {{page:frentes}}) y dos piezas conceptuales hechas para esta propuesta (página {{page:concepto}})."
+      - "Compartimos su forma de medir. Cada mes revisamos con ustedes la contribución por marca y por canal: venta menos costo del producto, despacho, comisiones y pauta. Lo que no deja contribución se ajusta o se apaga, aunque traiga clics."
+      - "Para cerrar el plan y la inversión mensual nos falta conocer márgenes, ticket promedio, inversión actual en pauta y metas de 2027. Con una llamada de 30 minutos alcanza y le enviamos la propuesta económica en dos días hábiles."
+      - "**¿Le acomoda conversar el lunes 21 o el martes 22 de diciembre, en el horario que usted elija?**"
+  - type: timeline
+    id: plan
+    kick: Cómo trabajaríamos los primeros 90 días
+    h: Primero entender el margen, ==después invertir más.==
+    phases:
+      - ["Días 1 a 15", "Diagnóstico", ["Accesos a Shopify, Meta, Google y Mercado Libre", "Contribución por producto y canal", "Revisión de cuentas, tienda y redes"]]
+      - ["Días 16 a 30", "Base por marca", ["Tono y pilares de cada marca", "Calendario y primeras piezas", "Medición de compras verificada"]]
+      - ["Días 31 a 60", "Pruebas con control", ["Campañas de Meta y Google por marca", "Mejoras en fichas y carrito", "Correos de bienvenida y carrito"]]
+      - ["Días 61 a 90", "Crecer donde hay margen", ["Más pauta solo con contribución", "SEO de categorías y productos", "Plan del segundo trimestre"]]
+    note: "Al cierre de cada mes nos reunimos con ustedes para revisar la contribución por marca y canal y decidir juntos el mes siguiente: nosotros proponemos y medimos, ustedes deciden. Las cuentas, la tienda y los datos siempre quedan a nombre de El Detergente."
+    kpis: ["Revisión mensual por contribución", "Un solo punto de contacto", "Dos marcas, dos tonos", "Accesos a su nombre"]
+  - type: matrix
+    id: frentes
+    kick: Por marca y por frente
+    h: Cada marca con su tono, ==un mismo método.==
+    columns: [Frente, "Ultra Labs · limpieza", "Odelia · aromas para el hogar"]
+    last_right: false
+    rows:
+      - ["**Redes sociales**", "Contenido útil y demostrativo: antes y después, rendimiento y modo de uso, con videos cortos para TikTok e Instagram.", "Contenido sensorial: ambientes, rituales de casa y regalos, con Instagram como vitrina principal."]
+      - ["**Meta Ads**", "Campañas de compra con creativos de demostración y ofertas de reposición.", "Campañas de catálogo y de regalo por temporada, con creativos de ambiente."]
+      - ["**Google Ads**", "Búsqueda por producto y necesidad, y Shopping con el catálogo de la tienda.", "Shopping, búsqueda de marca y búsquedas de regalo."]
+      - ["**Shopify: conversión**", "Fichas con rendimiento, modo de uso y despacho claro; packs para comprar más de una vez.", "Fichas con notas aromáticas, sets para regalar y reseñas visibles."]
+      - ["**SEO y correo**", "Categorías por superficie y uso; correo de reposición según el ritmo de consumo.", "Categorías por aroma y ambiente; correos de temporada y de lanzamientos."]
+      - ["**Medición**", "Contribución por canal y producto, incluido Mercado Libre.", "Contribución por canal y colección."]
+    note: "Las ventas a empresas se miden aparte, para no mezclarlas con la tienda. Cada marca tiene su propio calendario, sus piezas y su reporte; la reunión mensual es una sola para las dos."
+  - type: concept
+    id: concepto
+    kick: Piezas conceptuales
+    h: Dos identidades, ==dos formas de mostrarse.==
+    grid: 1fr 1fr 1.15fr
+    cols:
+      - - kind: phone
+          handle: Ultra Labs · concepto
+          headline: Rinde más, limpia mejor.
+          tag: Reel
+          captions: ["Antes y después en 15 segundos", "Modo de uso en pantalla"]
+          cta: Comprar en la tienda
+      - - kind: phone
+          handle: Odelia · concepto
+          headline: Tu casa, con aroma a hogar.
+          tag: Carrusel
+          captions: ["Un aroma para cada ambiente", "Sets para regalar"]
+          cta: Ver aromas
+          gradient: ["#7a4a6b", "#e0a36b"]
+      - - kind: promo
+          eyebrow: REVISIÓN MENSUAL
+          title: Contribución por marca y canal
+          text: "Venta − costo del producto − despacho − comisiones − pauta = **contribución**. Con eso decidimos dónde invertir el mes siguiente."
+          chips: [Tienda, Mercado Libre, Meta, Google, Empresas]
+          cta: Decidir el mes
+          cta_text: Con ustedes, cada mes
+        - kind: report
+          eyebrow: REPORTE POR MARCA
+          title: Lo que miramos juntos
+          tiles: [["Ultra Labs", "contribución por canal"], ["Odelia", "contribución por colección"], ["Tienda", "conversión y ticket"], ["Pauta", "retorno sobre contribución"]]
+    note: "Piezas conceptuales preparadas para esta propuesta, sin material real de Ultra Labs ni de Odelia. No son trabajos para clientes: muestran cómo diferenciaríamos el tono de cada marca."

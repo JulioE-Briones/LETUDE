@@ -1,0 +1,179 @@
+slug: snp-website
+title: A Website Your Community Can See Itself In — TWO&HUMAN × Six Nations Polytechnic
+foot: Six Nations Polytechnic · Website Redesign and Development Services
+pdf: TWO_HUMAN_Six_Nations_Polytechnic_Website_Proposal.pdf
+lang: en
+format: letter
+theme: {preset: teal-coral}
+table_css: ".ft2 td{padding:6px 12px;font-size:9.2pt}.ft2 td small{font-size:7.8pt}"
+limits: {max_pages: 14, max_mb: 20}
+checks: {must_include: ["$57,800", "December 11"]}
+requirements:
+  - {id: "8.1", text: Company information, covered_by: letter}
+  - {id: "8.2", text: Project approach, covered_by: method}
+  - {id: "8.3", text: Team qualifications, covered_by: team}
+  - {id: "8.4", text: Work plan, covered_by: plan}
+  - {id: "8.5", text: Portfolio and references, covered_by: portfolio}
+  - {id: "8.6", text: Pricing breakdown, covered_by: pricing}
+pages:
+  - type: cover
+    kick: Proposal · Website Redesign and Development Services
+    title: A website your community ==can see itself in.==
+    sub: A culturally informed, accessible website that SNP staff can update on their own, built with SNP's guidance and connected to Moneris, Colleague and your new micro-credential platform.
+    for: Six Nations Polytechnic<br>Attn. Ryan Johnson
+    date: December 2026
+    icons: [bulb, null, computer]
+  - type: letter
+    id: letter
+    kick: Company information
+    h: Who we are, ==and how we will work with SNP.==
+    salutation: Dear Mr. Johnson and the Six Nations Polytechnic team,
+    paragraphs:
+      - TWO&amp;HUMAN is pleased to submit this proposal for the redesign, development, migration and support of SNP's institutional website. We are a marketing and software studio founded in 2026 in San Miguel de Tucumán, Argentina, owned and run by its two co-founders and working remotely in English.
+      - "Our approach is simple: **SNP leads on culture, language and imagery; we lead on structure, accessibility and engineering.** We are not an Indigenous-owned business, so SNP's own people review the work at every design milestone, and we use only images and language content that SNP provides or approves."
+      - We price every line the RFP asks for (page {{page:pricing}}), plan a launch for late April 2027 and hand SNP a site its IT team can host and its staff can update without us.
+      - "Primary contact: **Julio Briones**, Co-founder · julio@twoandhuman.com · +54 381 509 8972. Organizational structure on page {{page:team}}."
+  - type: heard
+    kick: 01 · Project approach · what we heard
+    h: One gateway ==for every learner and family.==
+    stats: [["11", "project objectives in §3, from recruitment to Indigenous language representation"], ["Drupal 11", "current CMS; content moves to a platform staff can run without IT"], ["2", "campuses to present: Ohsweken (Six Nations) and Brantford"], ["Mar–Apr", "2027, SNP's preferred launch window after a January 11 kickoff"]]
+    left: A modern, accessible, mobile-first website that reflects SNP's values and Indigenous knowledge, helps students find and apply to programs, promotes events and news, connects to Moneris, Colleague, careers and micro-credentials, and is easy for staff to run.
+    right: A prospective student reaches a program in three clicks and knows how to apply. A community member sees events and language programs first. Staff publish news unaided. SNP's IT team hosts a secure, documented site, and every page meets AODA.
+    sources: "Sources: SNP RFP (November 27, 2026), §1–10; snpolytechnic.com program pages (December 2026)."
+  - type: asks
+    kick: 02 · Understanding of project goals
+    h: Four things ==we must get right.==
+    items:
+      - ["Culture led by SNP", "Design, imagery and Ogwehoweh language content reviewed by SNP's own people at every milestone, with fonts that render every character.", "Culture", false]
+      - ["Easy for non-technical staff", "Locked page patterns, roles and permissions, and short guides, so staff update programs, news and events on their own.", "CMS", false]
+      - ["Integrations that just work", "Moneris payments with Apple Pay and Google Pay, Colleague application pathways, micro-credentials and careers.", "Integrations", false]
+      - ["Accessible, findable, secure", "AODA through WCAG 2.1 AA, a redirect for every Drupal URL, SEO and analytics, and hardening for SNP hosting.", "AODA", true]
+    confirm: CMS choice with SNP IT · Moneris account setup · Colleague and micro-credential platform access · language and image approvals
+  - type: steps
+    id: method
+    kick: 03 · Methodology and project management
+    h: Four stages, ==an approval at each one.==
+    items:
+      - [zoom, Listen, "Consultations with staff, students and community; Drupal audit; sitemap and content plan."]
+      - [paint-kit, Shape, "Wireframes, culturally informed design and a pattern library, reviewed with SNP."]
+      - [setting, Build, "CMS, integrations and migration in two-week sprints on a preview site SNP can open."]
+      - [rocket, Hand over, "Accessibility and security tests, staff training, launch and a 90-day warranty."]
+    chips: [Weekly written status, Demo call every two weeks, Shared tracker and decision log, Written approval before any change in cost]
+  - type: concept
+    kick: 04 · Preliminary concept
+    h: Find a program, ==then take the next step.==
+    grid: 1.35fr 1fr
+    cols:
+      - - kind: browser
+          url: snpolytechnic.com
+          brand: Six Nations Polytechnic
+          nav: [Programs, Ogwehoweh Languages, Community, About]
+          cta: Apply
+          eyebrow: FIND YOUR PROGRAM
+          headline: Learning rooted in<br>Indigenous knowledge.
+          sub: Search degrees, diplomas, language programs and micro-credentials at Ohsweken and Brantford.
+          cards: [["Programs", "Degrees and diplomas"], ["Languages", "Mohawk and Cayuga"], ["Micro-credentials", "Short and stackable"]]
+      - - kind: promo
+          eyebrow: PAY A FEE
+          title: Pay securely online
+          text: Moneris checkout with Apple Pay, Google Pay and credit card.
+          cta: Pay
+          cta_text: Receipt sent by email
+        - kind: promo
+          alt: true
+          eyebrow: EVENTS
+          title: This month in the community
+          text: Workshops, open houses and language circles, shared to social media from one calendar.
+    note: Preliminary concept prepared for this proposal, not official SNP material. Final colours, imagery and language content come from SNP and are approved by SNP.
+  - type: brands
+    id: portfolio
+    kick: 05 · Portfolio · design range
+    h: Our design range, ==shown with concept brands.==
+    side: We do not yet have client websites to list. These fictional concept brands, made by our team, show the identity and web range we bring. SNP's site follows SNP's own brand.
+    set: public
+  - type: cards
+    kick: 06 · Scope and deliverables
+    h: Everything in §4, ==priced line by line.==
+    items:
+      - ["Discovery and planning", "Consultations, Drupal 11 audit (content, analytics, accessibility, SEO), information architecture, sitemap and content plan.", "Plan"]
+      - ["Design", "Mobile-first custom design, UI library and page templates, culturally informed and reviewed with SNP; two revision rounds per stage.", "Design"]
+      - ["Development", "CMS, search, events calendar, news, program and course pages, Executive and Board directory, forms, alerts and Moneris payments.", "Build"]
+      - ["Content migration", "Migration from Drupal 11, restructuring where it helps, a redirect for every old URL and a QA pass on every page.", "Migrate"]
+      - ["Training", "Hands-on sessions for editors and administrators, recorded, plus a written guide for each page type.", "Train"]
+      - ["Launch and support", "Testing, deployment to SNP's hosting, a 90-day warranty and monthly support options.", "Launch"]
+    note: "Assumptions: SNP hosts the site and gives server access; SNP provides images, language content and Moneris credentials; up to 150 pages and 400 documents migrate."
+  - type: cards
+    kick: 07 · Technical solution
+    h: One platform, ==connected to what you run.==
+    items:
+      - ["CMS, recommended: WordPress", "Block editor with locked patterns, roles, permissions and revision history. We confirm the choice with SNP IT in Discovery, since SNP hosts it.", "CMS"]
+      - ["Moneris payments", "Moneris Checkout for fees and donations, with Apple Pay, Google Pay and credit cards. Card data never touches the website.", "Payments"]
+      - ["Colleague and applications", "Clear pathways to Ellucian Colleague and legacy applications, with deep links and status pages; data feeds where an API is available.", "Colleague"]
+      - ["Micro-credentials and careers", "Integration with the new micro-credential platform and the careers site through links, feeds or embeds, as each platform allows.", "Integrations"]
+      - ["Accessibility and SEO", "AODA compliance through WCAG 2.1 AA, keyboard and screen-reader tests, schema markup, sitemaps and Google Analytics 4.", "AODA"]
+      - ["Security", "Hardened setup, minimal plugins, two-factor login, backups, an update policy and a security checklist for SNP IT.", "Security"]
+    note_label: "Also included:"
+    note: "Desired features in §6: program finder, events and workshops calendar, social media integration, donation button, emergency alerts and student story templates. An interactive campus map is offered as an option."
+  - type: timeline
+    id: plan
+    kick: 08 · Work plan · milestones and deliverables
+    h: Kickoff January 11, ==launch late April 2027.==
+    phases:
+      - ["Jan 11 – Feb 5", Discovery and planning, ["Consultations and site audit", "Sitemap and content plan", "Milestone: plan approved"]]
+      - ["Feb 8 – Mar 5", Design, ["Wireframes and design", "Cultural review with SNP", "Milestone: design approved"]]
+      - ["Feb 22 – Apr 9", Build and migration, ["CMS, features and integrations", "Moneris tests, migration, redirects", "Milestone: beta site"]]
+      - ["Apr 12 – Apr 30", "Test, train and launch", ["AODA and security tests", "Staff training and guides", "Milestone: go-live, 90-day warranty"]]
+    note: Dates assume selection on January 4 and timely access to systems and content; SNP events and holidays are planned around in Discovery. Tucumán is two hours ahead of Ontario, so our working day overlaps yours.
+    kpis: [Any program page in three clicks, Zero critical WCAG issues at launch, Every old URL redirected, Staff publish unaided after training]
+  - type: team
+    id: team
+    kick: 09 · Team qualifications and organizational structure
+    h: Two co-founders, ==one point of contact.==
+    julio_role: Project lead · single point of contact
+    julio_bio: Leads discovery, content, project management and communication with SNP; coordinates approvals, revisions and QA. Has coordinated marketing deliverables for international B2B and B2C clients.
+    mariam_role: Co-founder · Lead developer
+    mariam_bio: Leads the CMS build, integrations, migration, accessibility testing, security and support, and writes the technical documentation SNP IT receives at handover.
+    qa:
+      - ["Are you Indigenous-owned?", "No. That is why SNP leads every cultural and language decision, with a review at each milestone, and we follow SNP's protocols on images and stories."]
+      - ["Do you have client references?", "Not for comparable projects yet. We show our work in this proposal instead, and payments follow approved milestones, so SNP never pays ahead of what it has seen."]
+      - ["Can a remote team keep your dates?", "Yes. Weekly written status, a demo every two weeks and live meetings in English, within your working day."]
+      - ["Will SNP depend on us?", "No. SNP owns the site, code and content, hosts it, and receives documentation any provider or your IT team can follow."]
+  - type: price_table
+    id: pricing
+    kick: 10 · Pricing (CAD)
+    h: $57,800 fixed, ==by the lines you asked for.==
+    tables:
+      - head: [One-time project · fixed, CAD]
+        currency: "$"
+        total_label: Project total
+        total: 57800
+        rows:
+          - ["Discovery and planning", "Consultations, audit, IA, content plan · 70 h", 5950]
+          - ["Design", "Wireframes, custom design, UI library · 120 h", 10200]
+          - ["Development", "CMS, features, Moneris and integrations · 300 h", 25500]
+          - ["Content migration", "Drupal 11 migration, redirects, QA · 100 h", 8500]
+          - ["Training", "Sessions, recordings and guides · 30 h", 2550]
+          - ["Launch support", "Testing, deployment, 90-day warranty · 60 h", 5100]
+      - head: [Ongoing maintenance and options, CAD]
+        rows:
+          - ["Maintenance · Essential", "Updates, security patches, monitoring, small fixes", "$650 / month"]
+          - ["Maintenance · Plus", "Essential, content help, monthly analytics, quarterly accessibility check", "$1,300 / month"]
+          - ["Option · Campus map", "Interactive and accessible, both campuses", "$4,250"]
+          - ["Option · Student stories", "Six stories: interviews, writing, layout", "$5,100"]
+          - ["Option · Accessibility audit", "Annual WCAG 2.1 AA report and fix plan", "$3,400"]
+          - ["Extra work", "Quoted in writing before any work", "$85 / hour"]
+    note: "Fixed price based on 680 hours at CAD 85 per hour. Payments: 20% at kickoff, 30% at design approval, 30% at beta, 20% at launch. Maintenance: monthly after the warranty, 30 days' notice to cancel. Licences at cost. Excludes applicable taxes; valid 90 days."
+  - type: close
+    kick: 11 · Proposal checklist and next steps
+    h: Ready to start ==on January 11.==
+    rows:
+      - ["Company information", "Page {{page:letter}}"]
+      - ["Project approach and methodology", "Pages {{page:method}}–{{page:plan}}"]
+      - ["Team and organizational structure", "Page {{page:team}}"]
+      - ["Work plan, milestones, deliverables", "Page {{page:plan}}"]
+      - ["Portfolio and references", "Pages {{page:portfolio}}, {{page:team}}"]
+      - ["Pricing, maintenance, options", "Page {{page:pricing}}"]
+    next:
+      - [Submission, "PDF by email to Ryan Johnson by December 11, 2026."]
+      - [Selection, "Available for an interview or a live walkthrough of this concept before January 4."]
+      - [Kickoff, "January 11, 2027: consultations booked in the first week."]

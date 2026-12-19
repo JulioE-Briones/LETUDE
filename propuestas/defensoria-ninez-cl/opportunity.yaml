@@ -1,0 +1,98 @@
+id: defensoria-ninez-cl
+client: Defensoría de los Derechos de la Niñez, Santiago, Chile
+title: Desarrollo e implementación de plataforma tecnológica escalable y aplicativos integrados ESNNA, seguimiento de recomendaciones y reclamaciones
+ref: 1062018-37-LE26
+status: ready_pending_bases
+mode: standard
+deadline: 2026-12-17 12:02 America/Santiago (= 12:02 Tucumán)
+submit:
+  channel: portal www.mercadopublico.cl (cuenta de proveedor + Declaración Jurada de Requisitos para Ofertar firmada electrónicamente)
+  to: ''
+  subject: ''
+  format: Bases técnico administrativas y anexos editables
+  notes: Consultas cerradas 14/12 12:00; respuestas 15/12 12:01. Julio consultó por mail a srivera@defensorianinez.cl el 14/12 09:51 (fuera del foro oficial); sin respuesta
+sources:
+- doc: Ficha de la licitación 1062018-37-LE26
+  where: www.mercadopublico.cl DetailsAcquisition.aspx?idlicitacion=1062018-37-LE26
+  read: '2026-12-14'
+  notes: 'Secciones 1 a 10 leídas. Bases y anexos: solo con reCAPTCHA, no bajados'
+- doc: Hilo Gmail 1a2749bac890840d
+  where: Gmail
+  read: '2026-12-14'
+  notes: Consulta de Julio sobre agencia argentina remota; sin respuesta
+budget:
+  amount: Presupuesto disponible no publicado en la ficha; tipo LE (100 a 1.000 UTM)
+  currency: CLP
+  usd: null
+  notes: Contrato de 6 meses; pago a 30 días; se permite subcontratación
+eligibility:
+  foreign_ok: null
+  evidence: 'Sin restricción de país en la ficha. Para contratar: hábil en el Registro de Proveedores (inscripción en ChileProveedores en plazo) y garantía de fiel cumplimiento'
+  blockers: []
+format_limits:
+  max_pages: null
+  max_mb: null
+  language: es
+  order: Según bases técnico administrativas
+  forms:
+  - Anexos editables (sin bajar)
+mandatory:
+- id: G
+  text: Garantía de fiel cumplimiento del 5 % a favor de la Defensoría, vigente hasta el 30/09/2027
+  source: Ficha §8
+  status: gap
+  page: ''
+evaluation:
+- criterion: Propuesta técnica (detalle en las bases)
+  weight: 50%
+- criterion: Precio
+  weight: 30%
+- criterion: Mejoras adicionales (detalle en las bases)
+  weight: 20%
+key_facts:
+- Plataforma escalable con aplicativos ESNNA (explotación sexual de niñas, niños y adolescentes), seguimiento de recomendaciones y reclamaciones (ficha §1).
+- Adjudicación prevista 31/12/2026; contrato de 6 meses (ficha §3, §7).
+risks:
+- 'Plazo: cierra el jue 17/12 12:02 y las bases no están leídas.'
+- 'Datos muy sensibles de niñas, niños y adolescentes: seguridad, protección de datos y posibles exigencias de equipo y experiencia.'
+- Garantía del 5 % emitida desde Argentina con un instrumento aceptado en Chile.
+- Desarrollo de 6 meses para un equipo de 2 personas.
+pending_for_julio:
+- 'Bajar en el navegador las bases y los anexos (Ver adjuntos, con reCAPTCHA) y cotejar el PDF: formato de anexos, requisitos técnicos mínimos, experiencia o equipo mínimo exigido, cómo se puntúan las mejoras,
+  calendario de pagos y si el precio va neto o con impuestos.'
+- Registrarse como proveedor en Mercado Público y firmar la Declaración Jurada de Requisitos para Ofertar antes del jue 17/12 12:02; cargar los anexos y la oferta económica en el portal.
+- 'Aprobar el precio: CLP 52.080.000 (840 h × CLP 62.000) y las mejoras sin costo (garantía y 40 h hasta el 30/09/2027).'
+- 'Si adjudica: garantía de fiel cumplimiento del 5 % (≈ CLP 2.604.000) vigente hasta el 30/09/2027 e inscripción en ChileProveedores.'
+- 'Tratamiento tributario en Chile de servicios prestados desde el extranjero (impuesto adicional o IVA): cuánto recibe neto TWO&HUMAN.'
+- 'Capacidad: 840 h en 6 meses (unas 600 h de Mariam) y acuerdos de confidencialidad por datos ESNNA.'
+- 'El presupuesto disponible no está publicado: el precio puede superarlo.'
+triage:
+  scores:
+    eligibility: 2
+    service_fit: 2
+    budget_value: 2
+    experience_gap: 1
+    capacity: 1
+    evaluation_fit: 1
+    competitiveness: 1
+    contract_risk: 1
+    time: 0
+  blockers: []
+  result:
+    score: 11/27
+    priority: Baja
+    mode_suggested: standard
+    blockers: []
+    missing: []
+    deadline_tucuman: Thu 17/12 12:02
+    days_left: 2.8
+pricing:
+  basis: 840 h × CLP 62.000 (≈ USD 60/h a CLP 1.030 por USD, 14/12/2026)
+  hours: 840
+  total: 52080000
+  currency: CLP
+  approved_by_julio: false
+  detalle: 800 h de desarrollo e implementación + 40 h de bolsa evolutiva hasta el 30/09/2027 (mejora adicional). Garantía correctiva hasta el 30/09/2027 sin horas cobradas. Hitos 20/40/40.
+log:
+- '2026-12-14 · Ficha desde la página de Mercado Público (acceso pedido y aprobado). Bases protegidas por reCAPTCHA: no se bajaron.'
+- '2026-12-14 · Julio pidió armar las propuestas que faltan para enviarlas: oferta técnica hecha con el alcance de la ficha y supuestos explícitos; bases sin leer. PDF de 11 págs., 2,06 MB, QA limpio.'

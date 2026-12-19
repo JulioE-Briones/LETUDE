@@ -1,0 +1,18 @@
+# Estado de las 12 oportunidades del brief del 09/12/2026. Retomar con "Continuá con el siguiente lote".
+# Fichas: propuestas/<slug>/opportunity.yaml (triage guardado). Orden: cierre, elegibilidad, potencial.
+lote_1:   # 09/12 · terminado
+  - {n: "01", slug: six-nations-polytechnic, estado: lista, pdf: propuestas/six-nations-polytechnic/TWO_HUMAN_Six_Nations_Polytechnic_Website_Proposal.pdf, cierre: "vie 11/12 (sin hora; 19:00 Tucumán)"}
+  - {n: "06", slug: anushkaa-afec, estado: lista, pdf: "propuestas/anushkaa-afec/TWO_HUMAN_AFEC_*_Technical_Proposal.pdf + *_Commercial_Proposal.pdf", cierre: "lun 14/12"}
+  - {n: "08", slug: isna-idaho, estado: lista, pdf: propuestas/isna-idaho/TWO_HUMAN_ISNA_Website_Redesign_and_Migration_Proposal.pdf, cierre: "dom 20/12 19:00"}
+lote_2:   # 10/12 · terminado con 2 propuestas; no hay tercera viable sin decisión de Julio
+  - {n: "10", slug: central-montana, estado: lista, pdf: propuestas/central-montana/TWO_HUMAN_Central_Montana_Tourism_Lot4_Website_Proposal.pdf, nota: "Lote 4; año 1 USD 26.880, renovación USD 7.680/año", cierre: "mié 23/12 19:00"}
+  - {n: "11", slug: westport-wa, estado: lista, pdf: propuestas/westport-wa/TWO_HUMAN_Westport_Tourism_Marketing_Proposal.pdf, nota: "Baja 12/27; 2027 USD 66.760 + 2028 USD 103.760; enviar solo si Julio acepta seguros CGL/E&O 2M y WC antes de empezar; preguntas hasta 15/12 16:00 PT", cierre: "mar 29/12 21:00"}
+  - {n: "07", slug: maof, estado: bloqueada, nota: "MAOF respondió el 08/12: aceptan empresas internacionales. Sigue faltando el RFQ (PlanetBids); se arma si Julio crea la cuenta o autoriza pedirlo a Melissa Keeney", cierre: "jue 17/12 21:00"}
+ya_lista:
+  - {n: "04", slug: usp-dppc, pdf: propuestas/lote10/TWO_HUMAN_USP_DPPC_Brand_Development_Revised_CAD.pdf, nota: "rehecha el 01/12 con las 5 fases y CAD 26.100; no se reenvió; cierra sáb 12/12 02:59"}
+bloqueadas:   # registradas; no se arman salvo decisión de Julio
+  - {n: "02", slug: serc-winnipeg, motivo: "3 referencias obligatorias"}
+  - {n: "03", slug: fvrd, motivo: "Schedule B con 3 proyectos y referencias; muestras de manual accesible; WorkSafeBC y seguro"}
+  - {n: "05", slug: uct-nmspg, motivo: "10 años de experiencia, NQF 8, 3 referencias, SARS PIN y B-BBEE"}
+  - {n: "09", slug: build-canada-homes, motivo: "referencias pass/fail, seguros CAD 2M/5M, persona bilingüe, 3 casos"}
+  - {n: "12", slug: rcaw-wfacsa, motivo: "3 años de campañas estatales con resultados, 2 CFR 200, SAM/UEI"}
