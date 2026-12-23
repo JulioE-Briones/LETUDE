@@ -226,7 +226,7 @@ pages:
       - ["**Monitoring, AI visibility and analytics tools**", "None required to start. Optional tools billed at cost in the Museum’s name after written approval."]
       - ["**Travel and expenses**", "None included. Any on-site visit only with prior written approval, at cost and without markup."]
       - ["**Content production and paid media**", "Not included. Photography, video and paid amplification quoted per project; paid media at cost."]
-    note: "All non-retainer expenses, creator fees and paid commitments require the Museum’s prior written approval. Invoices monthly in U.S. dollars, with IRS Form W-8BEN-E as a foreign vendor."
+    note: "All non-retainer expenses, creator fees and paid commitments require the Museum’s prior written approval. Invoices monthly in U.S. dollars, with the applicable IRS Form W-8 as a foreign vendor."
   - type: close
     id: close
     kick: 6.12–6.13 · References, contract terms and next steps
