@@ -1,0 +1,216 @@
+# GESDA · RFP GESDA-RFP-2026-456 · estilo editorial. Ficha: opportunity.yaml. Orden de §4 (perfil del proveedor) + enfoque técnico, plan y precio (§4–5).
+slug: gesda-website
+title: Proposal — TWO&HUMAN × GESDA · Design, Development & Delivery of new GESDA Website
+foot: GESDA · RFP GESDA-RFP-2026-456 · New GESDA Website
+pdf: TWO_HUMAN_GESDA_Website_RFP_Proposal.pdf
+lang: en
+format: a4
+style: editorial
+limits: {max_pages: 15, max_mb: 25}
+css: "table.pt td{padding:4pt 0}"
+checks: {must_include: ["CHF 34,700", "3 September 2027", "GESDA-RFP-2026-456", "WCAG 2.2"]}
+pages:
+  - type: cover
+    kick: "Proposal · GESDA-RFP-2026-456 · New GESDA Website"
+    title: "One home for the future, ==easy to run.=="
+    lines:
+      - {t: "One home", c: orange, size: 66}
+      - {t: "for the future,", c: orange, size: 66}
+      - {t: "easy to run.", c: navy, it: true, size: 78, style: "margin-top:6pt"}
+    top: 196
+    sub_top: 520
+    sub: "A new gesda.global that brings the initiatives together in one documented design system, built on WordPress without Elementor, so GESDA’s team can publish without technical help."
+    for: "GESDA · Geneva Science and Diplomacy Anticipator Foundation<br>Attn. Elena Torres, Internal Communications &amp; Knowledge Manager"
+    date: December 2026
+    objects:
+      - {icon: premium-front/sphere, style: "left:462pt;top:36pt;width:84pt;transform:rotate(8deg)"}
+      - {icon: premium-front/puzzle, style: "left:56pt;top:430pt;width:62pt;transform:rotate(-10deg)"}
+  - type: letter
+    id: letter
+    kick: Cover letter and executive summary
+    h: "Fewer separate pages, ==one site GESDA can run.=="
+    salutation: "Dear Elena Torres and the GESDA team,"
+    size: 9.4pt
+    esign: true
+    sign_lines: ["julio@twoandhuman.com · +54 381 509 8972 · twoandhuman.com", "Mariam Neme · Co-founder, TWO&amp;HUMAN"]
+    paragraphs:
+      - "TWO&amp;HUMAN is a web and marketing studio founded in 2026 in San Miguel de Tucumán, Argentina, by Julio Briones and Mariam Neme. We propose to rebuild gesda.global as one clear and secure site that brings the Anticipatory Leadership Programmes, Portal to Anticipation and Compass together, linked to the Radar, and that GESDA’s team can run without technical help."
+      - "Our approach: rebuild the existing WordPress instance with the native block editor, a custom block theme and locked patterns instead of Elementor. Every page style comes from one documented design system of tokens, components and templates, handed over in full so GESDA can maintain and develop the site independently (pages {{page:design}} and {{page:technical}})."
+      - "We follow your fixed dates: design concepts and approval in April, development in May and June, migration and testing in July and August, launch on 3 September 2027, then six months of support and warranty (page {{page:plan}})."
+      - "On experience we are direct: we have no comparable delivered website to link to and cannot offer the two client references requested (page {{page:experience}}). We offer milestone payments, a final payment only after the support period and full ownership of code and files."
+      - "Fixed price: **CHF 34,700**, with no required recurring costs (page {{page:price}})."
+  - type: matrix
+    id: overview
+    kick: Provider overview
+    h: "Who we are, ==in the RFP’s order.=="
+    icon: file-text
+    columns: [Item, Response]
+    last_right: false
+    rows:
+      - ["**Provider name**", "TWO&amp;HUMAN (trading name; the studio is not yet incorporated)"]
+      - ["**Principal contact**", "Julio Briones, Co-founder · julio@twoandhuman.com · +54 381 509 8972"]
+      - ["**Location**", "San Miguel de Tucumán, Argentina; remote studio working in English and Spanish"]
+      - ["**Website**", "twoandhuman.com"]
+      - ["**Founding date**", "2026"]
+      - ["**Size**", "Two people: the co-founders, Julio Briones and Mariam Neme"]
+      - ["**Areas of specialisation**", "WordPress and headless websites, design systems, accessibility to WCAG 2.2 AA, content migration and SEO, analytics, brand and content strategy"]
+      - ["**Consortium**", "Not applicable: a single provider, with no subcontractors"]
+  - type: cards
+    id: experience
+    kick: Relevant experience and references
+    h: "No references yet, ==so we offer safeguards.=="
+    icon: tick
+    cols: 3
+    items:
+      - ["Comparable projects", "TWO&amp;HUMAN was founded in 2026 and has no delivered website comparable to this project that we can link to. We prefer to say so plainly.", Honest answer]
+      - ["Client references", "We cannot provide the two client references for comparable projects that the RFP requests.", Honest answer]
+      - ["Founders’ experience", "Julio has coordinated marketing deliverables, revisions and quality control for international B2B and B2C clients. Mariam leads web development, integrations, accessibility and analytics.", Individual]
+      - ["What GESDA can check", "The design direction and concept on pages {{page:design}} and {{page:moodboard}}, the technical approach and, at the shortlist stage, a live walk-through of the editing approach.", Evidence]
+      - ["Payments follow approval", "Each payment is tied to a milestone GESDA approves; the last 10 % is paid only after the six-month support period.", Safeguard]
+      - ["No lock-in", "Open-source code, accounts and files in GESDA’s name and a documented system any provider can continue.", Ownership]
+  - type: cards
+    id: design
+    kick: Design direction
+    h: "One system, ==many initiatives.=="
+    cols: 3
+    items:
+      - ["Approach", "Briefings with each initiative team and the audit first; then two design directions with mood boards, a refinement round within the three-proposal limit and one documented system.", Research first]
+      - ["What we would keep", "The line Use the Future to Build the Present, the Radar’s 5, 10 and 25-year horizons as an organising idea, and each initiative’s name as a sub-brand within one system.", Continuity]
+      - ["What we would change", "One navigation instead of separate initiative pages, Elementor layouts replaced by native blocks, and the same page types for programmes, events, publications and people.", Simplicity]
+      - ["Four audiences, four doors", "Scientists, diplomats and policy-makers, the private sector and civil society each get an entry point from the homepage to the content that matters to them.", Navigation]
+      - ["Desktop and mobile", "Mobile-first components: navigation folds into search and the four entry points; maps, tables and cards adapt; the same tokens at every breakpoint.", Responsive]
+      - ["Accessible by design", "Contrast, type sizes, focus states and motion settings designed to WCAG 2.2 AA from the first sketch, not fixed at the end.", WCAG 2.2 AA]
+    note_label: "Why these elements:"
+    note: "They are what makes GESDA distinctive across its communities. The audit in March confirms which visual elements of the current pages are strongest; we keep those and document why in the design system."
+  - type: concept
+    id: moodboard
+    kick: Design direction · concept and mood board
+    h: "A homepage ==that opens four doors.=="
+    grid: 1.35fr 1fr
+    cols:
+      - - kind: browser
+          url: gesda.global · concept
+          brand: GESDA
+          nav: [Radar, Initiatives, Summit, Publications, About]
+          cta: Explore the Radar
+          eyebrow: USE THE FUTURE TO BUILD THE PRESENT
+          headline: Anticipating science, for everyone it will affect.
+          sub: One home for the Radar, the initiatives and the Summit, organised for each of GESDA’s communities.
+          cards: [["Scientists", "Contribute to the Radar"], ["Diplomats", "Anticipation briefings"], ["Citizens", "Explore what comes next"]]
+      - - kind: editor
+          url: WordPress · editor view
+          blocks: [["Programme page", "Locked pattern"], ["Event", "Date, place, map pin"], ["Publication", "PDF and summary"]]
+          add: + Add a section from the pattern library
+          badges: ["Design system component"]
+          actions: [Preview, Publish]
+        - kind: promo
+          eyebrow: DESIGN SYSTEM
+          title: Tokens, components, templates
+          text: "One documented library, in design files and in code: colour, type and spacing tokens, components and page templates for desktop and mobile."
+          chips: [Tokens, Components, Templates, Mobile]
+    note: "Concept prepared for this proposal; it is not GESDA material. GESDA’s logo, colours, typefaces and images are applied after the audit, and the final directions follow the briefing sessions."
+  - type: team
+    id: team
+    kick: Team
+    h: "The two people presenting ==are the two delivering.=="
+    julio_role: "Project lead and creative lead · 25% of time, March–September 2027"
+    julio_bio: "Leads briefings, the audit, SEO keyword research, design directions, the review cycle, training and the user manual; GESDA’s single point of contact. Has coordinated marketing deliverables, revisions and quality control for international B2B and B2C clients."
+    mariam_role: "Technical lead · 35% of time, March–September 2027"
+    mariam_bio: "Leads the WordPress architecture, block theme, content types, map and search, migration, testing, accessibility, security, support and the code handover."
+    qa:
+      - ["Is this the team that delivers?", "Yes. Julio and Mariam present and deliver the project, with no subcontractors."]
+      - ["After launch?", "About four hours a month each during the six months of support and warranty."]
+      - ["Working hours?", "Tucumán is four hours behind Geneva in winter and five in summer, with a daily overlap of four to five office hours."]
+  - type: cards
+    id: technical
+    kick: Technical approach
+    h: "WordPress, ==without the friction.=="
+    cols: 3
+    items:
+      - ["Platform", "WordPress, rebuilding the existing instance with the native block editor and a custom block theme, without Elementor. The editor can be locked down so non-technical staff only fill in content.", WordPress]
+      - ["Content model", "Custom post types for programmes, events, publications, people and news, with structured fields instead of free layouts, and locked patterns for every page style.", Structure]
+      - ["Custom-built pages", "Portal to Anticipation, Compass and the programmes become sections of the new site; any tool that must stay custom is embedded through a block or the REST API, keeping future integration open.", Integration]
+      - ["Features", "Interactive map with Leaflet and OpenStreetMap, search across all content types, social sharing and a multilingual-ready setup for future languages.", Open source]
+      - ["Testing and accessibility", "Acceptance criteria agreed with GESDA; current browsers on desktop, iOS and Android; automated and manual checks with keyboard and screen readers to WCAG 2.2 AA.", Quality]
+      - ["Security and data protection", "Few plugins, updates tested on staging, two-factor login, least-privilege roles, activity log and backups; Swiss FADP, with a data processing agreement if we host.", Security]
+  - type: timeline
+    id: plan
+    kick: Project plan
+    h: "Your fixed dates, ==our milestones.=="
+    phases:
+      - ["March", "Kick-off, research and audit", ["Briefings with each initiative team", "Audit of WordPress and custom pages", "SEO keyword research"]]
+      - ["April", "Design concepts and approval", ["Two directions with mood boards", "Refinement round", "Design system approved"]]
+      - ["May–June", "Development", ["Block theme and components", "Content types, map and search", "Initiative sections integrated"]]
+      - ["July–August", "Migration, testing and training", ["Content migrated from GESDA’s database", "Acceptance, accessibility and security tests", "Manual and administrator training"]]
+      - ["3 September", "Launch and support", ["Launch on gesda.global", "Six months of support and warranty", "Handover of code, files and system"]]
+    note: "Dates from RFP section 7.1, all in 2027. Assumes consolidated feedback within five working days and the full content database by early July."
+    kpis: ["Concepts · April", "Design approval · April", "Staging complete · 30 June", "Launch · 3 September 2027"]
+  - type: cards
+    id: dependencies
+    kick: Project plan · dependencies and approvals
+    h: "What we need from GESDA, ==and when.=="
+    cols: 3
+    items:
+      - ["Access in week one", "WordPress administration, code, plugins, themes and files, as section 2.1 of the RFP provides.", March]
+      - ["Brand assets", "Logo files and the typefaces GESDA wants to keep, with licences in GESDA’s name as section 8.1 requires.", March]
+      - ["Decision makers", "One project owner and the initiative leads available for the April design reviews.", April]
+      - ["Review cycle", "Two review rounds per deliverable, consolidated feedback within five working days and written approval to close each stage.", Every stage]
+      - ["Content database", "The full content export by early July for migration and testing; GESDA provides all editorial content.", July]
+      - ["New digital manager", "If recruited in the first quarter, the new manager joins the design reviews and the administrator training.", Q1–Q3]
+  - type: price_table
+    id: price
+    kick: Pricing (CHF)
+    h: "CHF 34,700, ==fixed and itemised.=="
+    tables:
+      - head: ["Fixed price by scope item", CHF]
+        currency: "CHF "
+        total_label: Total fixed price · 694 hours
+        total: 34700
+        rows:
+          - ["Research, briefing and audit", "WordPress site, Radar links and the initiative pages · 50 h", 2500]
+          - ["SEO keyword research", "Keywords by audience and content type · 20 h", 1000]
+          - ["Design concepts", "Up to three proposals, desktop and mobile · 60 h", 3000]
+          - ["Design system and component library", "Tokens, components, page templates and documentation · 80 h", 4000]
+          - ["WordPress rebuild", "Block theme, content types, page styles, map, search and sharing · 200 h", 10000]
+          - ["Initiative pages brought together", "Programmes, Portal to Anticipation and Compass · 60 h", 3000]
+          - ["Content migration", "From GESDA’s content database · 60 h", 3000]
+          - ["Testing and acceptance", "Browsers, devices, accessibility and security · 40 h", 2000]
+          - ["User manual and administrator training", "Written manual and live sessions · 24 h", 1200]
+          - ["Project management", "Milestones, reviews and reporting · 40 h", 2000]
+          - ["Support and maintenance, six months", "Administrative and technical support after launch · 48 h", 2400]
+          - ["Handover", "Source code, design files and the documented system · 12 h", 600]
+    note: "Warranty: defects corrected for six months after launch, included in the price. Prices in Swiss francs, fixed for the scope in the RFP."
+  - type: matrix
+    id: terms
+    kick: Pricing · rates, recurring costs and payments
+    h: "No required subscriptions, ==payments by milestone.=="
+    columns: [Item, Price]
+    last_right: false
+    rows:
+      - ["**Day rate for additional work**", "CHF 400 a day (8 hours), or CHF 50 an hour; always quoted in writing first"]
+      - ["**Recurring costs, year 1**", "CHF 0 required: WordPress and the proposed plugins are free and open source"]
+      - ["**Recurring costs, year 2 onwards**", "CHF 0 required; any paid plugin GESDA chooses is billed at cost, in its name"]
+      - ["**Typefaces**", "Open-source typefaces at no cost; any commercial licence quoted before purchase, in GESDA’s name"]
+      - ["**Option · maintenance after support**", "CHF 300 a month (6 hours): updates, backups, monitoring and support"]
+      - ["**Option · hosting**", "Managed WordPress hosting in a Swiss data centre, contracted in GESDA’s name and billed at cost"]
+      - ["**Payment schedule**", "20 % at contract and kick-off (CHF 6,940) · 20 % at design approval (CHF 6,940) · 25 % at development complete (CHF 8,675) · 25 % at launch (CHF 8,675) · 10 % at the end of support (CHF 3,470)"]
+    note: "Options are priced separately and are not part of the fixed price. Proposal valid for 90 days."
+  - type: close
+    id: close
+    kick: Terms and next steps
+    h: "Ready for kick-off ==in March 2027.=="
+    rows:
+      - ["RFP", "GESDA-RFP-2026-456"]
+      - ["Fixed price", "CHF 34,700"]
+      - ["Launch", "3 September 2027"]
+      - ["Support and warranty", "Six months each, included"]
+      - ["Intellectual property", "Deliverables GESDA’s on full payment; open-source licences disclosed"]
+      - ["Confidentiality", "Accepted, with an NDA before detailed content is shared"]
+      - ["Data protection", "Swiss FADP; data processing agreement where required"]
+      - ["Code of conduct", "FDFA Code of Conduct for Contractual Partners accepted"]
+      - ["Governing law", "Swiss law, courts of Geneva"]
+      - ["Signature", "<span style=\"font:italic 700 13pt Georgia,serif\">Julio Briones</span> · Co-founder · electronic signature"]
+    next:
+      - [Shortlist, "Online presentation of the technical approach and plan, 8–12 February."]
+      - [Kick-off, "Briefings and audit in the first weeks of March."]
+      - [Launch, "A site GESDA’s team runs on its own from 3 September 2027."]

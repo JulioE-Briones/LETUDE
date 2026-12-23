@@ -1,0 +1,182 @@
+id: mob-museum-pr
+client: The Mob Museum — National Museum of Organized Crime and Law Enforcement (Las Vegas, NV; 501(c)(3))
+title: RFP Public Relations, Creator Relations and Brand Communications
+ref: RFP emitido el 11/12/2026 (sin número)
+status: ready
+mode: standard
+deadline: 2027-01-08 17:00 America/Los_Angeles
+submit:
+  channel: email
+  to: pr@themobmuseum.org
+  subject: The Mob Museum RFP — PR, Creator Relations and Brand Communications
+  format: PDF o link a presentación online (RFP §12)
+  notes: A la atención de Ashley Miller, VP of Marketing & Communications
+sources:
+- doc: RFP publicado en themobmuseum.org (comunicado 'The Mob Museum Publishes RFP')
+  where: zip 23/12 04-MobMuseum/mob.txt
+  read: '2026-12-23'
+  notes: §1–12; fechas en la tabla inicial
+- doc: Gmail hilo 1a298a1cdb519a61
+  where: Julio 21/12 → pr@; respuesta Mikayla Jones 21/12 (cc amiller@)
+  read: '2026-12-23'
+  notes: '''We are open to proposals from remote teams; however, it is our preference to hire an agency with a Las Vegas presence.'''
+- doc: Brief 23/12 ficha 04
+  where: upload 23/12
+  read: '2026-12-23'
+  notes: elegir áreas realistas; casos y 3 referencias pendientes de Julio
+budget:
+  amount: no publicado
+  currency: USD
+  usd: 60000
+  notes: precio por nivel de servicio, retainer mensual (§9)
+eligibility:
+  foreign_ok: true
+  evidence: 'Mikayla Jones 21/12: abiertos a equipos remotos; RFP §5: oficina o representante en Las Vegas ''strongly preferred'''
+  blockers: []
+format_limits:
+  max_pages: null
+  max_mb: null
+  language: en
+  order: RFP §6 (13 puntos)
+  forms: []
+mandatory:
+- id: '6.1'
+  text: 'Agency overview: background, ownership, locations, capabilities, reasons'
+  source: §6
+  status: ok
+  page: overview
+- id: '6.2'
+  text: 'Case studies: 2–3 ejemplos con objetivos, estrategia, ejecución, resultados, medición y aprendizajes'
+  source: §6
+  status: gap
+  page: cases
+- id: '6.3'
+  text: 'Proposed strategy: modelo de negocio, posicionamiento, competencia, públicos, oportunidades; qué desafiaríamos'
+  source: §6
+  status: ok
+  page: assessment, challenge
+- id: '6.4'
+  text: 90-day launch plan
+  source: §6
+  status: ok
+  page: launch
+- id: '6.5'
+  text: Creator shortlist de 3–5 creadores (si se propone 3B)
+  source: §6
+  status: gap
+  page: creators
+- id: '6.6'
+  text: Discoverability audit approach (si se propone 3E)
+  source: §6
+  status: ok
+  page: audit
+- id: '6.7'
+  text: 'Measurement plan: reporte de muestra y KPIs con fuentes y limitaciones'
+  source: §6, §8
+  status: ok
+  page: kpis, sample
+- id: '6.8'
+  text: 'Team and account structure: personas, roles, dedicación, supervisión, escalamiento, continuidad'
+  source: §6, §5
+  status: ok
+  page: team
+- id: '6.9'
+  text: 'Work plan and deliverables: cadencia, outreach, aprobaciones, niveles de servicio'
+  source: §6, §7
+  status: ok
+  page: workplan
+- id: '6.10'
+  text: AI and data governance
+  source: §6, §4
+  status: ok
+  page: ai
+- id: '6.11'
+  text: Fees and budget por nivel, costos separados según §9
+  source: §6, §9
+  status: ok
+  page: fees, costs
+- id: '6.12'
+  text: 'References: tres clientes actuales o recientes con permiso de contacto'
+  source: §6
+  status: gap
+  page: close
+- id: '6.13'
+  text: Contract terms y excepciones (plazo, rescisión, pago, seguros)
+  source: §6
+  status: ok
+  page: close
+- id: '5'
+  text: Declarar conflictos de interés
+  source: §5
+  status: ok
+  page: overview
+evaluation:
+- criterion: Strategic thinking and understanding of The Mob Museum
+  weight: 15%
+- criterion: Media relations strength and quality of relationships
+  weight: 15%
+- criterion: Creator strategy, execution, and commercial rigor
+  weight: 15%
+- criterion: Digital discoverability, integrated content, and future readiness
+  weight: 15%
+- criterion: Relevant experience and demonstrated results
+  weight: 10%
+- criterion: Measurement and business accountability
+  weight: 10%
+- criterion: Team quality, senior attention, and working style
+  weight: 10%
+- criterion: Fee structure and value
+  weight: 10%
+key_facts:
+- 'Fechas: preguntas 23/12/2026; respuestas 28/12; entrega 8/1/2027; finalistas 26–29/1; selección 1/2; inicio 16/2/2027; contrato inicial 12 meses (tabla del RFP)'
+- Museo 501(c)(3) en 300 Stewart Avenue, a pasos de Fremont Street; incluye The Underground (speakeasy y destilería) (pie del sitio)
+- 'Recursos visibles en el sitio: Battle for Las Vegas (archivo digital), podcast Inside the Life, sitios de Prohibition y St. Valentine''s Day Massacre, Nickname Generator, educación
+  y alcance a adultos mayores, eventos privados y bodas (navegación del sitio)'
+- 'Alianza reciente con Las Vegas-Clark County Library District: ''Art of the Mob: The LeRoy Neiman Portraits'' (enlace del comunicado)'
+- 'RFP §3C: no glamorizar el crimen organizado, no trivializar la violencia ni olvidar a las víctimas'
+- 'RFP §3E: no garantizar rankings ni respuestas de IA; §3F: no atribuir causalidad sin evidencia'
+differentiators:
+- Foco declarado en 3D, 3E y 3F (+ apoyo a 3C) y opción 3B, explicando por qué no lideramos 3A ni 3G
+- Auditoría de descubribilidad repetible (mismas preguntas, mismas herramientas, mismas fechas) con limitaciones explícitas
+- Equipo bilingüe inglés/español para búsquedas y creadores en español
+- Control de 90 días con salida a 30 días
+risks:
+- 'Sin presencia en Las Vegas (preferencia fuerte) y sin relaciones establecidas con medios locales: puntaje bajo en ''media relations'' (15 %)'
+- 'Sin casos ni referencias (6.2 y 6.12): puntaje bajo en ''relevant experience'' (10 %)'
+- 'Shortlist de creadores con perfiles tipo, sin nombres: incumplimiento parcial de 6.5 (no se nombran creadores sin verificar sus datos y tarifas)'
+- 'Preguntas cerraban el 23/12 (hoy); respuestas el 28/12: revisar antes de enviar'
+pending_for_julio:
+- 'Precios: Opción A USD 3.900/mes (65 h), Opción B USD 5.700/mes (95 h), plan de crisis USD 2.400 (40 h), extra USD 60/h'
+- 'Disponibilidad comprometida para urgencias: 2 h en horario hábil del Pacífico y 4 h fuera de él, 7 días'
+- 'Herramientas de IA a declarar (se nombran ChatGPT, Claude o Gemini en planes empresariales como ejemplo): confirmar cuáles se usan'
+- 'Seguros: el PDF dice que no tenemos pólizas y que cualquier cobertura se cotiza antes del contrato; confirmar'
+- 'Casos y 3 referencias: no hay; el PDF lo dice con franqueza'
+- 'Viajes: ninguno incluido; visita presencial solo con aprobación escrita y al costo'
+- Revisar las respuestas a preguntas del 28/12 antes de enviar
+triage:
+  scores:
+    eligibility: 2
+    service_fit: 2
+    budget_value: 2
+    experience_gap: 0
+    capacity: 2
+    evaluation_fit: 1
+    competitiveness: 1
+    contract_risk: 2
+    time: 3
+  blockers: []
+  result:
+    score: 15/27
+    priority: Media
+    mode_suggested: standard
+    blockers: []
+    missing: []
+    deadline_tucuman: Fri 08/01 22:00
+    days_left: 16.8
+pricing:
+  basis: USD 60/h
+  hours: 95
+  total: 68400
+  approved_by_julio: false
+log:
+- 2026-12-23 · ficha desde el RFP, Gmail y brief 23/12; propuesta editorial carta armada con 3D, 3E, 3F (+3C) y opción 3B; falta OK de Julio en precios y compromisos

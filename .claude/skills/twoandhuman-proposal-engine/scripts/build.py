@@ -42,7 +42,9 @@ def content_checks(spec, kb, html):
             warn.append(f"p{i}: más de 4 estadísticas")
     text = plain(html)
     for w in kb.get("forbidden_in_pdf", []) + spec.get("checks", {}).get("forbidden", []):
-        if re.search(r"(?<![\w-])" + re.escape(w) + r"(?![\w-])", text, re.I):
+        # marcadores en mayúsculas (TODO, TBD, VERIFICAR) se buscan tal cual: en español "todo" y "verificar" son palabras normales
+        flags = 0 if (w.isupper() and len(w) > 1) else re.I
+        if re.search(r"(?<![\w-])" + re.escape(w) + r"(?![\w-])", text, flags):
             err.append(f'Texto prohibido en el PDF: "{w}"')
     for w in spec.get("checks", {}).get("must_include", []):
         if w not in text:

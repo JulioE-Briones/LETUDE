@@ -1,0 +1,150 @@
+id: apromar-pleca-2027
+client: APROMAR — Asociación Empresarial de Acuicultura de España (OP-30), Chiclana, Cádiz
+title: Desarrollo durante 2027 del Plan Estratégico de Comunicación de Acuicultura (PLECA) — Etapa 2
+ref: Documento Base PLECA 2027 (sin número)
+status: ready
+mode: standard
+deadline: 2026-12-28 14:00 Europe/Madrid
+submit:
+  channel: email
+  to: garazi@apromar.es
+  subject: Propuesta Plan de Comunicación 2027 – TWO&HUMAN (no exigido)
+  format: PDF; sin formato ni extensión exigidos (Documento Base p.6)
+  notes: Oferta en español. Valoran síntesis y concreción.
+sources:
+- doc: Documento Base PLECA 2027 (6 págs.)
+  where: zip 23/12 01-APROMAR/apromar-documento-base.pdf
+  read: '2026-12-23'
+  notes: alcance p.3–5, presupuesto y cronograma p.5–6, envío p.6
+- doc: Gmail hilo 1a28e56c29fa4a61
+  where: Julio → garazi@apromar.es 19/12; respuesta 21/12
+  read: '2026-12-23'
+  notes: 'Garazi Rodríguez: ''Por supuesto que aceptamos propuestas.'' Trata de usted.'
+- doc: Brief PROPUESTAS-PENDIENTES-2026-12-23.pdf, ficha 01
+  where: upload 23/12
+  read: '2026-12-23'
+  notes: pide español de España con tú; Julio define honorarios
+budget:
+  amount: 2.290.000–2.330.000 € (IVA no incluido)
+  currency: EUR
+  usd: 2500000
+  notes: 'Documento Base p.6: ~1.000.000 € medios masivos (TV), ~1.120.000 € comunicación, ~170.000 € acciones locales levante/noroeste/sur'
+eligibility:
+  foreign_ok: true
+  evidence: 'Garazi 21/12: aceptan propuestas de estudios externos remotos; Documento Base sin requisitos legales'
+  blockers: []
+format_limits:
+  max_pages: null
+  max_mb: null
+  language: es
+  order: 'libre; brief: reto → estrategia → plan → cronograma → presupuesto → experiencia'
+  forms: []
+mandatory:
+- id: 4.a-c
+  text: 'Plan estratégico y táctico 2027: poner en valor el pescado de acuicultura española, posicionarlo como rico, saludable, seguro y sostenible, y seguir aumentando la notoriedad
+    de la actividad'
+  source: Documento Base p.4
+  status: ok
+  page: reto, estrategia
+- id: 4.ind1
+  text: 'Territorios: sabor (normalizador), frescura y cercanía, aporte nutricional, seguridad, disponibilidad, sostenibilidad'
+  source: p.4
+  status: ok
+  page: estrategia
+- id: 4.ind2
+  text: Comunicación masiva con nuevo spot 2027; líneas maestras del plan de medios masivo
+  source: p.4–5
+  status: ok
+  page: medios
+- id: 4.ind3-4
+  text: Público masivo >25 años que consume, compra o recomienda pescado; públicos cualitativos
+  source: p.4
+  status: ok
+  page: publicos
+- id: 4.ind6
+  text: Tener en cuenta lo hecho desde 2020 (web, blog ECLOS, RRSS, YouTube)
+  source: p.5
+  status: ok
+  page: reto, plan
+- id: 4.plan
+  text: 'Plan de acción mínimo: estrategia digital, eventos y RRPP, formativas/informativas, plan de medios de contenidos, plan de medios masivo, acciones locales y comunidades próximas'
+  source: p.5
+  status: ok
+  page: plan
+- id: 4.extra
+  text: Maquetación y presentación de la memoria de sostenibilidad 2027; acciones locales levante/noroeste/sur (lista); seminario profesional
+  source: p.5
+  status: ok
+  page: locales
+- id: '5'
+  text: Calendario general 2027 con refuerzo en primavera y otoño; distribución presupuestaria dentro de 2.290.000–2.330.000 € sin IVA
+  source: p.6
+  status: ok
+  page: cronograma, presupuesto
+- id: '6'
+  text: Breve referencia a la experiencia previa del proveedor (se valora)
+  source: p.6
+  status: ok
+  page: equipo
+evaluation:
+- criterion: Innovación de la propuesta
+  weight: sin peso
+- criterion: Síntesis y concreción de las acciones
+  weight: sin peso
+- criterion: Breve referencia a la experiencia previa
+  weight: sin peso
+- criterion: Cronograma
+  weight: sin peso
+- criterion: Presupuesto dentro de los límites
+  weight: sin peso
+key_facts:
+- El 98 % de los españoles dice no conocer el término acuicultura (pregunta espontánea); 1 de cada 3 desconoce por completo la actividad (Documento Base p.2)
+- 'PLECA desde 2019; Etapa 1: credibilidad, conocimiento, imagen (web acuiculturadeespana.es, RRSS, prescriptores, comité científico, memoria de sostenibilidad, campaña en medios de
+  gran alcance) (p.2–3)'
+- '2025–2026: campaña en medios masivos con el mensaje ''necesitamos la acuicultura para que todos podamos seguir comiendo pescado'' (p.3)'
+- '2027: el foco pasa de la actividad al producto; no busca demanda directa sino cambiar la percepción (p.4)'
+- Ámbito España, febrero–diciembre 2027 (p.4)
+differentiators:
+- 'Plataforma creativa ''Sin letra pequeña'': transparencia como antídoto del prejuicio, coherente con la memoria de sostenibilidad'
+- Estudio de percepción con dos olas (antes y después) para medir el cambio de percepción, que es el objetivo declarado
+- Proveedores en España facturan directo a APROMAR, sin recargo; honorarios de agencia separados y por horas
+risks:
+- 'Escala: 2,3 M€ con equipo de 2 personas remoto; dependemos de central de medios, productora y agencia de eventos en España (sin nombres todavía)'
+- Sin casos ni referencias; experiencia previa solo individual de los fundadores
+- 'Trato: el brief pide tú; Garazi y el Documento Base usan usted. Se usó tú/vosotros según el brief'
+- 'Declaraciones nutricionales y de salud sujetas al Reglamento (CE) 1924/2006: se validan con el comité científico'
+pending_for_julio:
+- 'Honorarios: 2.200 h × 55 €/h = 121.000 € (equivalente aproximado a USD 60/h); aprobar o cambiar'
+- Total propuesto 2.310.000 € sin IVA (incluye reserva de 20.000 € con aprobación previa); aprobar reparto
+- Aprobar que central de medios, productora y proveedores de eventos/acciones locales se contraten y facturen directo a APROMAR (sin recargo)
+- 'Capacidad: 200 h/mes de feb a dic 2027 para los dos fundadores; confirmar compatibilidad con otros proyectos'
+- Datos legales para factura (razón social, NIF/CUIT, domicilio) si adjudican
+- Confirmar trato tú/vosotros (brief) o usted (como escribe Garazi)
+triage:
+  scores:
+    eligibility: 3
+    service_fit: 2
+    budget_value: 3
+    experience_gap: 0
+    capacity: 1
+    evaluation_fit: 2
+    competitiveness: 1
+    contract_risk: 2
+    time: 1
+  blockers: []
+  result:
+    score: 15/27
+    priority: Media
+    mode_suggested: standard
+    blockers: []
+    missing: []
+    deadline_tucuman: Mon 28/12 10:00
+    days_left: 5.3
+pricing:
+  basis: honorarios 2.200 h × 55 €/h; resto al costo de terceros
+  hours: 2200
+  total: 2310000
+  approved_by_julio: false
+log:
+- 2026-12-23 · ficha desde Documento Base, Gmail y brief 23/12; propuesta editorial A4 en español armada; falta OK de Julio (honorarios, reparto, trato) antes del envío del 28/12 10:00
+  Tucumán
