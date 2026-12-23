@@ -2,7 +2,7 @@ id: gesda-website
 client: GESDA — Geneva Science and Diplomacy Anticipator Foundation (Ginebra, Suiza)
 title: Request for Proposal — Design, Development & Delivery of new GESDA Website
 ref: GESDA-RFP-2026-456
-status: ready
+status: approved
 mode: standard
 deadline: 2027-01-15 23:59 Europe/Zurich
 submit:
@@ -137,6 +137,7 @@ pricing:
   basis: CHF 50/h (≈ USD 60/h)
   hours: 694
   total: 34700
-  approved_by_julio: false
+  approved_by_julio: true
 log:
 - 2026-12-23 · ficha desde el RFP y brief 23/12; propuesta editorial A4 en inglés armada en el orden de §4 más enfoque técnico, plan y precio; falta OK de Julio en precio y CV
+- "2026-12-23 · Julio aprobó la propuesta y los precios; la envía él por mail"

@@ -2,7 +2,7 @@ id: mob-museum-pr
 client: The Mob Museum — National Museum of Organized Crime and Law Enforcement (Las Vegas, NV; 501(c)(3))
 title: RFP Public Relations, Creator Relations and Brand Communications
 ref: RFP emitido el 11/12/2026 (sin número)
-status: ready
+status: approved
 mode: standard
 deadline: 2027-01-08 17:00 America/Los_Angeles
 submit:
@@ -177,6 +177,7 @@ pricing:
   basis: USD 60/h
   hours: 95
   total: 68400
-  approved_by_julio: false
+  approved_by_julio: true
 log:
 - 2026-12-23 · ficha desde el RFP, Gmail y brief 23/12; propuesta editorial carta armada con 3D, 3E, 3F (+3C) y opción 3B; falta OK de Julio en precios y compromisos
+- "2026-12-23 · Julio aprobó la propuesta y los precios; la envía él por mail"
