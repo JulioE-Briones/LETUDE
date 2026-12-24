@@ -1,0 +1,363 @@
+# SRP · Tender Document for a New Society Website · estilo editorial. Ficha: opportunity.yaml. Orden de la especificación (§3–16).
+slug: srp-uk
+title: Proposal — TWO&HUMAN × Society for Radiological Protection · New Society Website
+foot: Society for Radiological Protection · New Society Website
+pdf: TWO_HUMAN_SRP_New_Society_Website_Proposal.pdf
+lang: en
+format: a4
+style: editorial
+limits: {max_mb: 25}
+css: "table.pt td{padding:3.5pt 0}"
+checks: {must_include: ["£42,780", "ukrpc.org.uk", "WCAG 2.2", "London"]}
+pages:
+  - type: cover
+    kick: "Proposal · New SRP Website"
+    title: "One secure home ==for the Society.=="
+    lines:
+      - {t: "One secure", c: orange, size: 66}
+      - {t: "home for", c: orange, size: 66}
+      - {t: "the Society.", c: navy, it: true, size: 78, style: "margin-top:6pt"}
+    top: 196
+    sub_top: 520
+    sub: "A new srp-uk.org and ukrpc.org.uk on one WordPress network hosted in London, with a member area, documents, forms and events that SRP’s own team can run, launched for the Annual Conference in May 2027."
+    for: "Society for Radiological Protection<br>Attn. Chair of the IT Committee"
+    date: December 2026
+    objects:
+      - {icon: premium-front/sheild, style: "left:462pt;top:36pt;width:80pt;transform:rotate(8deg)"}
+      - {icon: premium-front/folder, style: "left:56pt;top:430pt;width:62pt;transform:rotate(-10deg)"}
+  - type: letter
+    id: letter
+    kick: Cover letter and summary
+    h: "Everything the Society needs, ==in one place it owns.=="
+    salutation: "Dear Chair of the IT Committee and members of the IT Working Group,"
+    size: 9.3pt
+    esign: true
+    sign_lines: ["julio@twoandhuman.com · +54 381 509 8972 · twoandhuman.com", "Mariam Neme · Co-founder, TWO&amp;HUMAN"]
+    paragraphs:
+      - "TWO&amp;HUMAN is a web and marketing studio founded in 2026 in San Miguel de Tucumán, Argentina, by Julio Briones and Mariam Neme. We propose to replace SRP’s website with a secure, accessible WordPress network, hosted in London and owned by the Society: the main site, a new Radiation Protection Council site, an events microsite and room for topic microsites."
+      - "It meets the specification point by point (pages {{page:functional-1}}–{{page:nonfunctional}}): roles that let committee chairs update their own pages, a member area with CPD, application forms that applicants can save and resume, a document library that keeps file names and respects permissions, and an events system with Stripe, invoices and automatic certificates."
+      - "Migration counts for 20 %, so we treat it as its own workstream: an inventory SRP approves, scripted imports that keep names and access levels, item-by-item checks, redirects from every old address and the old site kept as a fallback (page {{page:migration}})."
+      - "The main site, RPC site, member area and documents go live in the first week of May, ahead of the Annual Conference, and the events microsite follows in July (page {{page:plan}}). On references we are direct: we cannot yet list comparable websites or referees (page {{page:experience}})."
+      - "Build price: **£42,780**, within the £30–50k budget and paid in two parts as the tender sets out. Maintenance is priced separately (pages {{page:price}}–{{page:maintenance}})."
+  - type: matrix
+    id: problems
+    kick: Objectives · what the new site fixes
+    h: "Today’s problems, ==each with an answer.=="
+    icon: tick
+    columns: [Problem on the current site, What changes]
+    last_right: false
+    rows:
+      - ["**Security risks**", "A maintained open-source platform, updates tested on a staging copy, two-factor login for staff and vulnerability testing before launch"]
+      - ["**No update options**", "Core and plugins updated every month under maintenance; nothing depends on an abandoned product"]
+      - ["**Poor mobile experience**", "Mobile-first templates tested on phones and tablets, with the login always visible"]
+      - ["**Limited search**", "Separate searches for the website and the documents, by name, keyword and date, filtered by permissions"]
+      - ["**Document names lost, slow uploads**", "Original file names kept; bulk upload with keywords and access level set in one step"]
+      - ["**Videos need a third-party platform**", "Videos uploaded straight to the site and played in the accessible built-in player"]
+      - ["**Limited image editing**", "Crop and edit inside the editor; large images reduced automatically on upload"]
+      - ["**No user roles or shared responsibility**", "Roles and page-level rights, so committee chairs update the pages that belong to them"]
+  - type: cards
+    id: technical
+    kick: Technical approach · platform
+    h: "WordPress, ==one network, owned by SRP.=="
+    cols: 3
+    items:
+      - ["WordPress multisite", "One installation runs srp-uk.org, the events microsite, future topic microsites and ukrpc.org.uk, sharing code, roles and security updates.", Platform]
+      - ["Why WordPress", "Open source, widely supported in the UK and easy for non-technical editors. It is not tied to us: any WordPress developer can take it over.", No lock-in]
+      - ["Few plugins, custom where it matters", "Gravity Forms for forms and Stripe, plus free plugins. Member, document and events features are our own code, owned by SRP.", Maintainability]
+      - ["One account per person", "Members use one login across the main site and the events microsite. Staff accounts use two-factor authentication.", Identity]
+      - ["Hosted in London", "Managed WordPress hosting in a London data centre, with a staging copy, daily backups and a 99.9 % uptime commitment (page {{page:hosting}}).", UK hosting]
+      - ["Built to grow", "New microsites such as Careers or Electromagnetic radiation are created from a content template and linked from the main site.", Microsites]
+    note_label: "Content stays SRP’s:"
+    note: "most current content and branding is kept, as the tender asks. The Careers microsite stays where it is and is linked from the main navigation."
+  - type: matrix
+    id: functional-1
+    kick: Functional requirements · members, forms and documents
+    h: "Point by point, ==sections 5 and 6.=="
+    icon: false
+    columns: [Requirement, How we meet it]
+    last_right: false
+    rows:
+      - ["**Easy CMS for non-technical staff**", "WordPress block editor with locked SRP page patterns: staff fill in content, not layouts"]
+      - ["**Roles and permissions (RBAC)**", "Roles for administrators, editors, committee chairs, assessors, reviewers, event managers and members; page-level rights edited from one screen"]
+      - ["**Member login and member-only content**", "Personal accounts; members-only pages, news and documents are hidden from search engines and AI crawlers"]
+      - ["**Members update their details, including EDI**", "Profile page with contact details, grade and optional EDI questions; EDI answers visible only to named administrators"]
+      - ["**Option · full membership database**", "Priced separately: membership records with financial information, renewals and Stripe payments, so the separate database can be retired"]
+      - ["**Membership and registration forms**", "Electronic forms with uploads; assessors work from a queue with status; the two processes share data so they can be linked more closely"]
+      - ["**Save and resume for non-members**", "Applicants without an account save a partial application and get a private link by email; kept for a period SRP sets"]
+      - ["**Document management**", "Website library (recommended over SharePoint): access level per document, original file names kept, bulk upload by permission"]
+      - ["**Keywords and document search**", "Administrators add keywords at any time; search by name, part of a name, keyword and date; results respect permissions and are paginated"]
+      - ["**Separate website search**", "Independent search across pages, news and events, with the same filters and permission rules"]
+      - ["**Action monitor log**", "Every change logged with who and when, searchable by person, date and action; kept 12 months by default (minimum 3)"]
+      - ["**CPD**", "Annual CPD declaration and record uploads in each member’s account; existing records migrated"]
+    note: "SharePoint can be linked instead if SRP prefers. We recommend the website library: members need no Microsoft accounts and the same roles control pages and documents."
+  - type: matrix
+    id: functional-2
+    kick: Functional requirements · events, analytics and content
+    h: "Events, reporting ==and everyday publishing.=="
+    icon: false
+    columns: [Requirement, How we meet it]
+    last_right: false
+    rows:
+      - ["**Events microsite**", "One microsite per event with its own pages and menus, in SRP branding plus an accent and banner for each conference"]
+      - ["**Bookings with options**", "Registration, accommodation, conference meals and sub-events chosen together and paid in one Stripe checkout, with customised receipts"]
+      - ["**Abstracts**", "Submission form, a reviewer role with scoring and decisions emailed to authors"]
+      - ["**Invoices and VAT receipts**", "Generated automatically as numbered PDFs with SRP’s details"]
+      - ["**Managing bookings**", "Download bookings to a spreadsheet (CSV or Excel); event managers cancel or delete bookings, with every action logged"]
+      - ["**Attendance and certificates**", "Attendance recorded on a phone or laptop; the certificate is created and emailed automatically once the delegate submits feedback"]
+      - ["**Analytics and reporting**", "Page views, downloads, searches, applications and event registrations, plus member engagement and usage trends; CSV export; Matomo on SRP’s own server (UK GDPR)"]
+      - ["**News pages**", "Unlimited images with text, cropping and editing in the editor, automatic downsizing of large images on upload"]
+      - ["**Video**", "Videos uploaded directly and played in the accessible built-in player, with captions"]
+      - ["**Archives**", "Events, webinars and news archives kept and migrated, filterable by year and topic"]
+      - ["**Stripe payments**", "For events, membership and professional registration; card data never stored on SRP’s server"]
+      - ["**Plugins and ongoing costs**", "Every plugin and its cost listed on page {{page:options}}"]
+  - type: concept
+    id: concepts
+    kick: Concept · main site, member area and documents
+    h: "Login always in sight, ==documents one search away.=="
+    grid: 1.35fr 1fr
+    cols:
+      - - kind: browser
+          url: srp-uk.org · concept
+          brand: SRP
+          nav: [About, Membership, Registration, Events, Resources]
+          cta: Log in
+          eyebrow: SOCIETY FOR RADIOLOGICAL PROTECTION
+          headline: Protecting people and the environment from radiation.
+          sub: Routes for members, radiation protection professionals and the public, including teachers and students.
+          cards: [["Members", "Documents, CPD and bookings"], ["Professionals", "Join or register"], ["Public", "Radiation explained"]]
+      - - kind: list
+          url: Document library · members view
+          search: dose limits guidance
+          chips: [Society documents, Presentations, 2024–2026, Members only]
+          rows: [["Sample guidance note.pdf", "Members · keyword: dose"], ["Sample conference talk.pptx", "Public · 2025"], ["Sample committee minutes.docx", "Council only"]]
+        - kind: editor
+          url: WordPress · committee chair view
+          blocks: [["Committee page", "You can edit this page"], ["News item", "Images cropped on upload"]]
+          add: + Add a section from the SRP patterns
+          badges: ["Role: committee chair"]
+          actions: [Preview, Publish]
+    note: "Concept prepared for this proposal, with sample text; it is not SRP material. The final design applies the SRP Style Guide, logo and colours."
+  - type: concept
+    id: concepts-2
+    kick: Concept · applications and events
+    h: "Applications that wait ==and events that run themselves.=="
+    grid: 1fr 1fr
+    cols:
+      - - kind: form
+          eyebrow: PROFESSIONAL REGISTRATION
+          title: Application · step 2 of 4
+          fields: [Current role and employer, Years in radiation protection, Supporting statement]
+          upload: Upload CV and evidence (PDF)
+          consent: I agree to SRP processing this application
+          submit: Save and continue later
+          note: A private link to resume is sent by email
+      - - kind: promo
+          eyebrow: ANNUAL CONFERENCE · SAMPLE
+          title: Your booking
+          text: "Full registration, two nights’ accommodation, conference dinner and one workshop, paid in one Stripe checkout. Invoice and VAT receipt sent by email."
+          chips: [Registration, Accommodation, Dinner, Workshop]
+          cta: Pay securely
+          cta_text: One checkout, one receipt
+        - kind: report
+          eyebrow: EVENT MANAGER · SAMPLE
+          title: After the conference
+          tiles: [["Attendance", "recorded at the door"], ["Feedback", "linked to each booking"], ["Certificates", "emailed automatically"], ["Bookings", "export to Excel"]]
+    note: "Concept with sample content, prepared for this proposal. Forms, booking options and documents are configured with SRP in discovery."
+  - type: matrix
+    id: nonfunctional
+    kick: Non-functional and design requirements
+    h: "Sections 7 and 8, ==line by line.=="
+    icon: false
+    columns: [Requirement, How we meet it]
+    last_right: false
+    rows:
+      - ["**White label**", "No developer branding anywhere on the sites or in the administration screens"]
+      - ["**Uptime of 99.9 %**", "Hosting with a 99.9 % uptime commitment, plus our own uptime monitoring and alerts"]
+      - ["**Scheduled maintenance**", "Announced in advance and done after 18:00 UK time, which falls within our own working day"]
+      - ["**WCAG 2.1 / 2.2 AA**", "Designed and tested to WCAG 2.2 AA (which includes 2.1): automated checks plus keyboard and screen-reader testing; accessibility statement"]
+      - ["**Security and vulnerability report**", "Hardened set-up, two-factor login, least-privilege roles and SSL on every domain; vulnerability test report before launch"]
+      - ["**Private content and AI crawlers**", "Non-public pages and files sit behind login and are served only after a permission check; public pages stay fully open"]
+      - ["**Modern browsers and devices**", "Current Chrome, Edge, Firefox and Safari on desktop, tablet and mobile, tested before launch"]
+      - ["**Clear scrolling**", "Layouts show when more content follows; wide tables scroll inside their own frame on small screens"]
+      - ["**Login on small screens**", "Log in and My account stay visible in the header at every screen size"]
+      - ["**Menus**", "Sub-menus open on hover, keyboard and touch; an arrow marks items with sub-menus and links to a new page are marked"]
+      - ["**Site map**", "An HTML site map page and an XML site map for search engines"]
+      - ["**Branding**", "SRP Style Guide on the main site; RPC keeps its own branding; each conference microsite adds an accent within the SRP brand"]
+  - type: cards
+    id: rpc
+    kick: Radiation Protection Council, microsites and audiences
+    h: "The RPC site, ==and a clear route for everyone.=="
+    cols: 3
+    items:
+      - ["New RPC website", "ukrpc.org.uk rebuilt in the Council’s existing branding, with its content migrated and news that RPC staff can refresh themselves.", RPC]
+      - ["Searchable register", "Public register of radiation protection professionals, searchable by name and level of registration, kept up to date from approved registrations.", Register]
+      - ["Careers and topic microsites", "The existing Careers microsite linked from the main site; future topic microsites built from a content template and reached from the main site.", Microsites]
+      - ["SRP members", "One login for member pages, documents, CPD, applications and event bookings.", Audience]
+      - ["Radiation protection professionals", "Clear routes to membership, professional registration, CPD and professional information.", Audience]
+      - ["Public, teachers and students", "Plain-language information on radiation protection and careers, open to search engines and AI tools.", Audience]
+  - type: steps
+    id: migration
+    kick: Ease of migration · the plan
+    h: "Migration as ==its own workstream.=="
+    items:
+      - [zoom, "Inventory", "Every page, news item, archive, document and data set listed with address, name and access."]
+      - [notebook, "Map and agree", "SRP approves what moves, merges or retires, and the redirect map, in one spreadsheet."]
+      - [setting, "Scripted import", "Content, about 1,000 documents, members and CPD records imported with names and dates kept."]
+      - [tick, "Verify and switch", "Counts, sample checks and redirects tested; old site kept read-only for 30 days."]
+    chips: ["Two trial migrations before launch", "Original file names kept", "Redirects from every old address", "Rollback plan"]
+  - type: cards
+    id: migration-detail
+    kick: Ease of migration · what moves and how we prove it
+    h: "Nothing lost, ==and SRP can check it.=="
+    cols: 3
+    items:
+      - ["Documents", "About 200 Society documents and 800 presentations imported with their original names, dates and access level; keywords agreed in the inventory carry over.", About 1,000 files]
+      - ["Members and CPD", "Member and CPD records imported from SRP’s export. Members set their own password through a welcome email; no passwords are copied.", Data]
+      - ["Pages, news and archives", "Current content, news and the events and webinars archives moved into the new templates, with images checked for alternative text.", Content]
+      - ["Proof, not trust", "After each run a report compares counts item by item and lists anything that failed, for SRP to check before sign-off.", Verification]
+      - ["Links keep working", "Every old address redirects to its new one, so bookmarks, search results and links in old emails still work.", Redirects]
+      - ["A safe cut-over", "A short content freeze, a final import of recent changes, the switch at a quiet time and the old site kept read-only for 30 days.", Rollback]
+    note_label: "Assumption:"
+    note: "SRP can export pages, documents and member data from the current system, or give us administrative access. If not, we capture public content by crawl and agree the data export with the current supplier in week one."
+  - type: matrix
+    id: hosting
+    kick: Hosting, domains and GDPR
+    h: "Hosted in London, ==owned by the Society.=="
+    icon: lock
+    columns: [Item, Detail]
+    last_right: false
+    rows:
+      - ["**Server and location**", "Managed WordPress hosting on Google Cloud in London (Kinsta, region europe-west2), contracted in SRP’s name; site, files, backups and analytics stay in the UK region"]
+      - ["**Backups and rollback**", "Daily automatic backups by the host plus a manual backup before every update; restore to a point within 24 hours, tested before launch"]
+      - ["**Environments**", "Separate staging copy for testing updates and new features before they reach the live site"]
+      - ["**Domains**", "srp-uk.org (main site, events and topic microsites) and ukrpc.org.uk (RPC), registered to SRP; DNS stays in SRP’s account"]
+      - ["**GDPR roles**", "SRP is the controller; the host and TWO&amp;HUMAN are processors under written data processing agreements"]
+      - ["**Remote access from Argentina**", "Support from Argentina, a country covered by UK adequacy regulations; data is not copied outside the UK hosting"]
+      - ["**Payments**", "Stripe-hosted payment fields, so card data never reaches SRP’s server"]
+      - ["**EDI data**", "Optional questions with explicit consent, stored with restricted access and left out of standard exports"]
+      - ["**Analytics**", "Matomo on SRP’s own server, IP addresses anonymised, no data shared with third parties"]
+      - ["**Your data, your format**", "SRP can download content, documents and member data in human-readable formats (CSV, PDF and original files) at any time"]
+    note: "Hosting provider and plan are confirmed in writing during discovery; any alternative must meet the same UK location and backup requirements."
+  - type: timeline
+    id: plan
+    kick: Timeline
+    h: "Live for the conference, ==complete in July.=="
+    phases:
+      - ["March", "Discovery and design", ["Kick-off and content inventory", "Content map and redirect plan", "Designs to the SRP Style Guide approved"]]
+      - ["April", "Build", ["Network, member area and CPD", "Forms, documents and search", "RPC site and register; trial migration"]]
+      - ["Early May", "Test, train, launch", ["Accessibility, security and user testing", "Training for the administrative team", "Final migration and launch"]]
+      - ["June–July", "Events and reporting", ["Events microsite and bookings", "Abstracts, invoices and certificates", "Analytics reports; completion"]]
+      - ["August–October", "Warranty and handover", ["Three-month warranty", "Code and documentation handover", "Maintenance contract begins"]]
+    note: "Assumes contract start on 1 March 2027, consolidated feedback within five working days and the Annual Conference from mid-May. If SRP prefers, the events microsite can come first and the RPC site follow in June."
+    kpis: ["Design approval · end of March", "Launch · first week of May", "Events microsite · July", "Completion · 30 July 2027"]
+  - type: cards
+    id: training
+    kick: Training and documentation
+    h: "Training that leaves SRP ==independent.=="
+    cols: 3
+    items:
+      - ["Core administrative team", "Full CMS training in three live online sessions: pages, news, images and video, documents, forms, events, roles and reports.", Full training]
+      - ["IT Working Group", "An overview session on the architecture, roles, security, backups and how to request changes.", Overview]
+      - ["Committee chairs and editors", "A short session and a one-page guide for updating their own pages.", Editors]
+      - ["Written manual", "An illustrated manual for each task, kept in SRP’s account and updated when features change.", Documentation]
+      - ["Short videos", "Screen recordings of common tasks, such as adding news, uploading documents or exporting bookings.", Video]
+      - ["Technical handover", "Architecture notes, the code repository, deployment steps and every administrator account, so another developer could continue.", Handover]
+    note_label: "Delivery:"
+    note: "sessions run online in UK working hours and are recorded for new staff. Extra sessions at £46 an hour."
+  - type: team
+    id: team
+    kick: Team
+    h: "The two people presenting ==are the two delivering.=="
+    julio_role: "Project lead · design, content and migration mapping · about 330 hours"
+    julio_bio: "SRP’s single point of contact. Leads discovery, the content inventory and redirect map, design to the SRP Style Guide, user testing, training and the manual. Has coordinated marketing deliverables, revisions and quality control for international clients."
+    mariam_role: "Technical lead · architecture, development and security · about 600 hours"
+    mariam_bio: "Leads web development, integrations, accessibility and analytics: the WordPress network, member area, documents, forms, Stripe, events, migration scripts, testing and hosting."
+    qa:
+      - ["Is this the team that delivers?", "Yes. Julio and Mariam present and deliver the project, with no subcontractors."]
+      - ["Working hours?", "Tucumán is three hours behind the UK (four in British Summer Time), so we overlap with UK office hours every day."]
+      - ["Holiday cover?", "Both of us know the whole system, so one covers for the other; SRP holds every account and the documentation."]
+      - ["How do we follow progress?", "Online meetings in UK hours, fortnightly progress notes and a shared task board SRP can see at any time."]
+  - type: cards
+    id: experience
+    kick: Websites and referees
+    h: "No references yet, ==so we offer safeguards.=="
+    icon: medal
+    cols: 3
+    items:
+      - ["Websites to show", "TWO&amp;HUMAN was founded in 2026 and we cannot yet list websites we have designed or maintain for comparable organisations. We prefer to say so plainly.", Honest answer]
+      - ["Referees", "For the same reason, we cannot give names of referees for comparable websites.", Honest answer]
+      - ["Founders’ experience", "Julio has coordinated marketing deliverables, revisions and quality control for international clients. Mariam leads web development, integrations, accessibility and analytics.", Individual]
+      - ["What SRP can check", "The approach and concepts in this proposal and, before any decision, a live online walk-through of the proposed roles, document permissions and save-and-resume forms.", Evidence]
+      - ["Half paid on completion", "50 % of the build price is paid only on completion, as the tender sets out, after SRP accepts the finished work.", Safeguard]
+      - ["No lock-in", "Code, content, domains and accounts are SRP’s, on an open-source platform with documentation any provider can continue.", Ownership]
+  - type: price_table
+    id: price
+    kick: Costs · build (GBP)
+    h: "£42,780 fixed, ==itemised by aspect.=="
+    tables:
+      - head: ["Build by aspect", GBP]
+        currency: "£"
+        total_label: Total build price · 930 hours
+        total: 42780
+        rows:
+          - ["Discovery and migration plan", "Kick-off, content inventory, content map, redirect plan · 40 h", 1840]
+          - ["Design", "SRP Style Guide applied; main site, RPC and events templates; desktop and mobile · 70 h", 3220]
+          - ["Platform", "Multisite network, theme, roles, editor, images, video, news, archives, site map · 90 h", 4140]
+          - ["Member area and CPD", "Accounts, profiles with EDI, members-only content, CPD declarations and records · 80 h", 3680]
+          - ["Application forms", "Membership and professional registration, save and resume, assessor queue · 60 h", 2760]
+          - ["Documents and search", "Library with permissions and keywords, document search, website search · 100 h", 4600]
+          - ["Events microsite and management", "Bookings, Stripe, abstracts, invoices, exports, attendance, certificates · 160 h", 7360]
+          - ["Radiation Protection Council site", "New ukrpc.org.uk with migrated content and searchable register · 50 h", 2300]
+          - ["Analytics, reports and action log", "Matomo, custom reports, CSV export, change log · 30 h", 1380]
+          - ["Migration", "Pages, news, archives, about 1,000 documents, members, CPD records, redirects · 80 h", 3680]
+          - ["Testing", "Accessibility, security with vulnerability report, browsers, devices, user testing · 60 h", 2760]
+          - ["Training and documentation", "Sessions, manual, videos and technical handover · 30 h", 1380]
+          - ["Project management, launch and warranty", "Reporting, cut-over and three months of defect fixes · 80 h", 3680]
+    note: "Payments as the tender sets out: 50 % at project start (£21,390) and 50 % on completion (£21,390). Prices in pounds sterling, excluding VAT; TWO&amp;HUMAN is based outside the UK and does not charge UK VAT."
+  - type: matrix
+    id: options
+    kick: Costs · options, plugins and ongoing costs
+    h: "Options priced separately, ==running costs in the open.=="
+    icon: false
+    columns: [Item, Cost and who pays]
+    last_right: false
+    rows:
+      - ["**Option · full membership database**", "£5,520 (120 h): membership records with financial information, renewals and Stripe payments, replacing the separate database"]
+      - ["**Option · additional topic microsite**", "£552 each (12 h): set-up from the template, navigation, links and editor training"]
+      - ["**Option · independent penetration test**", "By a CREST-accredited UK firm, quoted before purchase and billed at cost"]
+      - ["**Additional work and change requests**", "£46 an hour or £368 a day, always quoted in writing first"]
+      - ["**Hosting**", "Paid by SRP to the host; Kinsta plans start at USD 35 a month and multisite needs a higher plan, confirmed in writing in discovery"]
+      - ["**Gravity Forms Elite**", "Forms, Stripe, save and resume, surveys: USD 259 a year, paid by SRP (list price, December 2026)"]
+      - ["**Free plugins**", "Gravity PDF (invoices, receipts, certificates), Matomo (analytics), Simple History (action log), Two Factor, Relevanssi (search) and Imsanity (image resizing): £0"]
+      - ["**Stripe**", "1.5 % + 20p per standard UK card payment, paid by SRP to Stripe; no monthly fee"]
+      - ["**Transactional email**", "Receipts, certificates and notifications sent through SRP’s email service or a transactional email provider; any cost agreed before purchase"]
+      - ["**Domains**", "srp-uk.org and ukrpc.org.uk stay registered to SRP, at no extra cost from us"]
+    note: "No other paid plugins. Third-party services are contracted in SRP’s name, without mark-up."
+  - type: pricing
+    id: maintenance
+    kick: Ongoing support · maintenance contract
+    h: "Support for three years, ==reviewed every year.=="
+    options:
+      - {name: "Warranty", price: "Included", unit: "", sub: "three months after completion", items: ["Defects in our work fixed free", "Staff questions by email", "Checks of forms, payments and backups", "Accessibility retests after fixes"]}
+      - {name: "Care", price: "£460", unit: "/month", sub: "10 hours a month", items: ["Updates tested on staging every month", "Monthly vulnerability scan, quarterly report", "Vulnerabilities fixed; minor bugs and updates", "Uptime, backups and monthly analytics metrics"], recommended: true}
+      - {name: "Care Plus", price: "£690", unit: "/month", sub: "15 hours a month", items: ["Everything in Care", "Small improvements and new templates", "Annual accessibility re-check", "Training for new staff"]}
+    guarantee: "<b>Response times.</b> Critical issues (site down, security) are worked on the same UK business day; other bugs are fixed within 10 working days, inside SRP’s four-week expectation. Two people know the system, so support continues through holidays."
+    note: "A separate contract for a rolling three-year period with annual review, as the tender sets out. Hosting, licences and Stripe fees are paid by SRP directly (page {{page:options}}). Extra hours at £46."
+  - type: close
+    id: close
+    kick: Terms and next steps
+    h: "Ready to start ==on 1 March 2027.=="
+    rows:
+      - ["Tender", "New Society Website · deadline 31 January 2027"]
+      - ["Build price", "£42,780 fixed · 930 hours"]
+      - ["Payments", "50 % at project start · 50 % on completion"]
+      - ["Launch", "Main site, RPC, member area and documents in early May 2027; events microsite in July"]
+      - ["Maintenance", "Separate contract, rolling three years with annual review"]
+      - ["Intellectual property", "Domains, code and content owned by SRP; white label"]
+      - ["Data protection", "UK hosting, UK GDPR, data processing agreements"]
+      - ["Validity", "This proposal is valid for 90 days"]
+      - ["Signature", "<span style=\"font:italic 700 13pt Georgia,serif\">Julio Briones</span> · Co-founder · electronic signature"]
+    next:
+      - [Questions, "We are happy to answer the IT Committee’s questions by email or in an online meeting."]
+      - [Kick-off, "Discovery and inventory from 1 March 2027, with the SRP Style Guide."]
+      - [Launch, "A new site ahead of the Annual Conference in May 2027."]

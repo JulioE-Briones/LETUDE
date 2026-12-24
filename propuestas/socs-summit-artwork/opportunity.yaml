@@ -90,7 +90,10 @@ risks:
 - 'Tres referencias de clientes: no las tenemos.'
 - 'Experiencia científica 20 %: ninguna de los fundadores.'
 pending_for_julio:
-- Aprobar precio USD 4.680 (78 h) + opcional USD 360 y pagos 50/50.
+- Aprobar precio USD 4.680 (78 h) + opcional USD 360 y pagos en 3 cuotas de USD 1.560 (26/1, 18/2 y 1/3, según las FAQ del 22/12).
+- 'Confirmar la declaración de IA de la versión editorial-faq: herramientas de IA para redactar y maquetar documentos; sin imágenes de IA en las muestras; arte final sin IA generativa de imágenes.'
+- 'Leer el PDF de las FAQ del 22/12 en el navegador: no se pudo descargar (el sitio lo bloquea con Mod Security); se trabajó con el resumen del brief del 23/12.'
+- 'Las FAQ aceptan referencias de docentes, supervisores de proyecto o estudios de diseño: si hay tres reales, pasar nombres y contactos para agregarlas.'
 - Referencias reales o profesionales, si existen (hoy el PDF lo dice con franqueza).
 - 'Confirmar la declaración de IA del PDF: herramientas de IA para redactar y diagramar; sin imágenes generadas con IA ni stock; nada de IA en entregables sin aprobación escrita de SOCS.'
 - Leer las Q&A del 22/12 antes de enviar.
@@ -125,3 +128,4 @@ pricing:
 log:
 - '2026-12-18 PDF de 11 págs. carta (QA sin problemas); sin borrador de Gmail hasta leer las Q&A del 22/12 y el OK de Julio.'
 - '2026-12-18 Rehecha en estilo editorial (aprobado por Julio) en editorial/; mismo contenido y precio. La versión pop queda como respaldo.'
+- '2026-12-24 Versión nueva en editorial-faq/ con las FAQ del 22/12 (según el brief): 3 cuotas de USD 1.560 (26/1, 18/2, 1/3), declaración de uso de IA y descripción de Mariam con la línea de la KB. editorial/ y la versión pop quedan sin tocar.'
