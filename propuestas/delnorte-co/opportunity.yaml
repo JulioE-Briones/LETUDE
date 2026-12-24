@@ -1,0 +1,122 @@
+id: delnorte-co
+client: Town of Del Norte, Colorado
+title: RFP — Municipal Website Design, Development, Hosting & Administration
+ref: ''
+status: ready
+mode: standard
+deadline: 2026-12-28 17:00 America/Denver (sin hora publicada; límite seguro = 21:00 Tucumán)
+submit:
+  channel: email (o correo postal)
+  to: tdnadministrator@delnortecolorado.com (Bernadette Martinez, 719-657-2708)
+  subject: RFP – Municipal Website Design, Development, Hosting & Administration
+  format: Sin límite; §13 A–E, §14 costos, §15 propiedad
+  notes: Preguntas hasta el 23/12/2026. Sin mails previos.
+sources:
+- doc: RFP (10 págs.)
+  where: 03-TownOfDelNorte/Town-of-Del-Norte-RFP-Municipal-Website.pdf
+  read: '2026-12-18'
+  notes: leído completo
+- doc: Brief PROPUESTAS-PENDIENTES-2026-12-18 (PDF de Julio)
+  where: ficha 03, pág. 4
+  read: '2026-12-18'
+  notes: ''
+budget:
+  amount: no publicado
+  currency: USD
+  usd: null
+  notes: Contrato inicial de 3 años (§17)
+eligibility:
+  foreign_ok: null
+  evidence: Sin restricción de país ni presencia local; envío por email (§19). Sin seguros.
+  blockers: []
+format_limits:
+  max_pages: null
+  max_mb: null
+  language: en
+  order: §13 A–E, §14, §15
+  forms:
+  - tabla Service / One-Time / Annual (§14)
+mandatory:
+- id: 13A
+  text: Datos del proponente, años en actividad, estructura
+  source: §13A
+  status: ok
+  page: company
+- id: 13B
+  text: Calificaciones y experiencia; ejemplos municipales si hay
+  source: §13B
+  status: gap
+  page: qualifications + concept
+- id: 13C
+  text: Enfoque (diseño, desarrollo, migración, hosting, seguridad, accesibilidad, capacitación, administración, soporte)
+  source: §13C, §4–11
+  status: ok
+  page: approach, platform, service
+- id: 13D
+  text: Equipo
+  source: §13D
+  status: ok
+  page: team
+- id: 13E
+  text: Al menos tres referencias de trabajos similares
+  source: §13E
+  status: gap
+  page: references (franco)
+- id: '14'
+  text: Tabla de costos, tarifas por hora y cargos adicionales
+  source: §14
+  status: ok
+  page: costs, rates
+- id: '15'
+  text: Propiedad, acceso, transferencia y fin del servicio
+  source: §15
+  status: ok
+  page: ownership
+evaluation:
+- criterion: Comprensión, experiencia (incl. municipal), calidad, accesibilidad, seguridad, hosting, administración, capacitación y soporte, referencias, cronograma, costo y valor (§16)
+  weight: sin pesos
+key_facts:
+- Dominio actual delnortecolorado.com; el pueblo conserva propiedad y control (§6).
+- Adjudicación 13/1/2027, inicio 15/1, contrato 10/2, lanzamiento 1/3/2027 (portada y §12).
+- Rio Grande County, Colorado (§2).
+risks:
+- 'Tres referencias (preferentemente municipales): no tenemos.'
+- 'Años en actividad: fundada en 2026; no constituida legalmente (brief).'
+- Soporte por 3 años con dos personas desde Argentina (MST = UTC-7).
+- Cobro en USD desde EE. UU. a Argentina.
+pending_for_julio:
+- 'Aprobar precios: único USD 10.440; anual USD 5.640; 3 años USD 27.360.'
+- Referencias profesionales reales, si existen, para la sección E.
+- Dirección postal completa y estructura legal (el PDF dice ciudad y 'not yet incorporated').
+- 'Compromiso de soporte: lun–vie 9:00–17:00 MT y emergencias en 4 h.'
+- W-8BEN-E y cobro en USD.
+triage:
+  scores:
+    eligibility: 2
+    service_fit: 3
+    budget_value: 2
+    experience_gap: 0
+    capacity: 2
+    evaluation_fit: 1
+    competitiveness: 1
+    contract_risk: 2
+    time: 3
+  blockers: []
+  result:
+    score: 16/27
+    priority: Media
+    mode_suggested: standard
+    blockers: []
+    missing: []
+    deadline_tucuman: Mon 28/12 21:00
+    days_left: 10.4
+pricing:
+  basis: 174 h × USD 60 único + anual (hosting USD 600, 84 h × USD 60)
+  hours: 174
+  total: 10440
+  annual: 5640
+  approved_by_julio: false
+log:
+- '2026-12-18 · PDF de 15 págs. (2,73 MB, QA limpio): USD 10.440 único + USD 5.640/año (3 años USD 27.360). Sin borrador en Gmail hasta que Julio decida referencias, dirección y soporte. Fuentes de accesibilidad:
+  Federal Register 20/04/2026 (pequeñas entidades 26/04/2028) y OIT Colorado (WCAG 2.1 AA).'
+- '2026-12-19 · Rehecha en estilo editorial en editorial/ (15 págs. carta, 3,28 MB, QA limpio); mismo contenido y precio. Sigue sin borrador: faltan las decisiones de Julio sobre referencias, dirección y soporte.'

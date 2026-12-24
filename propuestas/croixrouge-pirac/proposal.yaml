@@ -1,0 +1,258 @@
+slug: croixrouge-pirac-sponsoring
+title: Proposition sponsoring digital et SEA — TWO&HUMAN × PIRAC Croix-Rouge française
+foot: PIRAC · Croix-Rouge française · PF274_ABY_ABY_2026_0206 sponsoring 3 Océans
+pdf: TWO_HUMAN_PIRAC_PF274_Sponsoring_3_Oceans_Proposition.pdf
+lang: fr
+format: a4
+theme: {preset: teal-coral}
+table_css: ".ft2 td{padding:5px 12px;font-size:9pt}.ft2 td small{font-size:7.6pt}"
+limits: {max_pages: 16, max_mb: 20}
+checks: {must_include: ["PF274_ABY_ABY_2026_0206", "Google Ad Grants"]}
+requirements:
+  - {id: "7.1a", text: "Proposition méthodologique · compréhension des objectifs", covered_by: understanding}
+  - {id: "7.1b", text: "Approche proposée et plateformes recommandées", covered_by: approach}
+  - {id: "3.1", text: "Ciblage géographique et linguistique", covered_by: targeting}
+  - {id: "3.1b", text: "Répartition indicative de la réserve", covered_by: reserve}
+  - {id: "7.1c", text: "Modalités de gestion des campagnes", covered_by: management}
+  - {id: "7.1d", text: "Dispositif de reporting", covered_by: deliverables}
+  - {id: "7.2", text: "Références professionnelles", covered_by: references}
+  - {id: "7.3", text: "Devis détaillé · réserve, honoraires, option Google Ad Grants", covered_by: devis}
+  - {id: "6", text: "Frais supplémentaires et taxes applicables", covered_by: terms}
+pages:
+  - type: cover
+    kick: Proposition · Sponsoring digital et SEA
+    title: Amplifier la prévention ==dans les huit territoires.==
+    sub: Conseil et mise en œuvre des campagnes de sponsoring digital du programme READY 360° / 3 Océans, en français et en anglais, avec en option le référencement payant du portail Caribbean Risks.
+    for: PIRAC · Croix-Rouge française<br>Réf. PF274_ABY_ABY_2026_0206
+    date: Décembre 2026
+    icons: [megaphone, null, map-pin]
+  - type: letter
+    id: letter
+    kick: Lettre de présentation
+    h: Chaque euro au bon endroit, ==rien sans votre accord.==
+    salutation: Madame, Monsieur,
+    size: 9.4pt
+    sign: 'Veuillez agréer, Madame, Monsieur, l’expression de nos salutations distinguées.<br><span style="font:italic 700 16pt Georgia,serif;color:var(--p1)">Julio Briones</span><br>Julio Briones · Cofondateur, TWO&amp;HUMAN · signature électronique'
+    paragraphs:
+      - "TWO&amp;HUMAN est un studio de marketing et de logiciel fondé en 2026 à San Miguel de Tucumán, en Argentine, et dirigé par ses deux associés, Julio Briones et Mariam Neme. Nous proposons de conseiller la PIRAC et de mettre en œuvre les campagnes de sponsoring digital du programme READY 360° / 3 Océans, avec en option le référencement payant du portail Caribbean Risks."
+      - "Notre approche tient en trois engagements : choisir pour chaque support la plateforme qui sert son objectif (Meta et YouTube pour la chanson, le clip et le spot TV ; LinkedIn pour les capsules), adapter la diffusion aux huit territoires et aux deux langues, et ne rien lancer ni dépenser sans votre validation écrite."
+      - "Nous préférons être clairs : TWO&amp;HUMAN ne dispose pas encore de références clients. En contrepartie, cette proposition contient déjà le premier livrable attendu, une répartition indicative de la réserve (page {{page:reserve}}) ; les campagnes tournent dans vos propres comptes et nos honoraires sont versés par étapes validées."
+      - "La réserve de 6 000 € est réglée directement par la PIRAC aux plateformes, sans commission. Nos honoraires s’élèvent à **3 465 € HT**. L’option Google Ad Grants, **1 320 € HT**, n’est facturée que si la PIRAC est admise au programme (page {{page:devis}})."
+      - "Contact : julio@twoandhuman.com · +54 381 509 8972. Tucumán a une heure d’avance sur la Guadeloupe."
+  - type: team
+    id: team
+    kick: Présentation de TWO&amp;HUMAN
+    h: Deux associés, ==aucun sous-traitant.==
+    julio_role: Pilotage de la mission et interlocuteur unique
+    julio_bio: Conduit le cadrage, le plan de diffusion, la coordination avec la PIRAC et les rapports. Expérience individuelle en coordination de livrables marketing, de révisions et de contrôle qualité pour des clients internationaux B2B et B2C.
+    mariam_role: Cofondatrice · Ingénieure logiciel
+    mariam_bio: Prend en charge le paramétrage technique des comptes publicitaires, le suivi des visites du portail (GA4, liens UTM), les tableaux de bord et l’extraction des données des rapports.
+    qa:
+      - ["Qui sommes-nous ?", "Un studio de marketing et de logiciel fondé en 2026 à San Miguel de Tucumán (Argentine). Deux associés, tous deux sur cette mission, en travail à distance."]
+      - ["Comment travailler à distance avec la Guadeloupe ?", "Tucumán (UTC-3) a une heure d’avance sur la Guadeloupe (UTC-4) : nos journées se recouvrent presque entièrement. Réunions en visio, suivi écrit."]
+      - ["Dans quelle langue ?", "Livrables et rapports en français ; annonces en français et en anglais selon les territoires ; réunions en anglais ou en espagnol, avec compte rendu écrit en français."]
+      - ["Qui couvre une absence ?", "Les deux associés travaillent sur les mêmes comptes, le même calendrier et les mêmes documents : chacun peut remplacer l’autre à tout moment."]
+  - type: heard
+    id: understanding
+    kick: 1 · Compréhension des objectifs
+    h: Deux objectifs, ==cinq supports, huit territoires.==
+    stats:
+      - ["8", "territoires : la Guadeloupe, la Martinique et six États insulaires de la Caraïbe orientale"]
+      - ["2", "langues de diffusion, le français et l’anglais ; contenus fournis par la PIRAC"]
+      - ["6 000 €", "de réserve de sponsoring, distincte des honoraires du prestataire"]
+      - ["4 mois", "de janvier à avril 2027, à l’approche de la clôture du programme"]
+    left_title: Ce que vous demandez
+    left: "Amplifier deux axes. La sensibilisation aux risques naturels : la chanson et son clip, puis le spot TV, en complément de la télévision et de la radio, et en option le portail Caribbean Risks par le SEA. La visibilité de la PIRAC : quatre capsules d’environ une minute, en appui des relations presse."
+    right_title: Ce que nous visons
+    right: "Que chaque euro de la réserve serve le bon objectif sur la bonne plateforme, dans la bonne langue et le bon territoire ; que rien ne soit acheté sans votre validation ; et que chaque support se termine par un rapport clair, par plateforme et, quand les données le permettent, par territoire et par langue."
+    sources: "Source : termes de référence PF272 – Ready 360° / PF274 – 3 Océans, sections 1 à 7, et avis PF274_ABY_ABY_2026_0206 (8 décembre 2026)."
+  - type: cards
+    id: approach
+    kick: 2 · Approche et plateformes recommandées
+    h: Une plateforme ==par objectif.==
+    icon: target
+    cols: 3
+    items:
+      - ["Chanson et clip · janvier", "Meta (Facebook, Instagram) et YouTube, pour la notoriété et les vues vidéo : formats verticaux courts sur Meta, annonces vidéo sur YouTube. Le clip trilingue s’adresse aux huit territoires.", Objectif 1]
+      - ["Spot TV · février", "Meta et YouTube, en relais de la diffusion TV : priorité aux publics qui regardent peu la télévision, avec une fréquence maîtrisée pour éviter la lassitude.", Objectif 1]
+      - ["4 capsules · mars et avril", "LinkedIn pour les partenaires, les institutions et les médias, avec un relais léger sur Meta. Chaque capsule est lancée en phase avec l’action de relations presse correspondante.", Objectif 2]
+      - ["Vidéo « Qu’est-ce que la PIRAC ? »", "En avril, une diffusion courte sur LinkedIn et Meta clôt la séquence institutionnelle et présente les missions de la PIRAC.", Objectif 2]
+      - ["Portail Caribbean Risks · option", "Réseau de recherche Google grâce à Google Ad Grants, si la PIRAC est admise : mots-clés par risque et par langue, annonces en français et en anglais, suivi des visites.", Option SEA]
+      - ["Règles des plateformes", "Depuis le 6 octobre 2025, Meta refuse dans l’UE les publicités sur les enjeux sociaux et politiques. Pour la Guadeloupe et la Martinique, nous contrôlons au cadrage le statut des messages climat ; YouTube sert de relais.", Vigilance]
+  - type: matrix
+    id: targeting
+    kick: 2 · Ciblage géographique et linguistique
+    h: Huit territoires, ==deux langues, un réglage chacun.==
+    icon: map-pin
+    columns: [Territoire, Langue des annonces, Point d’attention]
+    last_right: false
+    rows:
+      - ["Guadeloupe", "Français", "Siège de la PIRAC ; statut des messages climat au regard des règles UE de Meta"]
+      - ["Martinique", "Français", "Même contrôle des règles UE de Meta que pour la Guadeloupe"]
+      - ["Antigua-et-Barbuda", "Anglais", "Audience LinkedIn réduite : regroupement possible avec d’autres territoires"]
+      - ["Dominique", "Anglais", "Créole à base française répandu : le clip trilingue y a toute sa place"]
+      - ["Grenade", "Anglais", "Réglage standard par pays"]
+      - ["Saint-Kitts-et-Nevis", "Anglais", "Audience LinkedIn réduite : regroupement possible"]
+      - ["Sainte-Lucie", "Anglais", "Kwéyòl répandu : le clip trilingue y a toute sa place"]
+      - ["Saint-Vincent-et-les-Grenadines", "Anglais", "Réglage standard par pays"]
+    note: "Ciblage par lieu de résidence et langue de l’utilisateur. Les budgets par territoire suivent la taille réelle des audiences sur chaque plateforme ; les audiences trop petites sont regroupées. Grandes lignes validées avec la PIRAC en réunion de cadrage."
+  - type: price_table
+    id: reserve
+    kick: 2 · Répartition indicative de la réserve de sponsoring
+    h: 6 000 € répartis ==par support et par plateforme.==
+    tables:
+      - head: ["Réserve de sponsoring · répartition indicative", "Montant"]
+        currency: "€"
+        total_label: Réserve totale · réglée directement par la PIRAC
+        total: 6000
+        rows:
+          - ["Chanson et clip · Meta", "Facebook et Instagram · notoriété, vues vidéo · janvier", 1250]
+          - ["Chanson et clip · YouTube", "Annonces vidéo · vues, couverture · janvier", 1050]
+          - ["Spot TV · Meta", "Relais de la diffusion TV · février", 750]
+          - ["Spot TV · YouTube", "Relais de la diffusion TV · février", 650]
+          - ["4 capsules · LinkedIn", "Partenaires, institutions, médias · 325 € par capsule · mars et avril", 1300]
+          - ["4 capsules · Meta", "Relais grand public · mars et avril", 300]
+          - ["Vidéo motion design · LinkedIn", "« Qu’est-ce que la PIRAC ? » · avril", 200]
+          - ["Vidéo motion design · Meta", "« Qu’est-ce que la PIRAC ? » · avril", 200]
+          - ["Marge d’ajustement", "Réaffectée selon les résultats, avec votre accord écrit", 300]
+    note: "Répartition indicative, validée avec la PIRAC avant tout lancement : aucun achat d’espace sans accord écrit (TDR, section 6). La PIRAC paie la réserve directement aux plateformes, depuis ses comptes ; nous ne l’encaissons pas et ne prenons aucune commission. Le crédit Ad Grants s’y ajoute."
+  - type: timeline
+    id: timeline
+    kick: 2 · Calendrier prévisionnel
+    h: De janvier à avril, ==une vague par support.==
+    phases:
+      - ["Janvier 2027", "Cadrage et vague 1", ["Réunion de cadrage en visio", "Plan de diffusion validé", "Chanson et clip : Meta et YouTube"]]
+      - ["Février 2027", "Vague 2 et point d’étape", ["Spot TV : Meta et YouTube", "Rapport chanson et clip", "Point de suivi intermédiaire"]]
+      - ["Mars et avril 2027", "Vague institutionnelle", ["4 capsules, en phase avec les RP", "Vidéo motion design en avril", "Un rapport par support"]]
+      - ["Fin avril 2027", "Clôture", ["Tableau récapitulatif des KPI", "Bilan SEA si l’option est activée", "Retrait de nos accès"]]
+    note: "Calendrier indicatif, ajusté à la disponibilité des contenus (TDR, section 4). Chaque vague démarre après validation de sa fiche de lancement. En option, le SEA du portail court de janvier à avril dès l’admission à Google Ad Grants. Bilan final sous 10 jours ouvrés après la dernière campagne."
+    kpis: ["Plan validé · janvier", "Point intermédiaire · février", "Dernière capsule · avril", "Bilan final · fin avril"]
+  - type: cards
+    id: management
+    kick: 3 · Modalités de gestion des campagnes
+    h: Une gestion simple, ==sous votre contrôle.==
+    icon: setting
+    cols: 3
+    items:
+      - ["Vos comptes, vos données", "Les campagnes tournent dans les comptes publicitaires de la PIRAC (Meta, Google Ads, LinkedIn), avec un accès partenaire. Audiences, historique et données restent à la PIRAC.", Propriété]
+      - ["Une fiche de lancement par vague", "Avant chaque lancement, une page : budget, dates, territoires, langues, formats et textes d’accompagnement. Rien n’est activé ni dépensé sans votre accord écrit.", Validation]
+      - ["Paramétrage", "Campagnes, ciblages géographiques et linguistiques, liens suivis (UTM) et mesure des visites. La PIRAC fournit les contenus en français et en anglais ; nous adaptons formats et textes courts.", "TDR 3.2"]
+      - ["Supervision et ajustements", "Deux contrôles par semaine pendant chaque vague : diffusion, dépense, commentaires. Les ajustements ponctuels (budget entre territoires ou formats) sont proposés puis validés avec vous.", "TDR 3.2"]
+      - ["Commentaires", "La modération reste à la PIRAC, sur ses propres pages. Nous signalons sous un jour ouvré tout commentaire sensible repéré lors de nos contrôles.", Rôles]
+      - ["Hors périmètre", "Comme prévu au TDR : création de contenus, gestion quotidienne intensive, tests A/B avancés et ingénierie de données. Toute demande nouvelle est chiffrée par écrit avant de commencer.", Périmètre]
+  - type: concept
+    id: reporting
+    kick: 4 · Dispositif de reporting · maquette conceptuelle
+    h: Des rapports courts, ==par plateforme, territoire et langue.==
+    grid: 1fr 1fr
+    cols:
+      - - kind: report
+          eyebrow: RAPPORT SYNTHÉTIQUE · PAR SUPPORT
+          title: Chanson et clip · Meta et YouTube
+          tiles: [["Couverture", "personnes atteintes"], ["Impressions", "par plateforme"], ["Vues vidéo", "dont vues complètes"], ["Engagement", "réactions, partages"], ["Dépense", "par territoire et langue"], ["Enseignements", "à retenir pour la vague suivante"]]
+          note: Un rapport après chaque support sponsorisé.
+      - - kind: report
+          eyebrow: CLÔTURE · TABLEAU RÉCAPITULATIF
+          title: Tous les supports et le SEA
+          tiles: [["Par plateforme", "Meta · YouTube · LinkedIn · Google"], ["Par territoire", "quand les données le permettent"], ["Par langue", "français et anglais"], ["Trafic du portail", "clics et visites (option SEA)"], ["Réserve dépensée", "comparée à la répartition validée"], ["Recommandations", "pour les prochaines campagnes"]]
+          note: Remis avec le bilan final.
+    note: "Maquette conceptuelle préparée pour cette proposition : les indicateurs sont présentés sans valeurs. Les rapports réels s’appuient sur les données natives des plateformes, avec un tableau de bord Looker Studio (gratuit) consultable par la PIRAC à tout moment."
+  - type: matrix
+    id: deliverables
+    kick: 4 · Livrables et calendrier de reporting
+    h: Ce que vous recevez, ==et quand.==
+    icon: file-text
+    columns: [Livrable, Moment, Contenu]
+    last_right: false
+    rows:
+      - ["Plan de diffusion", "Au démarrage, 5 jours ouvrés après le cadrage", "Plateformes, ciblage, répartition de la réserve, calendrier"]
+      - ["Fiche de lancement", "Avant chaque vague", "Budget, dates, territoires, langues, formats ; votre validation écrite"]
+      - ["Lancement des campagnes", "Selon le calendrier validé", "Chanson et clip, spot TV, 4 capsules, vidéo motion design"]
+      - ["Point de suivi intermédiaire", "Février 2027", "Performances à mi-parcours et ajustements proposés"]
+      - ["Rapports synthétiques", "Après chaque support", "Chanson et clip, spot TV et chacune des 4 capsules"]
+      - ["Bilan de la campagne SEA", "À la clôture (option)", "Mots-clés, annonces, clics et visites du portail"]
+      - ["Tableau récapitulatif des KPI", "À la clôture", "Couverture, impressions, vues, engagement, clics, trafic"]
+      - ["Tableau de bord en ligne", "En continu", "Accès de la PIRAC aux données de chaque campagne"]
+    note: "Résultats présentés par plateforme et, lorsque les données le permettent, par territoire et par langue (TDR, section 5). Nous ne promettons pas de chiffres de performance à l’avance : les objectifs de chaque vague sont fixés avec vous dans sa fiche de lancement."
+  - type: cards
+    id: references
+    kick: 5 · Références
+    h: Ce que nous pouvons montrer, ==et ce que nous n’avons pas encore.==
+    icon: medal
+    cols: 3
+    items:
+      - ["Références clients", "TWO&amp;HUMAN a été fondée en 2026 et ne dispose pas encore de références clients à vous présenter. Nous préférons vous le dire clairement plutôt que de montrer un travail qui n’est pas le nôtre.", Réponse franche]
+      - ["Expérience des associés", "Julio Briones : coordination de livrables marketing, de révisions et de contrôle qualité pour des clients internationaux. Mariam Neme : ingénieure logiciel, mesure d’audience et tableaux de bord.", Individuelle]
+      - ["Un premier livrable déjà prêt", "Cette proposition contient le plan attendu au démarrage : plateformes par support, ciblage par territoire et par langue, répartition de la réserve et modèle de rapport.", Preuve par le travail]
+      - ["Outils utilisés", "Meta Ads Manager, Google Ads (YouTube et réseau de recherche), LinkedIn Campaign Manager, Google Analytics 4 et Looker Studio, dans les comptes de la PIRAC.", Compétences]
+      - ["Comment la PIRAC garde la main", "Aucune dépense sans validation écrite, comptes à votre nom, accès aux données à tout moment et honoraires versés par étapes, après validation des livrables.", Garanties]
+      - ["Avant votre décision", "Nous pouvons présenter cette proposition en visio à l’équipe de la PIRAC et répondre à toute question sur le plan ou sur nos méthodes.", Échange]
+  - type: price_table
+    id: devis
+    kick: 6 · Devis détaillé
+    h: Trois montants ==bien distincts.==
+    icon: false
+    tables:
+      - head: ["Honoraires de prestation · mission complète", "€ HT"]
+        currency: "€"
+        total_label: Total des honoraires · 63 heures
+        total: 3465
+        rows:
+          - ["Réunion de cadrage", "Préparation, réunion en visio, compte rendu · 4 h", 220]
+          - ["Plan de diffusion", "Plateformes, ciblage, répartition de la réserve · 8 h", 440]
+          - ["Paramétrage des comptes", "Accès, mesure, liens UTM, audiences FR et EN · 5 h", 275]
+          - ["Vague 1 · chanson et clip", "Réglages, supervision, ajustements, rapport · 9 h", 495]
+          - ["Vague 2 · spot TV", "Réglages, supervision, ajustements, rapport · 8 h", 440]
+          - ["Vague 3 · 4 capsules", "LinkedIn et Meta, coordination RP, 4 rapports · 14 h", 770]
+          - ["Vidéo motion design", "Réglages, supervision, rapport · 4 h", 220]
+          - ["Point intermédiaire", "Analyse et recommandations · 2 h", 110]
+          - ["Bilan final", "Tableau récapitulatif des KPI · 5 h", 275]
+          - ["Coordination", "Échanges, fiches de lancement, validations · 4 h", 220]
+      - head: ["Option Google Ad Grants · si admission", "€ HT"]
+        currency: "€"
+        total_label: Total de l’option · 24 heures
+        total: 1320
+        rows:
+          - ["Mots-clés", "Six risques, français et anglais · 6 h", 330]
+          - ["Structure des campagnes", "Conforme aux règles du programme · 4 h", 220]
+          - ["Rédaction des annonces", "Français et anglais · 5 h", 275]
+          - ["Mesure et conformité", "Conversions GA4, réglages requis · 3 h", 165]
+          - ["Suivi mensuel", "Janvier à avril 2027 · 3 h", 165]
+          - ["Bilan SEA", "Clics, visites, enseignements · 3 h", 165]
+    note: "Réserve : 6 000 €, réglée par la PIRAC aux plateformes (page {{page:reserve}}). Taux : 55 € HT de l’heure. Option facturée seulement si l’admission à Google Ad Grants est effective. Taxes et frais : page {{page:terms}}."
+  - type: matrix
+    id: terms
+    kick: 6 · Conditions financières et administratives
+    h: Frais, taxes et paiements, ==sans surprise.==
+    icon: money-bag
+    columns: [Point, Condition]
+    last_right: false
+    rows:
+      - ["Trois montants distincts", "Réserve 6 000 € (PIRAC → plateformes) · honoraires 3 465 € HT · option Google Ad Grants 1 320 € HT, facturée seulement si l’admission est effective"]
+      - ["Échéancier des honoraires", "30 % à la validation du plan de diffusion · 40 % après le point intermédiaire · 30 % à la remise du bilan final"]
+      - ["Échéancier de l’option", "50 % à la remise de la structure et des annonces · 50 % au bilan SEA"]
+      - ["Taxes", "Montants hors taxes. TWO&amp;HUMAN, établie en Argentine, ne facture pas de TVA ; le traitement de la TVA éventuellement due par le preneur relève des règles françaises applicables."]
+      - ["Frais supplémentaires", "Aucun frais de déplacement (mission à distance), aucun logiciel payant, aucune commission sur la réserve. Frais bancaires : chaque partie supporte ceux de sa banque."]
+      - ["Facturation", "Factures en euros, payables par virement international à 30 jours."]
+      - ["Langues", "Livrables et rapports en français ; annonces en français et en anglais ; réunions en anglais ou en espagnol, avec compte rendu écrit en français."]
+      - ["Justificatif de régularité", "Documents fiscaux argentins joints au courriel d’envoi (TDR, section 7)."]
+      - ["Validité de l’offre", "90 jours à compter de la date d’envoi."]
+      - ["Fin de mission", "Retrait de nos accès aux comptes et suppression de nos copies des données, confirmés par écrit."]
+  - type: close
+    id: close
+    kick: Synthèse et signature
+    h: Prêts pour le cadrage ==dès janvier 2027.==
+    rows:
+      - ["Référence", "PF274_ABY_ABY_2026_0206 sponsoring 3 Océans"]
+      - ["Réserve de sponsoring", "6 000 € · réglée par la PIRAC, sans commission"]
+      - ["Honoraires", "3 465 € HT · 63 heures"]
+      - ["Option Google Ad Grants", "1 320 € HT · seulement si admission"]
+      - ["Période", "Janvier à avril 2027"]
+      - ["Références clients", "Pas encore (page {{page:references}})"]
+      - ["Sous-traitants", "Aucun"]
+      - ["Validité", "90 jours"]
+      - ["Représentant", "<span style=\"font:italic 700 13pt Georgia,serif\">Julio Briones</span> · Cofondateur · signature électronique"]
+    next:
+      - [Échange, "Disponibles en visio pour présenter la proposition avant votre décision."]
+      - [Cadrage, "Réunion de cadrage dans la semaine qui suit l’attribution."]
+      - [Plan, "Plan de diffusion et répartition de la réserve remis 5 jours ouvrés après le cadrage."]

@@ -1,0 +1,169 @@
+id: fayetteville-wv
+client: Town of Fayetteville (West Virginia, EE. UU.)
+title: Town of Fayetteville Website RFP 2026
+ref: Website RFP 2026 (emitida 8/12/2026)
+status: sent
+mode: standard
+deadline: 2027-01-21 16:00 America/New_York
+submit:
+  channel: email
+  to: matt@fayettevillewv.gov
+  subject: 'no exigido (propuesto: Website RFP 2026 — Proposal — TWO&HUMAN)'
+  format: un solo PDF; en inglés; seguir el orden de 11 puntos
+  notes: Matt Diederich, Town Manager. Preguntas hasta 8/1/2027; respuestas 13/1. 'Late proposals will not be considered.'
+sources:
+- doc: Town of Fayetteville Website RFP 2026
+  where: zip 23/12 10-FayettevilleWV/fayetteville.pdf (texto en fayetteville.txt)
+  read: '2026-12-23'
+  notes: alcance, accesibilidad, hosting, soporte, 11 puntos, criterios, cronograma
+- doc: Gmail hilo 1a28e6d0644dd1af
+  where: Gmail
+  read: '2026-12-23'
+  notes: Matt 22/12 envía el link al RFP completo; preguntas hasta 8/1
+- doc: Brief 23/12 ficha 10
+  where: upload 23/12
+  read: '2026-12-23'
+  notes: 'instrucciones: 11 puntos en orden; plan de accesibilidad detallado; sin overlays'
+budget:
+  amount: no publicado ('Vendors should propose pricing')
+  currency: USD
+  usd: 19800
+  notes: fondo general
+eligibility:
+  foreign_ok: null
+  evidence: sin restricción de ubicación en el RFP; prefieren que el trabajo lo haga personal propio
+  blockers: []
+format_limits:
+  max_pages: null
+  max_mb: null
+  language: en
+  order: 1 overview · 2 approach/timeline · 3 technical · 4 accessibility plan · 5 accessibility experience · 6 team · 7 references · 8 internet marketing · 9 support · 10 pricing ·
+    11 assumptions
+  forms: []
+mandatory:
+- id: '1'
+  text: Company overview (tamaño y ubicación)
+  source: Proposal Requirements
+  status: ok
+  page: overview
+- id: '2'
+  text: Approach and timeline, fases, entregables, revisiones y rondas incluidas
+  source: Proposal Requirements
+  status: ok
+  page: approach, timeline
+- id: '3'
+  text: 'Technical recommendation: CMS y hosting con razones; mantenimiento por el personal'
+  source: Proposal Requirements
+  status: ok
+  page: technical
+- id: '4'
+  text: 'Accessibility plan: metodología, calificaciones, pruebas, resolución, manual vs automático, quién hace la evaluación independiente'
+  source: Proposal Requirements
+  status: ok
+  page: a11y-plan, a11y-testing
+- id: '5'
+  text: Experiencia en accesibilidad y al menos un ejemplo con cliente, alcance, estándar, enfoque, fecha y contacto
+  source: Proposal Requirements
+  status: gap
+  page: a11y-experience
+- id: '6'
+  text: Equipo nombrado, líder dedicado, trabajo subcontratado y por quién
+  source: Proposal Requirements
+  status: ok
+  page: team
+- id: '7'
+  text: Al menos tres referencias (preferentemente gobierno o comunidad)
+  source: Proposal Requirements
+  status: gap
+  page: references
+- id: '8'
+  text: Internet marketing capability
+  source: Proposal Requirements
+  status: ok
+  page: marketing
+- id: '9'
+  text: Post-launch support incluido y opciones (incluye monitoreo de accesibilidad)
+  source: Proposal Requirements
+  status: ok
+  page: support
+- id: '10'
+  text: Precio fijo base, ítems de lista de deseos, tarifas por hora, calendario de pagos, recurrentes y markups
+  source: Proposal Requirements
+  status: ok
+  page: price, rates
+- id: '11'
+  text: Assumptions and exclusions
+  source: Proposal Requirements
+  status: ok
+  page: assumptions
+- id: disc
+  text: Declarar relaciones existentes con el Town; licencia municipal antes del contrato final
+  source: Submission Instructions
+  status: ok
+  page: overview, close
+evaluation:
+- criterion: Accessibility plan, qualifications and testing approach
+  weight: 25%
+- criterion: Project approach, technical recommendation and maintainability
+  weight: 20%
+- criterion: Relevant experience and references
+  weight: 20%
+- criterion: Cost and value
+  weight: 20%
+- criterion: Project team, communication and in-house delivery
+  weight: 10%
+- criterion: Post-launch support and training
+  weight: 5%
+key_facts:
+- Pueblo de ~2.800 habitantes junto al New River Gorge; Bridge Day el tercer sábado de octubre (RFP)
+- 'Sitio actual: WordPress con tema propio de ~2020, alojado en WP Engine (RFP)'
+- WCAG 2.1 AA al lanzamiento; sin overlays; evaluación independiente de terceros antes del lanzamiento; informe priorizado; declaración de accesibilidad (RFP)
+- 'Integraciones: Xpress-pay, American Legal Publishing, Facebook y GTM existente (RFP)'
+- 'Hosting: el Town prefiere contratarlo directo; 99 % uptime, dev/staging/prod, backups diarios 14 días, CDN (RFP)'
+- 'Cronograma: preguntas 8/1, respuestas 13/1, cierre 21/1 16:00, finalistas 25/1, presentaciones 4/2, adjudicación 5/2, kickoff marzo, lanzamiento abril 2027 (RFP)'
+differentiators:
+- Pruebas manuales con NVDA, VoiceOver, TalkBack, control por voz y zoom 400 %, más evaluación independiente pagada a costo
+- Último pago atado a cerrar los hallazgos críticos y graves de accesibilidad
+- 'Recomendación de quedarse en WordPress y en el host actual contratado por el Town: sin migración de proveedor ni markup'
+risks:
+- 25 % del puntaje en accesibilidad sin certificaciones ni proyecto de ejemplo con contacto
+- '20 % en experiencia y 3 referencias: no tenemos'
+- 'La ''wish list'' que menciona el punto 10 no está en el texto del RFP: se ofrecen ítems opcionales propios'
+- Costo del evaluador independiente estimado (tope USD 3.000 a costo) hasta cotizarlo
+- 'Licencia municipal antes del contrato final: confirmar que un proveedor extranjero no constituido puede obtenerla'
+- 'Lanzamiento en abril con kickoff en marzo: calendario ajustado'
+pending_for_julio:
+- Precio base USD 16.800 fijo (280 h × USD 60) + evaluación independiente hasta USD 3.000 a costo
+- 'Soporte opcional: Care USD 240/mes (4 h) o Care Plus USD 480/mes (8 h); auditoría anual independiente a costo + USD 480'
+- Pagos 25/25/35/15 (último tras 30 días de garantía y hallazgos cerrados)
+- 'Licencia municipal (Municipal Business License): confirmar viabilidad'
+- 'Preguntas al Town antes del 8/1: lista de deseos, presentación de finalistas presencial o por video, evaluador independiente'
+- 'Ejemplo de accesibilidad y 3 referencias: no hay; el PDF lo dice con franqueza'
+triage:
+  scores:
+    eligibility: 2
+    service_fit: 3
+    budget_value: 2
+    experience_gap: 0
+    capacity: 2
+    evaluation_fit: 1
+    competitiveness: 1
+    contract_risk: 2
+    time: 3
+  blockers: []
+  result:
+    score: 16/27
+    priority: Media
+    mode_suggested: standard
+    blockers: []
+    missing: []
+    deadline_tucuman: Thu 21/01 18:00
+    days_left: 29.3
+pricing:
+  basis: USD 60/h
+  hours: 280
+  total: 16800
+  approved_by_julio: false
+log:
+- 2026-12-23 · ficha desde el RFP completo y el hilo con Matt; propuesta editorial carta en inglés en el orden de los 11 puntos
+- 2026-12-23 · Julio la envió por mail (Gmail, 11:15 Tucumán) con el PDF de esta carpeta

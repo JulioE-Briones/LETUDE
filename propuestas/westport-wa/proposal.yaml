@@ -1,0 +1,188 @@
+slug: westport-tourism
+title: Tourism Marketing Proposal — TWO&HUMAN × City of Westport
+foot: City of Westport · 2027–2028 Tourism Marketing, Website and Social Media Services
+pdf: TWO_HUMAN_Westport_Tourism_Marketing_Proposal.pdf
+lang: en
+format: letter
+theme: {preset: teal-coral}
+table_css: ".ft2 td{padding:5px 11px;font-size:8.9pt}.ft2 td small{font-size:7.6pt}"
+limits: {max_pages: 10, max_mb: 20}
+checks: {must_include: ["$66,760", "$103,760", "$170,520", "RCW 67.28", "None"]}
+requirements:
+  - {id: "8.1", text: Firm overview and relevant experience, covered_by: firm}
+  - {id: "8.2", text: "Approach, two-year schedule, quantities and frequencies", covered_by: quantities}
+  - {id: "8.3", text: "Project manager, staff, subcontractors", covered_by: team}
+  - {id: "8.4", text: Three client references, covered_by: team}
+  - {id: "8.5", text: "2027 and 2028 not-to-exceed budgets", covered_by: budget}
+  - {id: "8.6", text: "Targets, visitor estimates, measurement, sample report", covered_by: dashboard}
+  - {id: "8.7", text: "Transition, ownership, licensing, conflicts, exceptions, addenda, signature", covered_by: close}
+pages:
+  - type: cover
+    kick: Proposal · 2027–2028 Tourism Marketing, Website and Social Media
+    title: Quieter months, ==fuller rooms.==
+    sub: A two-year tourism program for Westport, with seasonal campaigns, a well-kept Experience Westport website, search and social managed every week, and stories made with local creatives, reported against lodging outcomes.
+    for: City of Westport, Washington<br>Attn. Thomas Cappa, City Administrator
+    date: December 2026
+    icons: [target, null, megaphone]
+  - type: cards
+    id: firm
+    kick: 1 · Firm overview and relevant experience
+    h: Who we are, ==and what we bring to Westport.==
+    icon: chat-bubble
+    cols: 3
+    items:
+      - ["TWO&amp;HUMAN", "A marketing and software studio founded in 2026 in San Miguel de Tucumán, Argentina, owned and run by its two co-founders, working remotely in English and Spanish.", Firm]
+      - ["What we do in-house", "Marketing strategy, social media, content writing and design, websites, SEO, Google and Meta ads, analytics dashboards and reporting.", Services]
+      - ["Founders' experience", "Julio has coordinated marketing deliverables, revisions and quality control for international B2B and B2C clients. Mariam is a software engineer who leads websites, analytics and integrations.", Individual]
+      - ["Tourism and lodging tax work", "We have not yet run a destination or lodging tax-funded campaign for a client. This program is built around RCW 67.28: every task and expense has a documented tourism purpose.", Honest answer]
+      - ["Coastal and small communities", "Local creatives, residents, charter operators and businesses supply the stories. We plan, publish, measure and report, so the money stays close to Westport.", Local first]
+      - ["Why a remote team can work", "Answers within Pacific business hours, City accounts kept in City hands, and a monthly report that separates our fees from media and third-party costs.", Fit]
+    note_label: "Work samples:"
+    note: We do not yet have destination campaigns to link. The sample monthly report on page {{page:dashboard}} shows exactly how the City would see results.
+  - type: cards
+    id: approach
+    kick: 2 · Approach and work program
+    h: One plan a year, ==built around overnight stays.==
+    icon: megaphone
+    cols: 3
+    items:
+      - ["Strategy and seasonal calendar", "Review of brand, website, analytics, social and tourism data; meetings with City staff, LTAC and partners; four seasonal campaigns aimed at off-season, midweek and overnight stays.", Strategy]
+      - ["Experience Westport website", "Weekly event and lodging updates, a landing page for each campaign, monthly checks of links, mobile use and accessibility, and SEO on the pages that send visitors to lodging.", Website]
+      - ["Search: SEO and SEM", "Keywords around beaches, fishing, surfing, storm watching and events; Google Ads campaigns approved by the City; conversion tracking on lodging referral clicks.", Search]
+      - ["Social media", "City-designated channels on an approved editorial calendar: four posts a week per channel, reels every month, daily monitoring and replies, sensitive matters escalated to the City.", Social]
+      - ["Locally produced content", "Photo and video days with creatives from Westport and Grays Harbor, and a monthly call for stories from residents, fishermen, charter operators and artists, with releases and alt text.", Local content]
+      - ["Media, partners and events", "Media plans approved in writing before any spend, invoices reconciled monthly with no markup, and co-op ideas with lodging operators, event organizers and regional partners.", Media]
+    note_label: "Lodging tax:"
+    note: every activity and expense in the plan names its tourism purpose under RCW 67.28.080 and 67.28.1816. General City communications stay outside the funded scope.
+  - type: timeline
+    id: plan
+    kick: 2 · Two-year schedule and milestones
+    h: Start in May 2027, ==report through April 2029.==
+    phases:
+      - ["May – Jun 2027", Startup and 2027 plan, ["Accounts, content and analytics inventory", "Baselines set within 30 days", "Final 2027 plan within 60 days"]]
+      - ["Jul – Dec 2027", 2027 campaigns, ["Fall and storm-season campaigns", "2028 plan by September 30", "Monthly reports, LTAC each quarter"]]
+      - ["Jan – Dec 2028", 2028 program, ["Four seasonal campaigns", "Local photo and video days", "2027 annual report by January 31"]]
+      - ["Jan – Apr 2029", Report and handover, ["2028 annual report by January 31", "Files, accounts and records returned", "Final financial reconciliation"]]
+    note: "New campaigns start only after written City approval of the year's plan. Monthly reports arrive within 20 days of each month; LTAC materials arrive 20 working days before each meeting."
+    kpis: [Plans approved before spend, Fees shown apart from media, Local creatives first, City owns every account]
+  - type: matrix
+    id: quantities
+    kick: 2 · Content quantities and service frequencies
+    h: What the City gets, ==and how often.==
+    columns: [Service, What is included, How often]
+    last_right: false
+    rows:
+      - ["Social posts", "Feed posts on each City-designated channel", "4 a week"]
+      - ["Reels or short videos", "Edited from local footage", "4 a month"]
+      - ["Comments and messages", "Monitored, answered or escalated to the City", "Daily; replies within 4 business hours, 8 AM–6 PM Pacific"]
+      - ["Website events and lodging", "Listings added, updated and checked", "Every week"]
+      - ["Campaign landing pages", "One for each seasonal campaign", "2 in 2027, 4 in 2028"]
+      - ["Website health", "Broken links, mobile use, accessibility of new content", "Every month"]
+      - ["Local stories", "Written with residents, businesses and organizations", "2 a month"]
+      - ["SEO", "Technical check and one improved page", "Every month"]
+      - ["Paid search and paid social", "Optimized against lodging referral clicks", "Every week during campaigns"]
+      - ["Local photo and video days", "Westport and Grays Harbor creatives, with releases", "2 in 2027, 4 in 2028"]
+      - ["Partner coordination", "Lodging operators, event organizers, regional partners", "Every quarter"]
+      - ["Reporting", "Monthly report, LTAC update, annual report", "Monthly; quarterly; by January 31"]
+  - type: team
+    id: team
+    kick: 3 · Project manager, staff and references
+    h: Two co-founders, ==one named project manager.==
+    julio_role: Project manager · the City's named contact
+    julio_bio: Leads strategy, campaigns, social media, content and LTAC updates, and writes every monthly report. About 50 hours a month on Westport.
+    mariam_bio: Leads the Experience Westport website, SEO, paid search, analytics and the reporting dashboard. About 30 hours a month on Westport.
+    qa:
+      - ["Who is subcontracted?", "Only local photographers, videographers and writers from Westport, Grays Harbor or the Washington coast, chosen with the City at startup. Everything else is done in-house."]
+      - ["Three client references?", "We do not have three recent destination clients with measurable results to give, and we will not present other work as if it were. The City approves each plan and can end the contract on 30 days' notice."]
+      - ["What about Pacific time?", "We are four to five hours ahead of Pacific Time and cover 8 AM–6 PM Pacific for social replies. Meetings and LTAC updates by video."]
+      - ["Who owns the accounts?", "The City: domain, website, social, ad and analytics accounts stay in City ownership with City admin access. We use named logins with multifactor authentication."]
+  - type: price_table
+    id: budget
+    kick: 4 · 2027 and 2028 not-to-exceed budgets
+    h: $170,520 over two years, ==not to exceed.==
+    tables:
+      - head: ["2027 · May 1 to December 31", USD]
+        currency: "$"
+        total_label: 2027 not to exceed
+        total: 66760
+        rows:
+          - ["Startup, inventory and 2027 plan", "One-time · 60 h at $60", 3600]
+          - ["Monthly services", "Strategy, website, search, social, content, media, partners, reports · 80 h a month × 8", 38400]
+          - ["2028 plan and budget", "Due September 30, 2027 · 16 h", 960]
+          - ["Paid media", "Google and Meta, July to December, City-approved, at net cost", 18000]
+          - ["Local production", "Westport and Grays Harbor creatives, releases and licenses, at cost", 5000]
+          - ["Website and subscriptions", "Squarespace plan, domain, design and scheduling tools, at cost", 800]
+          - ["Travel, taxes, commissions, markups", "Remote work; no commission or markup on media or third parties", 0]
+      - head: ["2028 · January 1 to December 31", USD]
+        currency: "$"
+        total_label: 2028 not to exceed
+        total: 103760
+        rows:
+          - ["Monthly services", "Same scope · 80 h a month × 12 at $60", 57600]
+          - ["2029 plan and 2027 annual report", "Plan for January–April 2029 · 16 h", 960]
+          - ["Paid media", "Four seasonal campaigns, City-approved, at net cost", 36000]
+          - ["Local production", "Four photo and video days, releases and licenses, at cost", 8000]
+          - ["Website and subscriptions", "Squarespace plan, domain and tools, at cost", 1200]
+          - ["Travel, taxes, commissions, markups", "None added", 0]
+    note: "Combined two-year total: $170,520. Rate: $60 an hour for every role, with no price change in 2028. Optional, priced apart: extra media or photo days at cost and extra hours at $60, each approved in writing. January–April 2029 follows the 2029 budget at 2028 rates."
+  - type: matrix
+    id: targets
+    kick: 5 · Performance targets and visitor estimates
+    h: Targets we can measure, ==estimates we can explain.==
+    columns: [Measure, "2027 (May–Dec)", "2028", Source and method]
+    last_right: false
+    rows:
+      - ["Engaged website visits", "+15% vs. same months of 2026", "+25% vs. 2026", "GA4 engaged sessions; baseline set at startup"]
+      - ["Lodging referral clicks", "3,000", "6,000", "GA4 events on links to lodging"]
+      - ["Campaign reach", "150,000 people", "300,000 people", "Meta and Google Ads reports"]
+      - ["Social engagement rate", "3% or more", "3.5% or more", "Platform insights"]
+      - ["Cost per lodging referral click", "$6 or less", "$6 or less", "Media spend ÷ lodging referral clicks"]
+      - ["**Visitors staying overnight in paid lodging**", "**300**", "**600**", "Lodging clicks × 4% booking rate × 2.5 people per party"]
+      - ["**Visitors traveling 50 miles or more**", "**700**", "**1,400**", "Overnight visitors + day trips (event and attraction visits from 50+ miles × 2% × 2.5)"]
+      - ["**Visitors from another state or country**", "**175**", "**350**", "25% of the 50-mile group, replaced by GA4 location data"]
+    note: "Visitor figures are estimates for lodging tax reporting, not verified counts. The categories overlap: an Oregon family staying two nights counts in all three. Impressions, clicks and engagement are never reported as visits. Baselines and rates are confirmed in the first 30 days."
+  - type: concept
+    id: dashboard
+    kick: 5 · Sample monthly report and dashboard
+    h: One page a month, ==fees and media kept apart.==
+    grid: 1fr 1fr 0.85fr
+    cols:
+      - - kind: report
+          eyebrow: MONTHLY REPORT · OCTOBER 2027 · SAMPLE
+          title: Storm-season campaign
+          tiles: [["4,180", "engaged website visits"], ["512", "lodging referral clicks"], ["$5.10", "media cost per lodging click"], ["38,400", "people reached"]]
+          note: Illustrative figures for this sample only
+        - kind: report
+          eyebrow: SPENDING VS. BUDGET
+          title: October · $7,960 of $8,300 planned
+          tiles: [["$4,800", "our fees"], ["$2,960", "media, at net cost"], ["$200", "local production, at cost"], ["$0", "markups or commissions"]]
+          note: Fees always shown apart from media and third-party costs
+      - - kind: list
+          url: Next month · November 2027
+          search: Activities and recommendations
+          chips: [Website, Search, Social, Local content]
+          rows: [["Midweek storm-watching page", "Landing page live November 3"], ["Thanksgiving weekend events", "Listed and checked every week"], ["Move $400 from display to search", "Search brings most lodging clicks"], ["Photo day with a local photographer", "Harbor at dawn, releases signed"]]
+      - - kind: phone
+          handle: Experience Westport
+          headline: Storm season on the South Beach
+          tag: Reel · local footage
+          captions: ["Watch the swell from the jetty", "Then stay the night"]
+          cta: Plan a midweek stay
+    note: Sample prepared for this proposal. Figures, dates and posts are illustrative only; the real report uses the baselines set at startup and the City's approved plan.
+  - type: close
+    id: close
+    kick: 6 · Transition, ownership, exceptions and signature
+    h: City accounts stay ==in City hands.==
+    rows:
+      - ["Transition", "30-day inventory; baselines set"]
+      - ["City ownership and access", "Every account in City ownership"]
+      - ["Third-party licensing", "Licensed for ongoing City use"]
+      - ["Pre-existing tools", "Named before use"]
+      - ["Conflicts of interest", "None"]
+      - ["Exceptions to this RFP", "None"]
+      - ["Addenda acknowledged", "None issued as of Dec 10, 2026"]
+      - ["Authorized representative", "<span style=\"font:italic 700 13pt Georgia,serif\">Julio Briones</span> · Co-founder · electronic signature"]
+    next:
+      - [Submission, "One PDF to ca@ci.westport.wa.us by December 29, 2026, 4:00 PM Pacific Time."]
+      - [Interview, "Available by video for City staff, LTAC or the City Council."]
+      - [Start, "May 1, 2027, or the date in the agreement; no work before Council approval."]

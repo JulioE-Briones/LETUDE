@@ -1,0 +1,317 @@
+slug: lund-website
+title: Website Redesign Proposal — TWO&HUMAN × Lund
+foot: Lund · Website Redesign, Development, Hosting, and Support RFP
+pdf: TWO_HUMAN_Lund_Website_Redesign_RFP_Proposal.pdf
+lang: en
+format: letter
+theme: {preset: teal-coral}
+limits: {max_pages: 20, max_mb: 20}
+checks: {must_include: ["$19,800", "$3,479", "$30,237", "WCAG 2.1"]}
+requirements:
+  - {id: "1", text: Firm overview, covered_by: team}
+  - {id: "2", text: Project team and subcontracting, covered_by: team}
+  - {id: "3", text: Relevant experience and portfolio, covered_by: experience}
+  - {id: "4", text: Approach and methodology, covered_by: approach}
+  - {id: "5", text: Content strategy, covered_by: content}
+  - {id: "6", text: Testing and launch, covered_by: testing}
+  - {id: "7", text: Measuring success, covered_by: success}
+  - {id: "8", text: Proposed platform and rationale, covered_by: platform}
+  - {id: "9", text: "Hosting, maintenance and support plan", covered_by: support}
+  - {id: "10", text: Training plan, covered_by: training}
+  - {id: "11", text: Timeline, covered_by: timeline}
+  - {id: "12", text: Itemized pricing and payment schedule, covered_by: pricing}
+  - {id: "13", text: Optional add-ons, covered_by: options}
+  - {id: "14", text: References, covered_by: terms}
+  - {id: "15", text: Sample contract and terms, covered_by: terms}
+  - {id: "16", text: Ownership and exit terms, covered_by: exit}
+pages:
+  - type: cover
+    kick: Proposal · Website Redesign RFP
+    title: Easy to find, easy to search, ==easy for staff to run.==
+    sub: A new lundvt.org on WordPress, with clear paths for families, referral partners, donors and staff, a search that reads documents, secure forms, and every account and file in Lund's hands.
+    for: Lund<br>Attn. Eric Bronson and Yvonne Lockerby
+    date: January 2027
+    icons: [zoom, null, heart]
+  - type: letter
+    id: letter
+    kick: Cover letter
+    h: Built around your survey, ==owned by Lund.==
+    salutation: Dear Mr. Bronson, Ms. Lockerby and the selection team,
+    size: 9.5pt
+    esign: true
+    paragraphs:
+      - "TWO&amp;HUMAN is a two-person marketing and software studio founded in 2026 in San Miguel de Tucumán, Argentina, working in English. We propose to redesign and rebuild lundvt.org on WordPress so families, referral partners, donors and staff find what they came for, and so your staff can run the site without depending on us or on any single vendor."
+      - "Your survey was clear: the biggest problem is findability. Our plan starts there, with paths for each audience, a search that reads PDF and Word files, plain-language key pages, redirects that protect your search rankings, and sensitive forms kept on a platform your IT and Compliance team approves, with no tracking."
+      - "We have not yet built a website for a nonprofit or human services organization, and we have no live client sites or references to give. We prefer to say so plainly. Instead, page {{page:concept}} shows our concept for Lund, each milestone is approved before it is invoiced, and Lund owns every account and file from day one."
+      - "The one-time project is **$19,800**, within your $20,000 target, with acceptance planned by June 25, 2027. Hosting, licences, maintenance and support cost **$3,479 a year**, priced separately (pages {{page:pricing}}–{{page:payments}})."
+      - "Contact: julio@twoandhuman.com · +54 381 509 8972 (two hours ahead of Eastern Time in winter, one in summer)."
+  - type: team
+    id: team
+    kick: 1–2 · Firm overview and project team
+    h: Two co-founders, ==no subcontractors.==
+    julio_role: Project lead and primary contact
+    julio_bio: Leads discovery, content strategy, writing and editing, training and project management, and is Lund's day-to-day contact. He has coordinated marketing deliverables, revisions and quality control for international B2B and B2C clients.
+    mariam_role: Co-founder · Lead developer and accessibility
+    mariam_bio: Software engineer. Leads information architecture in the build, WordPress development, search, forms, SEO, analytics, accessibility testing, hosting set-up and the maintenance plan.
+    qa:
+      - ["Firm, location, years and size", "TWO&HUMAN, a marketing and software studio in San Miguel de Tucumán, Argentina. Founded in 2026; two co-founders, both on this project, working in English."]
+      - ["Primary point of contact", "Julio Briones · julio@twoandhuman.com · +54 381 509 8972. Tucumán is two hours ahead of Vermont in winter and one in summer."]
+      - ["Subcontracting", "None. Both co-founders do the work. Every third-party tool is disclosed with its owner, licence and cost (page {{page:platform}})."]
+      - ["Who covers absences?", "Both of us work from the same project board, staging site and documentation, so either co-founder can cover the other at any point."]
+  - type: cards
+    id: experience
+    kick: 3 · Relevant experience and portfolio
+    h: What we can show, ==and what we cannot yet.==
+    icon: computer
+    cols: 3
+    items:
+      - ["Three live similar websites", "We have no live client websites to show yet, for nonprofits or anyone else. We would rather say so than show work that is not ours.", Honest answer]
+      - ["Nonprofit and human services work", "We have not yet worked for a nonprofit or human services organization. Discovery is where we learn Lund's three divisions from the people who run them.", Honest answer]
+      - ["Founders' experience", "Julio has coordinated marketing deliverables, revisions and quality control for international clients. Mariam is a software engineer who leads websites, accessibility and analytics.", Individual]
+      - ["A concept for Lund", "Page {{page:concept}} shows how we would approach your homepage, search and staff editing, built from the RFP and your survey findings. It is a concept, not a delivered project.", Sample]
+      - ["How Lund keeps control of the risk", "Four milestones, each approved in writing before it is invoiced. A staging site Lund can open at any time. Every account in Lund's name from day one.", Safeguards]
+      - ["What we can do in the interview", "Walk the selection team through the concept and the plan, answer technical questions with Eric Bronson, and agree the first month of discovery.", Finalist stage]
+  - type: concept
+    id: concept
+    kick: 3 · Portfolio supplement · concept prepared for Lund
+    h: Paths for every audience, ==a search that reads documents.==
+    grid: 1.35fr 1fr
+    cols:
+      - - kind: browser
+          url: lundvt.org · concept
+          brand: Lund
+          nav: [Adoption, Treatment, Families, Refer, Give]
+          cta: Donate
+          eyebrow: FOR CHILDREN AND FAMILIES ACROSS VERMONT
+          headline: Find the right support,<br>in two clicks.
+          sub: Clear paths for families, referral partners, donors and staff, with a search that reads documents too.
+          cards: [["I'm a parent or family", "Programs, resources, how to start"], ["I'm making a referral", "Criteria, forms, contacts"], ["I want to help", "Donate, volunteer, events"]]
+      - - kind: list
+          url: Site search · pages, posts and documents
+          search: referral
+          chips: [All, Pages, News, Documents]
+          rows: [["Sample page · Make a referral", "Page · opens the secure form"], ["Sample PDF · referral checklist", "Matched inside the document text"], ["Sample post · program news", "News · 2026"]]
+        - kind: editor
+          url: Staff view · WordPress block editor
+          blocks: [["Program page pattern", "Staff fill the fields; layout stays consistent"], ["Embedded form", "Built by staff, no developer needed"], ["Donation embed", "Blackbaud code kept as today"]]
+          actions: [Preview, Publish]
+    note: Concept prepared for this proposal. Not a Lund design; menus, names and results are placeholders.
+  - type: cards
+    id: approach
+    kick: 4 · Approach and methodology
+    h: Agree first, design second, ==build once.==
+    icon: puzzle
+    cols: 3
+    items:
+      - ["Discovery · weeks 1 to 4", "Meetings with each division and with audience representatives, review of the survey, content inventory and audit, analytics review. Deliverables: findings summary and project plan.", Discovery]
+      - ["Collaboration with Lund", "Natasha Payton approves content and brand; Eric Bronson reviews security and sensitive-data workflows. A weekly 30-minute call, one shared board, decisions in writing.", Collaboration]
+      - ["Architecture and design", "Site map and audience paths first, then wireframes, then mockups for up to 10 page templates, with two revision rounds. WCAG 2.1 AA and image balance from the first sketch.", Design]
+      - ["Development", "A custom WordPress block theme on a staging site in Lund's hosting account. Core block editor, no page builder, and reusable patterns so staff build pages without code.", Development]
+      - ["Testing", "Functionality, forms, links, redirects, accessibility, performance and display on current browsers and devices, before Lund's two-week review (page {{page:testing}}).", Testing]
+      - ["Launch and after", "DNS cutover with minimal downtime, post-launch checks, a 60-day defect warranty and the maintenance and support plan (page {{page:support}}).", Launch]
+  - type: matrix
+    id: content
+    kick: 5 · Content strategy
+    h: Who writes what, ==agreed before production.==
+    columns: [Content, TWO&HUMAN, Lund staff]
+    last_right: false
+    rows:
+      - ["Inventory and audit", "Inventory of about 40 pages and 40 posts; recommend keep, consolidate, rewrite or remove", "Confirm the recommendation for each page"]
+      - ["Key pages", "Rewrite up to 12: home, 3 division hubs, refer, apply, donate, volunteer, families, about, contact, staff", "Provide facts and approve"]
+      - ["Program and clinical detail", "Edit for clarity, plain language and structure", "Write or confirm clinical and program facts"]
+      - ["Blog posts", "Migrate the agreed posts; improve titles and descriptions for search", "Decide which posts to retire"]
+      - ["Images", "Resize and optimize about 80 images, add alt text, place replacements", "Supply new photos, with consent"]
+      - ["Documents and fillable PDFs", "Inventory; link, index or replace with web forms where Lund agrees", "Decide which stay as PDF"]
+      - ["Microsoft Forms", "Embed or link; sensitive ones reviewed with IT and Compliance", "Own and edit them"]
+      - ["Voice and style", "A short web writing guide: plain language, headings, links, accessibility", "Use it for future posts and pages"]
+    note: "Final inventory, migration plan and the list of pages each side writes are confirmed in discovery and approved in writing before production starts."
+  - type: cards
+    id: testing
+    kick: 6 · Testing and launch
+    h: Checked by us, ==approved by Lund, then live.==
+    icon: tick
+    cols: 3
+    items:
+      - ["Our testing", "Every template and form: test submissions, links, every old URL redirected, page speed, and current Chrome, Safari, Edge and Firefox on desktop, iOS and Android.", Quality]
+      - ["Accessibility testing", "Automated checks with axe and WAVE, plus manual keyboard and screen reader checks with NVDA and VoiceOver on every template. Issues fixed before Lund's review.", WCAG 2.1 AA]
+      - ["Lund's review period", "Two weeks on the staging site with one shared list of comments. We fix and confirm each item, and Lund's project lead signs off in writing.", Approval]
+      - ["Launch and DNS cutover", "A weekday-morning launch, Eastern Time. DNS lowered days before and switched with Eric Bronson; SSL, CDN, forms and donations checked within the hour.", Go-live]
+      - ["Post-launch checks", "Same day and one week later: forms, donations, search, redirects, analytics events, Search Console and uptime.", Follow-up]
+      - ["Archiving the current site", "A full backup and a static archive of the current site delivered to Lund. The old hosting is closed only after Lund confirms, about 30 days after launch.", Retirement]
+  - type: cards
+    id: success
+    kick: 7 · Measuring success
+    h: Measured before launch, ==and again after.==
+    icon: chart
+    cols: 3
+    items:
+      - ["Baseline first", "In discovery we record current numbers from Lund's analytics and Search Console and run a short findability test with staff, families and partners.", Baseline]
+      - ["Findability", "Site search logs reviewed monthly: top searches, searches with no results and exits after search. Menus and pages adjusted from what people actually look for.", Search]
+      - ["Key actions", "Events in Lund's analytics for donations, contact requests and other non-sensitive forms. Referral and application pages track only clicks to the secure form, after IT and Compliance review.", Actions]
+      - ["Search and AI visibility", "Search Console impressions, clicks and indexed pages, plus a quarterly check of how ChatGPT, Google AI Overviews and Copilot describe Lund's services.", SEO and GEO]
+      - ["Navigation test", "The same short task test before launch and three months after: find a program, a referral path, the donation page and a contact.", Usability]
+      - ["Reporting", "A one-page report 30 and 90 days after launch, then monthly within the support plan: what changed, what worked and what we recommend next.", Reports]
+  - type: matrix
+    id: platform
+    kick: 8 · Proposed platform and rationale
+    h: WordPress, kept simple, ==so any firm can support it.==
+    columns: [Component, Proposed tool, Licence and owner, Annual cost]
+    last_right: false
+    rows:
+      - ["CMS", "WordPress, the platform Lund's staff already use", "Open source (GPL)", "$0"]
+      - ["Theme and editing", "Custom block theme for Lund; core block editor, no page builder", "Owned by Lund (GPL)", "$0"]
+      - ["Site search", "Relevanssi Premium: pages, posts and PDF and Word contents", "Annual licence in Lund's name", "€100 list"]
+      - ["Forms", "Gravity Forms Basic, for non-sensitive forms staff build", "Annual licence in Lund's name", "$59"]
+      - ["Sensitive forms", "Secure platform approved by Lund IT and Compliance, embedded", "Lund's account", "Lund's plan"]
+      - ["Donations", "Blackbaud embed, as today", "Lund's account", "Lund's plan"]
+      - ["SEO, security, MFA", "The SEO Framework, Wordfence and Two Factor, free versions", "Open source (GPL)", "$0"]
+      - ["Backups", "Host's daily backups plus an off-site copy to Lund's cloud storage", "Lund's accounts", "$0"]
+      - ["Analytics", "Google Analytics 4 and Search Console", "Lund's accounts", "$0"]
+      - ["Hosting", "Kinsta single-site plan, or an equivalent managed host", "Lund's account", "$420"]
+    note: "No proprietary code of ours and no page builder: another qualified WordPress firm can support the site without rebuilding it. List prices checked in December 2026. Sensitive data never passes through WordPress, analytics or tracking."
+  - type: cards
+    id: support
+    kick: 9 · Hosting, maintenance and support plan
+    h: A plan with hours, times and ==a warranty in writing.==
+    icon: setting
+    cols: 3
+    items:
+      - ["Hosting", "Managed WordPress hosting with CDN, SSL, staging and daily backups, in Lund's own account, with the host's own round-the-clock infrastructure support. We are added as users and can be removed at any time.", Hosting]
+      - ["Routine maintenance included", "WordPress, theme and plugin updates tested on staging first; uptime and security monitoring; malware scans; an off-site backup copy; a restore test every quarter; a monthly report.", Maintenance]
+      - ["Support hours and rates", "4 hours a month cover routine maintenance and support requests. Extra hours at $60, approved in writing before work starts. Unused hours do not roll over.", Hours]
+      - ["Response times · our SLA", "Critical (site down, security incident, donations broken): first response within 2 business hours. High: 4 business hours. Normal: 1 business day. Content help: 2 business days.", SLA]
+      - ["Coverage and escalation", "Monday to Friday, 9:00 to 5:00 Eastern, except U.S. federal holidays. Uptime alerts reach both co-founders. Escalation: Mariam, then Julio, then the host's support.", Coverage]
+      - ["Defect warranty and exclusions", "60 days after launch, defects in our work are fixed at no charge. Not included: new features or templates, content writing, third-party outages, or changes made by others.", Warranty]
+  - type: cards
+    id: training
+    kick: 10 · Training plan
+    h: Staff who can publish ==on their own.==
+    icon: notebook
+    cols: 3
+    items:
+      - ["Who we train", "Three roles: administrators, editors who manage pages and forms, and authors who publish blog posts. Each session is planned for its role.", Roles]
+      - ["Live sessions", "Three video sessions of 60 to 90 minutes in the review weeks, on the staging site with Lund's own content, recorded for future staff.", Sessions]
+      - ["What staff learn", "Editing pages with patterns, publishing posts, adding and sizing images with alt text, building and editing forms, and reading search and analytics reports.", Topics]
+      - ["Written guide", "A short illustrated guide in Lund's shared drive: step-by-step tasks, an accessibility checklist, image sizes and who to contact.", Documentation]
+      - ["Short videos", "Screen recordings of two to four minutes for the most frequent tasks, so staff can learn again at their own pace.", Recordings]
+      - ["After launch", "A check-in session 30 days after launch. After that, questions are covered by the support hours in the maintenance plan.", Follow-up]
+  - type: timeline
+    id: timeline
+    kick: 11 · Timeline
+    h: Accepted by June 25, ==inside this fiscal year.==
+    phases:
+      - ["Weeks 1–4 · Feb 15 to Mar 12", "Discovery and architecture", ["Stakeholder meetings, survey review", "Content inventory, audit, analytics", "Findings, project plan, site map"]]
+      - ["Weeks 5–9 · to Apr 16", "Content and design", ["Wireframes, then mockups for up to 10 templates", "Two revision rounds", "Key page rewrites begin"]]
+      - ["Weeks 10–15 · to May 28", "Build and migration", ["Block theme on staging", "Search, forms, SEO, analytics", "Migration of agreed content"]]
+      - ["Weeks 16–19 · to Jun 25", "Test, train, launch", ["Our testing and accessibility checks", "Two-week Lund review and training", "Launch, DNS cutover, acceptance"]]
+    note: "Assumes a signed contract in early February and a February 15, 2027 start, Lund feedback within 5 business days, and the secure form platform approved by week 9. Acceptance is planned five days before Lund's June 30 deadline."
+    kpis: [Site map approved · Mar 12, Design approved · Apr 16, Staging complete · May 28, Accepted · Jun 25]
+  - type: price_table
+    id: pricing
+    kick: 12 · Itemized pricing
+    h: $19,800 for the project, ==hosting and support priced apart.==
+    tables:
+      - head: ["One-time project · by phase", USD]
+        currency: "$"
+        total_label: One-time total · 330 hours
+        total: 19800
+        rows:
+          - ["Discovery and content audit", "Meetings, survey review, inventory, analytics, plan · 30 h", 1800]
+          - ["Information architecture", "Site map, audience paths, navigation, URL map · 20 h", 1200]
+          - ["UX and visual design", "Wireframes, mockups for up to 10 templates · 56 h", 3360]
+          - ["Content strategy and editing", "Audit decisions, up to 12 key pages rewritten · 30 h", 1800]
+          - ["WordPress development", "Block theme, templates, patterns, embeds · 80 h", 4800]
+          - ["Search, forms, SEO, analytics", "Document search, up to 5 forms, redirects · 30 h", 1800]
+          - ["Content migration", "About 40 pages, 40 posts, 80 images, documents · 30 h", 1800]
+          - ["Testing, accessibility, launch", "QA, WCAG checks, DNS cutover, archive · 24 h", 1440]
+          - ["Training and documentation", "3 live sessions, guide and short videos · 10 h", 600]
+          - ["Project management", "Weekly calls, board, reports, approvals · 20 h", 1200]
+      - head: ["Required recurring costs · per year", USD]
+        currency: "$"
+        total_label: Year 1 total
+        total: 3479
+        rows:
+          - ["Managed hosting", "Kinsta single-site, in Lund's name · $35 a month list", 420]
+          - ["Site search licence", "Relevanssi Premium · €100 list, estimated in USD", 120]
+          - ["Forms licence", "Gravity Forms Basic, one site", 59]
+          - ["Free components", "WordPress, Lund's theme, SEO, security, backups", 0]
+          - ["Maintenance and support", "4 hours a month · $240 a month", 2880]
+  - type: matrix
+    id: payments
+    kick: 12 · Itemized pricing · payment schedule, totals and terms
+    h: Paid by milestone, ==invoiced by June 30.==
+    columns: [Item, Timing or condition, Amount]
+    last_right: false
+    rows:
+      - ["Milestone 1 · contract signed and kickoff", "February 2027 · 20%", "$3,960"]
+      - ["Milestone 2 · findings, project plan and site map approved", "March 2027 · 20%", "$3,960"]
+      - ["Milestone 3 · wireframes and design approved", "April 2027 · 25%", "$4,950"]
+      - ["Milestone 4 · launch and Lund acceptance", "By June 30, 2027 · 35%", "$6,930"]
+      - ["**One-time project, this fiscal year**", "All four milestones", "**$19,800**"]
+      - ["Recurring, year 1", "Hosting and licences from the start of development; maintenance from launch", "$3,479"]
+      - ["**Three-year total**", "Project plus three years of hosting, licences and support", "**$30,237**"]
+      - ["Included quantities", "About 40 pages, 40 posts, 80 images; up to 10 templates and 5 forms; PDF and Word search; Blackbaud and email sign-up", "Confirmed in discovery"]
+      - ["Out-of-scope work", "Written request, estimate within 2 business days, Lund approval", "$60 an hour"]
+      - ["Renewal assumptions", "Licences at December 2026 list prices; our fees fixed for three years", "Included above"]
+      - ["Dependencies", "Feedback in 5 business days; secure form platform approved by week 9; DNS access", "Timing"]
+    note: "If a delay outside our control moves acceptance past June 30, 2027, milestone 4 is invoiced at acceptance in the next fiscal year. No other one-time work is planned after June 30."
+  - type: matrix
+    id: options
+    kick: 13 · Optional add-ons
+    h: Recommended extras, ==each priced on its own.==
+    columns: [Optional add-on, Price, What it includes]
+    last_right: false
+    rows:
+      - ["Additional page rewrites", "$120 a page", "Beyond the 12 key pages; about 2 hours each"]
+      - ["Additional forms", "$180 a form", "Beyond the 5 included; about 3 hours each"]
+      - ["OCR for scanned PDFs", "$60 an hour", "Quoted after the document audit"]
+      - ["Email marketing connection", "$240", "Sign-up form linked to Lund's email platform · 4 h"]
+      - ["Events calendar", "$1,200", "Events with categories and registration links · 20 h"]
+      - ["Recruitment page connection", "$240", "Embed or link Lund's careers or applicant system · 4 h"]
+      - ["Post-launch usability test", "$960", "Five people per audience, report and fix list · 16 h"]
+      - ["Quarterly SEO and AI visibility review", "$360 a quarter", "Content and search recommendations · 6 h"]
+      - ["Photo sourcing and art direction", "$60 an hour", "Images at cost, with Lund's approval"]
+    note: "Add-ons never change the one-time project price or the maintenance fee unless Lund approves them in writing."
+  - type: cards
+    id: terms
+    kick: 14–15 · References and sample terms of service
+    h: Plain terms, ==and a straight answer on references.==
+    icon: file-text
+    cols: 3
+    items:
+      - ["14 · References", "We have no client references yet. Instead, Lund approves every milestone before paying it, sees the staging site at any time, and can end the contract after any milestone.", Honest answer]
+      - ["Scope and changes", "The scope is the RFP plus this proposal, confirmed in discovery. Any change goes through a written request and estimate and is approved by Lund before work starts.", Scope]
+      - ["Payments", "Milestone invoices in U.S. dollars, payable within 30 days; maintenance invoiced monthly from launch. IRS Form W-8BEN-E as a foreign vendor.", Payment]
+      - ["Acceptance", "Lund's project lead reviews each milestone within 5 business days. Reasonable comments are fixed before acceptance, which is given in writing.", Acceptance]
+      - ["Warranty", "60 days after launch, defects in our work are fixed at no charge. Accessibility issues against WCAG 2.1 AA at launch are treated as defects.", Warranty]
+      - ["Confidentiality and data", "We sign Lund's confidentiality agreement. No client data on our devices, MFA on every account, and we never handle sensitive form contents.", Confidentiality]
+  - type: cards
+    id: exit
+    kick: 16 · Ownership and exit terms
+    h: Lund owns the site, ==and can leave at any time.==
+    icon: lock
+    cols: 3
+    items:
+      - ["Lund owns all site assets", "Content, custom theme code, designs, files and documentation created under the contract belong to Lund. No proprietary code of ours is used.", Ownership]
+      - ["Accounts in Lund's name", "Domain, hosting, WordPress, licences, analytics, Search Console and forms are opened in Lund's name. We work with our own logins and MFA.", Control]
+      - ["Third-party components disclosed", "A list of every plugin and service with owner, licence, renewal cost and transfer terms is part of the handoff documentation.", Transparency]
+      - ["Exit package", "Within 10 business days of notice: content and database export, theme source files, configuration notes, account inventory and a handoff call with the next vendor.", Transition]
+      - ["Termination", "Either party can end the contract with 30 days' written notice. Lund pays only for work delivered and accepted. No exit fees.", Terms]
+      - ["Access removed at the end", "We remove our user accounts and delete our copies of Lund's files, and confirm it in writing.", Closure]
+  - type: close
+    id: close
+    kick: Summary and signature
+    h: Ready to start on ==February 15, 2027.==
+    rows:
+      - ["One-time project", "$19,800 · within the $20,000 target"]
+      - ["Acceptance planned", "June 25, 2027"]
+      - ["Hosting, licences and support", "$3,479 a year"]
+      - ["Three-year total", "$30,237"]
+      - ["Client references", "Not yet (page {{page:terms}})"]
+      - ["Subcontractors", "None"]
+      - ["Proposal valid", "90 days"]
+      - ["Authorized representative", "<span style=\"font:italic 700 13pt Georgia,serif\">Julio Briones</span> · Co-founder · electronic signature"]
+    next:
+      - [Interview, "Available by video for finalist interviews, January 11 to 22, 2027."]
+      - [Contract, "Lund's services agreement or ours, signed by both parties."]
+      - [Start, "Discovery kickoff with Natasha Payton and Eric Bronson in the first week."]

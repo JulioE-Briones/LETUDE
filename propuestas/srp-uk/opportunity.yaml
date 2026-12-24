@@ -1,0 +1,153 @@
+id: srp-uk
+client: Society for Radiological Protection — SRP (Reino Unido)
+title: Tender Document for a New Society Website
+ref: SRP Website Requirements (sin número de referencia)
+status: ready
+mode: standard
+deadline: 2027-01-31 23:59 Europe/London (sin hora publicada; se asume fin del día = 20:59 Tucumán del 31/1; conviene enviar el viernes 29/1)
+submit:
+  channel: email
+  to: admin@srp-uk.org
+  subject: 'no exigido (propuesto: Proposal — New SRP Website — TWO&HUMAN)'
+  format: propuesta escrita en inglés; sin límite de páginas; contrato de mantenimiento detallado por separado (§3)
+  notes: consultas al Chair of the IT Committee por el mismo mail (§2, §15). La SRP Style Guide 'can be provided' (§8); no hay registro de contacto previo.
+sources:
+- doc: SRP Website Specification (Tender Document for a New Society Website)
+  where: zip 23/12 12-SRP/SRP_Website_Specification.pdf (7 págs.; texto en scratchpad b1223/txt/srp-spec.txt)
+  read: '2026-12-24'
+  notes: objetivos §3, problemas §4, alcance §5, funcionales §6, no funcionales §7, diseño §8, contenido §9, hosting §10, presupuesto §11, cronograma §12, soporte §13, criterios §14,
+    entrega §15, condiciones §16
+- doc: Brief 23/12 ficha 12
+  where: upload 23/12
+  read: '2026-12-24'
+  notes: requisitos punto por punto, costos dentro de £30–50k (precio lo define Julio), cronograma a mayo 2027, plan de migración (20 %); webs de ejemplo y referentes [PENDIENTE DE JULIO]
+- doc: Precios de terceros (auditoría mínima)
+  where: web, 24/12/2026
+  read: '2026-12-24'
+  notes: 'Gravity Forms Elite USD 259/año, sitios ilimitados; Stripe add-on requiere Pro o superior (gravityforms.com/pricing y /add-ons/stripe). Kinsta: planes desde USD 35/mes, multisite
+    en todos los planes salvo Single 35k y Single 20GB; data centre London (europe-west2) (kinsta.com/pricing, kinsta.com/docs/data-center-locations). Stripe UK: 1,5 % + 20p por tarjeta
+    UK estándar (stripe.com/gb/pricing)'
+- doc: Gmail
+  where: búsqueda 'SRP' / srp-uk.org
+  read: '2026-12-24'
+  notes: sin hilos con SRP; sin contacto previo
+budget:
+  amount: £30–50k para la construcción (§11); hosting, mantenimiento y opciones aparte
+  currency: GBP
+  usd: 55600
+  notes: 'pago de la construcción en dos partes: al inicio y al terminar (§16); mantenimiento por períodos renovables de 3 años con revisión anual'
+eligibility:
+  foreign_ok: null
+  evidence: el pliego no pone requisitos de ubicación, registro ni seguros
+  blockers: []
+format_limits:
+  max_pages: null
+  max_mb: null
+  language: en
+  order: 'sin orden exigido; se sigue el de la especificación: objetivos y problemas, funcionales, no funcionales, diseño, RPC y micrositios, migración, hosting y GDPR, cronograma, capacitación,
+    sitios y referentes, costos, mantenimiento'
+  forms: []
+mandatory:
+- id: 15a
+  text: Cómo se cumplen los requisitos y las opciones adicionales
+  source: §15
+  status: ok
+  page: problems, functional-1, functional-2, nonfunctional, rpc
+- id: 15b
+  text: Desglose de costos por aspecto y cronograma hasta la finalización
+  source: §15, §11, §12
+  status: ok
+  page: price, options, plan
+- id: 15c
+  text: Detalle de la capacitación
+  source: §15, §13
+  status: ok
+  page: training
+- id: 15d
+  text: Sitios diseñados o mantenidos y nombres de referentes
+  source: §15
+  status: gap
+  page: experience
+- id: 6p
+  text: Plugins descritos con sus costos continuos
+  source: §6
+  status: ok
+  page: options
+- id: '10'
+  text: Detalle y ubicación del servidor e implicancias GDPR; backups con rollback a 24 h; dominios srp-uk.org y ukrpc.org.uk
+  source: §10
+  status: ok
+  page: hosting
+- id: 3m
+  text: Contrato de mantenimiento detallado por separado (seguridad, bugs, analítica, resiliencia)
+  source: §3, §13
+  status: ok
+  page: maintenance
+- id: '16'
+  text: PI del dominio, código y contenido de la Sociedad; exportación legible; pago en dos partes; mantenimiento 3 años renovable
+  source: §16
+  status: ok
+  page: close
+evaluation:
+- criterion: Cost
+  weight: 40%
+- criterion: Technical approach and meeting of specification
+  weight: 40%
+- criterion: Ease of migration
+  weight: 20%
+key_facts:
+- Sociedad profesional colegiada y charity; principal cuerpo independiente de protección radiológica del RU; 2.000+ miembros (§1)
+- El sitio actual tiene más de 10 años; problemas de seguridad, actualizaciones, móvil, búsqueda, documentos, videos, imágenes y roles (§1, §4)
+- 'Documentos: ~200 de la Sociedad y ~800 presentaciones archivadas; sistema propio o SharePoint (§6)'
+- 'Micrositio de eventos: inscripción con opciones múltiples, Stripe, abstracts, facturas y recibos de IVA, exportar a planilla, asistencia, certificados automáticos tras el feedback
+  (§5, §6)'
+- Nuevo sitio del Radiation Protection Council (ukrpc.org.uk) con registro buscable por nivel (§5, §10)
+- 'No funcionales: white label, 99,9 % uptime, WCAG 2.1/2.2 AA, informe de vulnerabilidades, documentos privados fuera del alcance de crawlers de IA, login visible en móvil, mapa del
+  sitio (§7)'
+- Lanzamiento deseado hacia la conferencia anual de mayo de 2027 o lo antes posible después (§12)
+- Bugs corregidos en 4 semanas; mantenimiento con pruebas de seguridad rutinarias, arreglos menores y métricas (§13)
+differentiators:
+- WordPress multisite en un data centre de Londres, con un solo código para el sitio principal, el RPC, eventos y micrositios futuros, todo a nombre de la SRP
+- Plan de migración con inventario revisable, nombres de archivo preservados, conteos automáticos, redirecciones 301 y sitio viejo de respaldo 30 días
+- 'Lanzamiento en dos fases: sitio principal, área de socios, documentos, formularios y RPC antes de la conferencia de mayo; micrositio de eventos en julio'
+- Solo un plugin pago (Gravity Forms Elite); el resto libre o desarrollado a medida y propiedad de la SRP
+risks:
+- 'Piden sitios diseñados o mantenidos y referentes: no podemos nombrar ninguno (los dos clientes reales no se nombran); se dice con franqueza'
+- 'Alcance técnico grande para dos personas: 930 h entre marzo y julio, con otras propuestas abiertas (capacidad)'
+- 'Plataforma actual desconocida (srp-uk.org no accesible desde esta sesión): supuestos sobre exportación de datos'
+- Fecha de la conferencia de mayo 2027 sin confirmar; el plan asume inicio el 1/3
+- Hosting y correo transaccional con precio a confirmar en discovery
+pending_for_julio:
+- Precio de construcción £42.780 (930 h × £46) con pagos 50/50 (£21.390 al inicio y £21.390 al terminar)
+- 'Opciones: base de socios completa con datos financieros £5.520 (120 h); micrositio temático adicional £552 c/u (12 h); test de penetración CREST a costo'
+- 'Mantenimiento (contrato aparte, 3 años renovable): Care £460/mes (10 h) o Care Plus £690/mes (15 h); trabajo extra £46/h o £368/día'
+- 'Sitios de ejemplo y referentes: no hay; el PDF lo dice con franqueza y ofrece una demostración en vivo en la preselección'
+- Confirmar si consultamos al Chair of the IT Committee la fecha de la conferencia, la plataforma actual y la Style Guide antes de enviar
+triage:
+  scores:
+    eligibility: 3
+    service_fit: 3
+    budget_value: 2
+    experience_gap: 0
+    capacity: 1
+    evaluation_fit: 2
+    competitiveness: 1
+    contract_risk: 2
+    time: 3
+  blockers: []
+  result:
+    score: 17/27
+    priority: Media
+    mode_suggested: standard
+    blockers: []
+    missing: []
+    deadline_tucuman: Sun 31/01 20:59
+    days_left: 38.4
+pricing:
+  basis: GBP 46/h (USD 60/h)
+  hours: 930
+  total: 42780
+  currency: GBP
+  approved_by_julio: false
+log:
+- 2026-12-24 · ficha desde la especificación completa (7 págs.) y el brief; propuesta editorial A4 en inglés británico

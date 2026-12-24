@@ -1,0 +1,59 @@
+id: ird-kuyakhanya
+client: IRD Global (proyecto Kuyakhanya, Sudáfrica)
+title: Design Finalization, Development and Implementation of the Kuyakhanya Digital Platform
+ref: IRD-G/RFP/2612-01 (emitida 11/12/2026)
+status: blocked
+mode: strategic
+deadline: 2027-01-11 23:59 Africa/Johannesburg (18:59 Tucumán)
+submit:
+  channel: email
+  to: procurement@ird.global
+  subject: RFP – Kuyakhanya Digital Platform Development – IRD-G/RFP/2612-01 – [Company Name]
+  format: propuesta técnica PDF + propuesta financiera PDF separada (USD) + registro de la empresa y constancia fiscal
+  notes: aclaraciones cerradas el 16/12; plazo no se extiende; IRD mandó RFP y aclaraciones el 23/12 (bcc)
+sources:
+- doc: RFP 2612-01 (Digital App - KK).pdf
+  where: Gmail 1a2a2fd8e81c67a2 (adjunto); texto en scratchpad ird/rfp.txt
+  read: '2026-12-24'
+  notes: §3 elegibilidad, §4 técnica, §5 financiera, §7 criterios, §10 entrega
+- doc: Clarifications - RFP 2612-01 (Digital App - KK).pdf
+  where: Gmail 1a2a2fd8e81c67a2 (adjunto)
+  read: '2026-12-24'
+  notes: no leído en detalle; el bloqueo de §3 y §10 decide
+budget:
+  amount: no publicado
+  currency: USD
+  usd: null
+eligibility:
+  foreign_ok: true
+  evidence: '''Both South African and international firms are eligible'' (portada)'
+  blockers:
+  - '''Legally registered firm'' (§3) y ''Company registration and applicable tax-compliance documentation'' (§10): TWO&HUMAN no está constituida'
+  - '''At least two comparable assignments'', referencias de clientes y CVs (§4): app Android offline-first con sincronización P2P, datos de salud infantil; no hay'
+  - Equipo pedido — arquitectura, Android, web, backend, QA, seguridad, DevOps e implementación con capacidad de despliegue en Sudáfrica (§3)
+triage:
+  scores:
+    eligibility: 0
+    service_fit: 1
+    budget_value: 2
+    experience_gap: 0
+    capacity: 0
+    evaluation_fit: 0
+    competitiveness: 0
+    contract_risk: 1
+    time: 2
+  blockers:
+  - firma legalmente registrada con constancia fiscal
+  - dos asignaciones comparables y referencias
+  result:
+    score: 6/27
+    priority: Descartada
+    mode_suggested: standard
+    blockers:
+    - firma legalmente registrada con constancia fiscal
+    - dos asignaciones comparables y referencias
+    missing: []
+    deadline_tucuman: Mon 11/01 18:59
+    days_left: 18.4
+log:
+- 2026-12-24 · bloqueo crítico registrado: exige firma legalmente registrada, constancia fiscal y dos proyectos comparables de apps móviles offline-first

@@ -1,0 +1,156 @@
+slug: afec-ocr-technical
+title: Every Visit, Counted Once — TWO&HUMAN × AFEC
+foot: AFEC RFP · Clinic Form Digitisation · Technical proposal
+pdf: TWO_HUMAN_AFEC_Clinic_Form_Digitisation_Technical_Proposal.pdf
+lang: en
+format: a4
+theme: {preset: navy-orange}
+limits: {max_pages: 14, max_mb: 20}
+checks: {must_include: ["300–500", "14 December 2026"]}
+requirements:
+  - {id: "5a", text: Agency and team, covered_by: agency}
+  - {id: "5b", text: Approach and comparable work, covered_by: approach}
+  - {id: "5c", text: Delivery plan, covered_by: plan}
+  - {id: "3", text: Pilot, acceptance and rollout, covered_by: pilot}
+  - {id: "4", text: Patient data, support and handover, covered_by: data}
+pages:
+  - type: cover
+    kick: Technical proposal · AI-assisted OCR for clinic forms
+    title: Every visit, ==counted once.==
+    sub: A pilot-first OCR service that turns AFEC's handwritten clinic forms into checked, structured data, with a human reviewer for every uncertain value and no duplicate visits.
+    for: Anushkaa Foundation for Eliminating Clubfoot (AFEC)<br>RFP · Clinic Form Digitisation
+    date: December 2026
+    icons: [file-text, null, mobile]
+  - type: letter
+    id: agency
+    kick: Agency and team
+    h: Who we are, ==and who does what.==
+    salutation: Dear AFEC team,
+    paragraphs:
+      - TWO&amp;HUMAN is pleased to submit this technical proposal for the AI-assisted OCR solution for clinic forms. Our commercial proposal is attached as a separate file, as requested.
+      - We are a software and marketing studio founded in 2026 in San Miguel de Tucumán, Argentina, owned and run by its two co-founders. We work remotely in English. We are not registered in India, so CIN and GSTIN do not apply to us.
+      - "**Delivery, testing and pilot reporting:** Julio Briones, Co-founder. **OCR pipeline, Android capture, security and ongoing support:** Mariam Neme, Co-founder and software engineer. Details on page {{page:team}}."
+      - "Contact: **Julio Briones** · julio@twoandhuman.com · +54 381 509 8972."
+  - type: heard
+    kick: 01 · What we understood
+    h: Reliable data from paper, ==without losing a visit.==
+    stats: [["300–500", "representative pages in a pilot, scored on a test set kept apart from tuning data"], ["4", "jobs: capture, extract and validate, handle repeat scans, review and export"], ["1", "copy of each visit, even after repeat scans and retried uploads"], ["14 Dec", "2026 deadline; technical and commercial proposals sent as separate files"]]
+    left: Clinics record each child's visits on paper and may scan the same page again as visits are added. AFEC needs those pages turned into structured data for programme reporting, from historical scans and new uploads, with its own validation rules applied.
+    right: Staff trust the numbers. Clear values flow through on their own; uncertain ones reach a reviewer next to the source image; conflicts never overwrite a saved visit; and reports by date, district and clinic download in Excel when needed.
+    sources: "Source: AFEC RFP, AI assisted OCR for clinic forms (DevNetJobsIndia 309288), §1–7."
+  - type: steps
+    id: approach
+    kick: 02 · Proposed architecture
+    h: Four steps, ==one source of truth.==
+    items:
+      - [mobile, Capture, "Android app that works offline, checks image quality, asks for a retake and shows upload status."]
+      - [zoom, Extract, "Form version detected; patient ID and visit rows read; each value gets a confidence score."]
+      - [tick, Validate, "AFEC's rules across visits and pages; repeat scans matched by ID and visit serial."]
+      - [chart, Review and export, "Workspace with the source image; corrections logged; Excel and CSV exports."]
+    chips: [Historical and ongoing uploads, Batch intake, Unreadable pages flagged, Every correction audited]
+  - type: concept
+    kick: 03 · Preliminary concept
+    h: From a clinic photo ==to a reviewed record.==
+    grid: 1fr 1.25fr
+    cols:
+      - - kind: phone
+          handle: AFEC Capture
+          headline: Clinic form · page 2
+          tag: Image quality good
+          captions: [3 pages waiting for signal, 41 pages uploaded today]
+          cta: Take next page
+      - - kind: report
+          eyebrow: REVIEW QUEUE · THIS WEEK
+          title: District A · 4 clinics
+          tiles: [["86%", "accepted automatically"], ["11%", "sent to review"], ["3%", "new photo needed"], ["0", "duplicate visits"]]
+          note: Illustrative figures, not pilot results
+        - kind: promo
+          eyebrow: CONFLICT · SAME VISIT, TWO SCANS
+          title: Visit 6 has two dates
+          text: The saved entry stays until an authorised reviewer chooses, with both images side by side.
+          cta: Review
+    note: Preliminary concept prepared for this proposal to show the workflow. Screens, fields and figures are illustrative and are defined with AFEC in the requirements phase.
+  - type: cards
+    kick: 04 · Approach, models and dependencies
+    icon: puzzle
+    h: Proven building blocks, ==chosen by measured accuracy.==
+    items:
+      - ["OCR and AI models", "A cloud document AI service (Google Document AI or Azure AI Document Intelligence) and a vision-language model for handwritten rows. The pilot picks the mix by measured accuracy and cost.", "Models"]
+      - ["Validation rules AFEC can edit", "Date, sequence, code and cross-visit rules live in a versioned rules table that admins update; each change is tested on sample pages before use.", "Rules"]
+      - ["Repeat scans", "Each visit is keyed by patient ID and visit serial number. New visits are saved once; conflicting values go to review; the saved entry stays until resolved.", "Duplicates"]
+      - ["Custom development", "Android capture app, processing pipeline, rules engine, review workspace, Excel reports and the agreed Excel or CSV export.", "Build"]
+      - ["Third-party dependencies", "Cloud hosting in an Indian region, the OCR and AI APIs, and open-source libraries, each listed with its licence in the handover pack.", "Dependencies"]
+      - ["Options and departures", "Direct system integration is quoted separately, as the RFP asks. No other departures from the requested scope.", "Scope"]
+  - type: cards
+    id: pilot
+    kick: 05 · Pilot, acceptance and rollout
+    icon: target
+    h: Measured on your pages ==before any rollout.==
+    items:
+      - ["Test set agreed first", "300–500 representative pages: historical and recent forms, hard handwriting, poor photos, continuation pages and repeat scans. A manually verified set kept apart from tuning.", "Before"]
+      - ["Field-level accuracy", "Before human correction, separately for patient IDs, visit dates, treatment and material codes, by form version and image quality; blanks and extra rows scored as agreed.", "Accuracy"]
+      - ["Rules and duplicates", "Missed rule violations, wrong flags, missed new visits and duplicates created; proof that conflicts reach review and retried uploads leave one copy.", "Integrity"]
+      - ["Operational performance", "Share accepted automatically, sent to review or needing a new scan; turnaround per page; reviewer minutes per 100 pages.", "Operations"]
+      - ["Proposed thresholds", "On readable images: patient ID 95%, visit dates 90%, treatment and material codes 90% before correction; 0 duplicates; all conflicts routed to review. Final values set with AFEC.", "Targets"]
+      - ["Report and approval", "Pilot report and an updated specification of fields, rules, exports and test cases. Rollout starts only after AFEC's written approval.", "Gate"]
+  - type: cards
+    id: data
+    kick: 06 · Patient data and security
+    icon: lock
+    h: Children's records, ==handled with care.==
+    items:
+      - ["Where data lives", "Images and records hosted in a Google Cloud or Microsoft Azure region in India. AI processing through enterprise APIs whose terms exclude training on customer data.", "Hosting"]
+      - ["Who can see what", "Role-based access for clinic staff, reviewers and admins; two-factor login; identifiers masked in exports for users who do not need them.", "Access"]
+      - ["Encryption and logs", "Encrypted in transit and at rest; audit log of every view, correction and export; daily encrypted backups kept 30 days.", "Security"]
+      - ["Incidents", "AFEC notified within 24 hours of detecting an incident, with impact, cause and fix; we support any reporting AFEC must make under Indian law.", "Incidents"]
+      - ["Retention and deletion", "Images, records and backups kept and deleted on AFEC's schedule, with a deletion certificate. AFEC data is used only to deliver this service.", "Retention"]
+      - ["Subcontractors", "No subcontractors beyond the cloud and AI providers named in the final architecture, each disclosed to AFEC before use.", "Providers"]
+  - type: cards
+    kick: 07 · Support, ownership and handover
+    icon: sheild
+    h: Clear commitments, ==and a clean exit.==
+    items:
+      - ["Support hours", "Monday to Friday by email and WhatsApp, with a daily call window of 17:30–20:30 IST; automated monitoring alerts around the clock.", "Hours"]
+      - ["Response and resolution", "Outage or data loss: response 2 hours, restore within 8 hours. Incorrect processing at scale: response 4 business hours. Other issues: next business day.", "Times"]
+      - ["Availability and recovery", "Target availability 99.5% a month; backups allow recovery to the previous day; hosting, monitoring, bug fixes and rule updates included.", "Recovery"]
+      - ["Ownership", "AFEC owns its data, extracted records and reports. Custom source code and configurations transfer to AFEC on final payment.", "Ownership"]
+      - ["Licences", "Only the cloud and AI services need ongoing paid accounts; we list them so AFEC can hold them in its own name if it prefers.", "Licences"]
+      - ["Handover and exit", "Full export of images, records and audit logs, deployment scripts and documentation, plus up to 20 hours to help AFEC move to another provider.", "Exit"]
+  - type: timeline
+    id: plan
+    kick: 08 · Delivery plan
+    h: Pilot in ten weeks, ==rollout after approval.==
+    phases:
+      - ["Weeks 1–3", "Requirements and test set", ["Sample forms, rules, reference lists", "Scoring method and pass criteria", "AFEC: approve test set"]]
+      - ["Weeks 4–10", Pilot, ["Capture, extraction, review MVP", "300–500 pages scored", "AFEC: approve pilot report"]]
+      - ["Weeks 11–18", Implementation and UAT, ["Production build and security", "User acceptance testing", "AFEC: UAT sign-off"]]
+      - ["Weeks 19–26", "Rollout and history", ["Clinic rollout and training", "Historical scans reconciled", "AFEC: rollout approval"]]
+    note: "AFEC inputs: sample forms, rules and reference lists, two reviewers for the pilot, test clinics and timely approvals. Agency reviews: test set, accuracy scoring and pilot report. AFEC reviews: rules, exports and acceptance."
+    kpis: [Thresholds agreed before the pilot, One copy of every visit, Reviewer time per 100 pages tracked, Written approval at each gate]
+  - type: team
+    id: team
+    kick: 09 · People responsible
+    h: Two co-founders, ==clear responsibilities.==
+    julio_role: Delivery lead · testing and pilot reporting
+    julio_bio: AFEC's single point of contact. Runs the plan, the test set and scoring with AFEC, the pilot report, training and user acceptance testing.
+    mariam_role: Co-founder · OCR, engineering and support
+    mariam_bio: Builds the capture app, the OCR and validation pipeline, the review workspace and exports; owns security, monitoring and ongoing support.
+    qa:
+      - ["Have you digitised handwritten forms before?", "Not as a client project. That is why we propose a pilot scored on a test set AFEC holds, and a free demo on 10–20 of your sample pages if you shortlist us."]
+      - ["Can a team in Argentina support Indian clinics?", "Yes. Monitoring runs around the clock, data stays in India, and our daily call window overlaps your evening."]
+      - ["What if the pilot misses the targets?", "One retest at no charge. If it still misses, AFEC can stop and owes only the first pilot payment (see the commercial file)."]
+      - ["Will AFEC depend on us?", "No. AFEC owns its data and code, and the exit pack lets any provider continue the service."]
+  - type: close
+    kick: 10 · Checklist and next steps
+    h: Ready to start with ==your sample forms.==
+    rows:
+      - ["Agency, team, responsibilities", "Pages {{page:agency}}, {{page:team}}"]
+      - ["Architecture, models, dependencies", "Pages {{page:approach}}–6"]
+      - ["Pilot, acceptance, rollout", "Page {{page:pilot}}"]
+      - ["Patient data, support, handover", "Pages {{page:data}}–9"]
+      - ["Phase-wise schedule and inputs", "Page {{page:plan}}"]
+      - ["Commercial proposal", "Separate file"]
+    next:
+      - [Submission, "Technical and commercial files by email to info@anushkaafoundation.org by 14 December 2026."]
+      - [Demo, "A demo on 10–20 AFEC sample pages for shortlisted agencies."]
+      - [Start, "Requirements and test set in the first three weeks after award."]

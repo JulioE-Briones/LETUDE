@@ -1,0 +1,115 @@
+id: wikiedu-brand
+client: Wiki Education Foundation (EE. UU.)
+title: Brand assessment, strategic differentiation and identity for the Wiki Institute
+ref: RFP publicado por O'Dwyer's el 15/12/2026
+status: sent
+mode: standard
+deadline: 2027-01-15 23:59 America/Los_Angeles
+submit:
+  channel: email
+  to: colleen@wikiedu.org
+  subject: 'no verificado (propuesto: Proposal — Wiki Education brand and Wiki Institute identity — TWO&HUMAN)'
+  format: PDF
+  notes: 'Colleen McCoy (21/12): ''Yes, please feel free to send your proposal before January 15.'''
+sources:
+- doc: Resumen público de O'Dwyer's (15/12/2026)
+  where: zip 23/12 09-WikiEducation/wiki-odwyer.html
+  read: '2026-12-23'
+  notes: 'RFP completo detrás del login de O''Dwyer''s: no leído'
+- doc: Gmail hilo 1a298a90dbb7d1e0
+  where: Gmail
+  read: '2026-12-23'
+  notes: Julio 21/12; Colleen 21/12 acepta propuestas antes del 15/1
+- doc: Brief 23/12 ficha 09
+  where: upload 23/12
+  read: '2026-12-23'
+  notes: precio dentro de USD 80.000–100.000
+budget:
+  amount: 80.000–100.000
+  currency: USD
+  usd: 80000
+  notes: '''The organization has budgeted $80K to $100K for the project.'' (O''Dwyer''s)'
+eligibility:
+  foreign_ok: null
+  evidence: desconocido sin el RFP completo; Colleen invitó a enviar
+  blockers: []
+format_limits:
+  max_pages: null
+  max_mb: null
+  language: en
+  order: 'desconocido (RFP completo no leído); se usa el orden del resumen: investigación, diferenciación, nombre e identidad, relación con la marca madre'
+  forms: []
+mandatory:
+- id: '1'
+  text: Evaluar cómo entienden las audiencias a la organización y su oferta (investigación)
+  source: O'Dwyer's
+  status: ok
+  page: research
+- id: '2'
+  text: Estrategias para reducir confusión, fortalecer la diferenciación y comunicar el valor
+  source: O'Dwyer's
+  status: ok
+  page: strategy, architecture
+- id: '3'
+  text: Nombre e identidad para el Wiki Institute (prioridad), doble foco aprendizaje + comunidad
+  source: O'Dwyer's
+  status: ok
+  page: naming, identity
+- id: '4'
+  text: Relación adecuada con la marca Wiki Education
+  source: O'Dwyer's
+  status: ok
+  page: architecture
+- id: '5'
+  text: 'Wiki Education implementa y lanza (webs, plataformas, comunicaciones): entregar guías y herramientas'
+  source: O'Dwyer's
+  status: ok
+  page: identity
+evaluation: []
+key_facts:
+- Se expande más allá de la educación superior y los programas estructurados hacia un modelo escalable de aprendizaje y participación sostenida (O'Dwyer's)
+- Buscan un estudio de marca basado en investigación (O'Dwyer's)
+- 'El equipo de Wiki Education implementa las identidades: webs, plataformas y comunicaciones (O''Dwyer''s)'
+differentiators:
+- 'Investigación con audiencias reales antes de opinar: entrevistas, encuesta y auditoría de puntos de contacto'
+- Opciones de arquitectura de marca evaluadas con criterios, no por gusto
+- Kit de implementación pensado para que el equipo lo aplique solo (incluye componentes digitales accesibles)
+risks:
+- 'RFP completo no leído: estructura, criterios, formularios y límites desconocidos'
+- 'Sin portfolio de identidad ni casos de marca: el resumen sugiere que pedirán portfolio'
+- 'Capacidad: 1.200 h en ~6 meses (≈ 200 h/mes) se superpone con APROMAR, GESDA, Fayetteville y MIDA si se ganan varias'
+pending_for_julio:
+- Pedir el RFP completo a Colleen (o acceso a O'Dwyer's) antes de enviar
+- 'Precio: honorarios USD 72.000 (1.200 h × USD 60) + reservas a costo USD 8.000 (incentivos de investigación hasta 3.000; búsqueda y opinión de marca registrada por abogado de EE. UU.
+  hasta 5.000) = hasta USD 80.000'
+- Pagos 25/25/25/25 por hitos
+- 'Portfolio: no hay; el PDF lo dice con franqueza'
+- Capacidad del equipo si se ganan varias propuestas a la vez
+triage:
+  scores:
+    eligibility: 2
+    service_fit: 3
+    budget_value: 3
+    experience_gap: 0
+    capacity: 1
+    evaluation_fit: 1
+    competitiveness: 1
+    contract_risk: 2
+    time: 3
+  blockers: []
+  result:
+    score: 16/27
+    priority: Media
+    mode_suggested: standard
+    blockers: []
+    missing: []
+    deadline_tucuman: Sat 16/01 04:59
+    days_left: 23.7
+pricing:
+  basis: USD 60/h
+  hours: 1200
+  total: 80000
+  approved_by_julio: false
+log:
+- 2026-12-23 · ficha desde el resumen de O'Dwyer's y el hilo con Colleen; propuesta editorial carta en inglés; falta el RFP completo
+- 2026-12-23 · Julio la envió por mail (Gmail, 11:15 Tucumán) con el PDF de esta carpeta

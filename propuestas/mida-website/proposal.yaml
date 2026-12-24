@@ -1,0 +1,181 @@
+# MIDA · Nonprofit Website Design and Development · estilo editorial. Ficha: opportunity.yaml. Orden del aviso: enfoque, portfolio, equipo, cronograma, costos, capacitación y mantenimiento, propiedad, referencias.
+slug: mida-website
+title: Proposal — TWO&HUMAN × Malaga Island Descendant Alliance · Website Design and Development
+foot: Malaga Island Descendant Alliance · Website Design and Development
+pdf: TWO_HUMAN_MIDA_Website_Proposal.pdf
+lang: en
+format: letter
+style: editorial
+limits: {max_pages: 13, max_mb: 20}
+checks: {must_include: ["$7,800", "May 1, 2027", "MIDA decides"]}
+pages:
+  - type: cover
+    kick: "Proposal · Nonprofit Website Design and Development"
+    title: "Your history, ==told your way.=="
+    lines:
+      - {t: "Your history,", c: orange, size: 70}
+      - {t: "told", c: orange, size: 70}
+      - {t: "your way.", c: navy, it: true, size: 80, style: "margin-top:6pt"}
+    top: 196
+    sub_top: 520
+    sub: "An accessible website for the Malaga Island Descendant Alliance, with an archive that publishes only what MIDA approves, online donations and a CMS your team can run."
+    for: "Malaga Island Descendant Alliance<br>Attn. Summer Tate"
+    date: December 2026
+    objects:
+      - {icon: premium-front/heart, style: "left:462pt;top:36pt;width:84pt;transform:rotate(10deg)"}
+      - {icon: premium-front/file-text, style: "left:56pt;top:430pt;width:62pt;transform:rotate(-10deg)"}
+  - type: letter
+    id: letter
+    kick: Cover letter
+    h: "A website that serves ==the descendants first.=="
+    salutation: "Dear Summer Tate and the MIDA team,"
+    size: 9.6pt
+    esign: true
+    sign_lines: ["julio@twoandhuman.com · +54 381 509 8972 · twoandhuman.com", "Mariam Neme · Co-founder, TWO&amp;HUMAN"]
+    paragraphs:
+      - "TWO&amp;HUMAN is a web and marketing studio founded in 2026 in San Miguel de Tucumán, Argentina, by Julio Briones and Mariam Neme. We work remotely in English and Spanish, and the two of us do all the work, with no subcontractors."
+      - "Your request is clear that MIDA keeps authority over which community materials are published and over historical interpretation and descendant representation. We built our approach around that: every story and archive item has a permission status and a visibility setting that MIDA controls, and nothing goes live without MIDA’s approval (page {{page:archive}})."
+      - "We propose an accessible WordPress site that presents your mission and history, descendant and community stories, programs, events, educational resources and archive, with online donations, forms, newsletter signup, search, social links, basic SEO and analytics. It launches by May 1, 2027, after a March 1 kickoff."
+      - "We will be direct: we have no portfolio of comparable projects and cannot offer the references requested (page {{page:experience}}). We offer instead a concept you can judge, payments tied to your approval and full ownership of everything we build."
+      - "One-time price: **$7,800**, with recurring costs listed separately and paid directly by MIDA (page {{page:costs}})."
+  - type: steps
+    id: approach
+    kick: Approach
+    h: "Four stages, ==MIDA approves each one.=="
+    icon: setting
+    items:
+      - [chat-bubble, "Listen and plan", "Kickoff with MIDA, content inventory, sitemap and the permission rules for stories and archive."]
+      - [paint-kit, "Design", "Homepage and page designs, phones first, with two revision rounds and written approval."]
+      - [computer, "Build and add content", "WordPress build, archive, donations, forms and newsletter; content MIDA provides, loaded."]
+      - [tick, "Test, train and launch", "Accessibility and device tests, two training sessions and launch by May 1."]
+    chips: ["Staging site MIDA reviews before launch", "WCAG 2.2 AA", "Written approval at each stage", "30 days of support after launch"]
+  - type: cards
+    id: archive
+    kick: Approach · stories, archive and representation
+    h: "MIDA decides ==what is shared, and how.=="
+    cols: 3
+    items:
+      - ["Permission first", "Each story, photograph and document has a permission status: pending, approved or withdrawn. Only approved items can be published.", Consent]
+      - ["Visibility settings", "Items can be public or kept unlisted for review, so families and MIDA can see them before anyone else does.", Control]
+      - ["Credits and rights", "Fields for source, family credit, date, place and rights statement, shown with every item as MIDA approves.", Credit]
+      - ["Interpretation stays with MIDA", "We build the structure; we do not write or edit historical interpretation. All wording on history and descendants comes from MIDA.", Voice]
+      - ["Withdrawal on request", "If a family asks for an item to be removed, staff can unpublish it in one step and the site no longer shows it.", Takedown]
+      - ["No generated imagery", "No AI-generated images or text about people, places or events in MIDA’s history; real materials only, with MIDA’s approval.", Respect]
+  - type: concept
+    id: concept
+    kick: Approach · features and concept
+    h: "Stories, archive and donations, ==in one simple site.=="
+    grid: 1.35fr 1fr
+    cols:
+      - - kind: browser
+          url: MIDA website · concept
+          brand: MIDA
+          nav: [History, Stories, Programs, Archive, Events]
+          cta: Donate
+          eyebrow: MALAGA ISLAND DESCENDANT ALLIANCE
+          headline: Our history, in our words.
+          sub: Stories, programs and archival materials shared by descendants, on their terms.
+          cards: [["Stories", "From descendant families"], ["Archive", "Documents and images"], ["Learn", "Resources for educators"]]
+      - - kind: editor
+          url: WordPress · archive item
+          blocks: [["Title and description", "Written or approved by MIDA"], ["Source, date and credit", "Rights statement"], ["Permission status", "Pending · Approved · Withdrawn"]]
+          add: + Add a story or archive item
+          badges: ["Publishes only when approved"]
+          actions: [Preview, Publish]
+        - kind: form
+          eyebrow: SUPPORT MIDA
+          title: Make a donation
+          fields: ["Amount", "Name", "Email"]
+          consent: Keep me informed by email
+          submit: Donate
+    note: "Concept prepared for this proposal; the words, images and history on MIDA’s site are MIDA’s to write and approve. Also included: events, programs, educational resources, contact forms, newsletter signup, site search, social links, basic SEO and analytics."
+  - type: timeline
+    id: schedule
+    kick: Schedule
+    h: "From kickoff on March 1 ==to launch by May 1.=="
+    phases:
+      - ["Mar 1–12", "Listen and plan", ["Kickoff by video", "Content inventory and sitemap", "Permission rules agreed"]]
+      - ["Mar 15 – Apr 2", "Design", ["Homepage and page designs", "Two revision rounds", "Designs approved"]]
+      - ["Apr 5–23", "Build and add content", ["WordPress build on staging", "Archive, donations and forms", "MIDA’s content loaded"]]
+      - ["Apr 26 – May 1", "Test, train and launch", ["Accessibility and device tests", "Two training sessions", "Launch"]]
+    note: "Follows the RFP timeline: contract by February 26, kickoff March 1 and launch by May 1, 2027. Assumes MIDA’s feedback within five business days and texts, images and archive materials by April 5."
+    kpis: ["Sitemap · Mar 12", "Designs · Apr 2", "Staging review · Apr 23", "Launch · May 1, 2027"]
+  - type: team
+    id: team
+    kick: Team and subcontractors
+    h: "Two co-founders, ==no subcontractors.=="
+    julio_role: "Project lead, content structure, design and training"
+    julio_bio: "MIDA’s single point of contact. Leads planning, the sitemap, page design, the permission rules with MIDA and staff training. Has coordinated marketing deliverables, revisions and quality control for international B2B and B2C clients."
+    mariam_role: "WordPress build, archive and accessibility"
+    mariam_bio: "Leads the WordPress build, the archive and permission fields, donations, forms and newsletter, accessibility testing, security and support."
+    qa:
+      - ["Subcontractors?", "None. Julio and Mariam do all the work."]
+      - ["Working hours?", "Our day overlaps Eastern Time business hours; meetings by video."]
+      - ["Who owns the site?", "MIDA: content, design, code, accounts and data (page {{page:recurring}})."]
+  - type: cards
+    id: experience
+    kick: Portfolio and references
+    h: "No portfolio yet, ==so we offer safeguards.=="
+    icon: tick
+    cols: 3
+    items:
+      - ["Comparable projects", "TWO&amp;HUMAN was founded in 2026 and has no comparable project to show. We prefer to say so plainly.", Honest answer]
+      - ["References", "We cannot provide the two to three comparable-project references requested.", Honest answer]
+      - ["Founders’ experience", "Julio has coordinated marketing deliverables, revisions and quality control for international B2B and B2C clients. Mariam leads web development, integrations, accessibility and analytics.", Individual]
+      - ["What MIDA can check", "The concept on page {{page:concept}}, a video walk-through at the finalist interview and a staging site MIDA reviews before launch.", Evidence]
+      - ["Payments follow approval", "30 % at kickoff, 40 % at design approval and 30 % at launch, each after MIDA’s written approval.", Safeguard]
+      - ["No lock-in", "Standard WordPress, accounts in MIDA’s name and full exports, so MIDA can change provider at any time.", Ownership]
+  - type: price_table
+    id: costs
+    kick: One-time costs (USD)
+    h: "$7,800 one-time, ==itemized.=="
+    tables:
+      - head: ["One-time cost by item", USD]
+        currency: "$"
+        total_label: Total one-time price · 130 hours
+        total: 7800
+        rows:
+          - ["Planning and content structure", "Kickoff, content inventory, sitemap, permission rules · 12 h", 720]
+          - ["Design", "Homepage and page designs, two revision rounds · 24 h", 1440]
+          - ["WordPress build", "Pages, programs, events, educational resources, search · 36 h", 2160]
+          - ["Stories and archive", "Collections with permission, visibility and credit fields · 14 h", 840]
+          - ["Donations, forms and newsletter", "Donation form, contact forms, newsletter signup, social links · 10 h", 600]
+          - ["Content loading", "Up to 25 pages and 50 archive items provided by MIDA · 8 h", 480]
+          - ["Accessibility and device testing", "WCAG 2.2 AA checks, keyboard and screen reader tests · 12 h", 720]
+          - ["Training and documentation", "Two recorded 90-minute sessions and a written guide · 6 h", 360]
+          - ["Project management", "Meetings, approvals and progress updates · 6 h", 360]
+          - ["Launch and 30 days of support", "Launch, basic SEO and analytics, fixes and questions · 2 h", 120]
+    note: "Extra work at $60 an hour, always quoted in writing and approved by MIDA first."
+  - type: matrix
+    id: recurring
+    kick: Recurring costs, training, maintenance and ownership
+    h: "Recurring costs paid ==directly by MIDA.=="
+    columns: [Item, Detail]
+    last_right: false
+    rows:
+      - ["**Hosting**", "Managed WordPress hosting in MIDA’s name, paid directly to the host. Estimated $20–$35 a month; plan and price approved by MIDA at kickoff."]
+      - ["**Domain**", "Renewal paid by MIDA to its registrar, usually about $20 a year; no change if MIDA already owns one."]
+      - ["**Donations**", "Processing fees per donation charged by the provider MIDA chooses; no monthly fee required."]
+      - ["**Newsletter**", "Free plan of the newsletter service MIDA chooses, up to its contact limit."]
+      - ["**Training**", "Two recorded sessions and a written guide included; extra sessions at $60 an hour."]
+      - ["**Maintenance (optional)**", "$150 a month: updates, backups, security checks and up to 2.5 hours of changes."]
+      - ["**Ownership and licensing**", "MIDA owns content, design, code and data. WordPress is open source; fonts are open source; accounts are in MIDA’s name."]
+      - ["**Community materials**", "Stories, photographs and documents remain the property of MIDA or the families who share them; we never reuse them."]
+    note: "We charge no markup on any third-party service. Estimated costs are confirmed with MIDA before any plan is bought."
+  - type: close
+    id: close
+    kick: Terms and next steps
+    h: "Ready for kickoff ==on March 1.=="
+    rows:
+      - ["One-time price", "$7,800"]
+      - ["Payments", "30 % kickoff · 40 % design approval · 30 % launch"]
+      - ["Launch", "By May 1, 2027"]
+      - ["Support", "30 days after launch, included"]
+      - ["Maintenance", "Optional, $150 a month"]
+      - ["Ownership", "Everything belongs to MIDA"]
+      - ["Proposal valid", "90 days"]
+      - ["Signature", "<span style=\"font:italic 700 13pt Georgia,serif\">Julio Briones</span> · Co-founder · electronic signature"]
+    next:
+      - [Interview, "Available by video for the finalist interviews, February 3–10."]
+      - [Kickoff, "Planning and permission rules agreed in the first two weeks of March."]
+      - [Launch, "A site MIDA runs on its own from May 2027."]

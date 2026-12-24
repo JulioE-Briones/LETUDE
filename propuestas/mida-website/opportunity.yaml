@@ -1,0 +1,133 @@
+id: mida-website
+client: Malaga Island Descendant Alliance — MIDA (Maine, EE. UU.)
+title: Nonprofit Website Design and Development
+ref: Bidscope 008ca9ae (publicado 13/12/2026)
+status: sent
+mode: express
+deadline: 2027-01-13 12:00 America/New_York
+submit:
+  channel: email
+  to: summertate@sbcglobal.net
+  subject: 'no exigido (propuesto: Proposal — MIDA Website Design and Development — TWO&HUMAN)'
+  format: no indicado; PDF en inglés
+  notes: 'Contacto: Summer Tate. Preguntas cerradas 22/12; respuestas 29/12'
+sources:
+- doc: Aviso Bidscope (texto de la descripción y cronograma)
+  where: zip 23/12 07-MIDA/mida.txt
+  read: '2026-12-23'
+  notes: 'el PDF del RFP está en un host no permitido (supabase): no leído'
+- doc: Brief 23/12 ficha 07
+  where: upload 23/12
+  read: '2026-12-23'
+  notes: prioridad baja; sin respuesta a nuestro mail del 16/12
+- doc: Gmail hilo 1a27ee3cc9d4d1db
+  where: Gmail
+  read: '2026-12-23'
+  notes: solo nuestro mail del 16/12; sin respuesta
+budget:
+  amount: 5.000–8.000
+  currency: USD
+  usd: 8000
+  notes: presupuesto anticipado; 'Estimated Value $8,000'
+eligibility:
+  foreign_ok: null
+  evidence: sin requisitos legales visibles en el aviso; RFP completo no leído
+  blockers: []
+format_limits:
+  max_pages: null
+  max_mb: null
+  language: en
+  order: approach, portfolio, team and subcontractors, schedule, itemized one-time and recurring costs, training and maintenance, ownership and licensing, 2–3 references
+  forms: []
+mandatory:
+- id: a
+  text: Approach
+  source: aviso
+  status: ok
+  page: approach, archive
+- id: b
+  text: Relevant portfolio
+  source: aviso
+  status: gap
+  page: experience
+- id: c
+  text: Team and subcontractors
+  source: aviso
+  status: ok
+  page: team
+- id: d
+  text: Schedule (kickoff 1/3, lanzamiento mayo 2027)
+  source: aviso
+  status: ok
+  page: schedule
+- id: e
+  text: Itemized one-time and recurring costs
+  source: aviso
+  status: ok
+  page: costs, recurring
+- id: f
+  text: Training and maintenance
+  source: aviso
+  status: ok
+  page: recurring
+- id: g
+  text: Ownership and licensing
+  source: aviso
+  status: ok
+  page: recurring
+- id: h
+  text: Two to three comparable-project references (mínimo 2, con contacto)
+  source: aviso
+  status: gap
+  page: experience
+evaluation:
+- criterion: 'Past performance (puntuado, no excluyente): mínimo 2 referencias con contacto'
+  weight: no publicado
+- criterion: Entrevistas a finalistas 3–10/2/2027; selección 16/2/2027
+  weight: —
+key_facts:
+- 'Sitio accesible, seguro y adaptable: misión e historia, historias de descendientes y comunidad, programas, eventos, recursos educativos y archivo (aviso)'
+- Donaciones online, formularios de contacto, newsletter, búsqueda, redes, SEO básico y analítica (aviso)
+- MIDA conserva la autoridad sobre qué materiales comunitarios se publican, la interpretación histórica y la representación de los descendientes (aviso)
+- CMS manejable, pruebas, despliegue, capacitación y documentación; soporte posterior; mantenimiento opcional (aviso)
+- 'Cronograma: contrato 26/2, kickoff 1/3, lanzamiento deseado 1/5/2027 (aviso)'
+differentiators:
+- 'Flujo de permisos para el archivo: cada pieza con estado de permiso y visibilidad que decide MIDA'
+- Equipo bilingüe de dos personas, sin subcontratistas
+risks:
+- 'Portfolio y 2–3 referencias comparables: no tenemos; se dice con franqueza'
+- 'RFP completo (PDF) no leído: puede haber requisitos de formato o formularios'
+- Sin respuesta al mail del 16/12; respuestas a preguntas el 29/12 (revisar antes de enviar)
+pending_for_julio:
+- 'Precio: USD 7.800 único (130 h × USD 60); mantenimiento opcional USD 150/mes (2,5 h)'
+- Pagos 30/40/30; soporte incluido 30 días
+- Leer el PDF del RFP (Bidscope/supabase) y las respuestas del 29/12 antes de enviar
+- 'Portfolio y referencias: no hay; el PDF lo dice con franqueza'
+triage:
+  scores:
+    eligibility: 2
+    service_fit: 3
+    budget_value: 1
+    experience_gap: 0
+    capacity: 3
+    evaluation_fit: 1
+    competitiveness: 1
+    contract_risk: 3
+    time: 3
+  blockers: []
+  result:
+    score: 17/27
+    priority: Media
+    mode_suggested: express
+    blockers: []
+    missing: []
+    deadline_tucuman: Wed 13/01 14:00
+    days_left: 21.1
+pricing:
+  basis: USD 60/h
+  hours: 130
+  total: 7800
+  approved_by_julio: false
+log:
+- 2026-12-23 · ficha desde el aviso de Bidscope y el brief; propuesta editorial carta en inglés; falta leer el PDF del RFP
+- 2026-12-23 · Julio la envió por mail (Gmail, 11:15 Tucumán) con el PDF de esta carpeta

@@ -1,0 +1,195 @@
+slug: nihospice-brand-review
+title: Brand Review and Development — TWO&HUMAN proposal to Northern Ireland Hospice
+foot: Northern Ireland Hospice · Brand Review and Development
+pdf: TWO_HUMAN_NI_Hospice_Brand_Review_Proposal.pdf
+lang: en
+format: a4
+theme: {preset: teal-coral}
+table_css: ".ft2 td{padding:5px 12px;font-size:8.8pt}.ft2 td small{font-size:7.6pt}"
+limits: {max_pages: 14, max_mb: 15}
+checks: {must_include: ["£20,240", "Horizon House", "December 2027", "consent"]}
+pages:
+  - type: cover
+    kick: Proposal · Brand Review and Development
+    title: A purpose that families, ==supporters and staff recognise.==
+    sub: "Brand assessment, audience insight, purpose, mission and rallying call, brand architecture, tone of voice and an implementation roadmap, from February to December 2027."
+    for: Northern Ireland Hospice<br>Attn. Conal Duffy, Chief Income Officer · conal.duffy@nihospice.org
+    date: December 2026
+    icons: [heart, null, chat-bubble]
+  - type: letter
+    id: letter
+    kick: Cover letter and contact details
+    h: Listen first, ==then define.==
+    salutation: Dear Conal Duffy,
+    size: 9.6pt
+    esign: true
+    paragraphs:
+      - "TWO&amp;HUMAN is a marketing and software studio founded in 2026 in San Miguel de Tucumán, Argentina, and run by its two co-founders, Julio Briones and Mariam Neme. We would like to carry out Northern Ireland Hospice’s brand review, from the assessment of the current brand to the final presentation to the leadership team and trustees in December 2027."
+      - "We read the brief as a question of balance: quality and care with the urgency of the need; the adult hospice, Horizon House and care at home within one coherent organisation; and a purpose that staff, supporters and families recognise because they helped to shape it. Our method (page {{page:method}}) starts by listening, and every contact with patients and families is led by your own care teams (page {{page:ethics}})."
+      - "We will be direct about experience: TWO&amp;HUMAN has not yet led a brand review for a hospice or a health charity, and cannot yet offer two references from similar projects. Page {{page:references}} sets out what we offer instead."
+      - "Our fixed price is **£20,240** for the full scope, broken down by activity on page {{page:budget}} and invoiced at the end of each phase. We work remotely, with sessions held within Belfast working hours by video or phone; any in-person sessions in Northern Ireland would be quoted separately."
+      - "Contact: Julio Briones, Co-founder · julio@twoandhuman.com · +54 381 509 8972 · twoandhuman.com. Belfast is three hours ahead of Tucumán in winter."
+  - type: team
+    id: team
+    kick: Relevant experience of the people who will deliver the project
+    h: Two co-founders, ==working with your team.==
+    julio_role: Brand strategy lead and main contact
+    julio_bio: Leads the brand assessment, designs the research, facilitates the sessions and interviews, and writes the purpose, architecture and messaging frameworks. He has coordinated marketing deliverables, revisions and quality control for international B2B and B2C clients.
+    mariam_role: Co-founder · Software engineer · research operations
+    mariam_bio: Builds and runs the surveys, keeps research data pseudonymised and securely stored, analyses the results and designs the process for tracking brand perception over time.
+    qa:
+      - ["Main contact", "Julio Briones · julio@twoandhuman.com · +54 381 509 8972, with a short written update after every session and every month."]
+      - ["Subcontractors", "None. Julio and Mariam do the work, and no research is passed to third parties."]
+      - ["Experience, plainly", "Neither of us has yet led a brand review for a hospice or a health charity. We offset this with a careful method and with your care teams leading every contact with patients and families."]
+      - ["Working hours", "Sessions within Belfast working hours, by video or phone. Belfast is three hours ahead of Tucumán in winter and four in summer."]
+  - type: heard
+    id: understanding
+    kick: Our understanding of the brief
+    h: One organisation, ==many reasons to care.==
+    stats:
+      - ["4,000+", "people supported every year across Northern Ireland"]
+      - ["2", "hospice units: Somerton House and Horizon House"]
+      - ["7", "Specialist Community Nursing teams, plus Hospice at Home"]
+      - ["10", "years the purpose, mission and rallying call should guide"]
+    left_title: What the Hospice asked for
+    left: "A brand review that agrees a purpose, mission and rallying call for the next decade; a framework that balances the adult hospice, Horizon House and wider services; a distinctive voice for a competitive funding landscape; and staff and stakeholders aligned behind it."
+    right_title: What success looks like
+    right: "Patients, families, supporters and the public understand what the Hospice does and why it matters; staff recognise the purpose as their own; donors and funders hear one clear voice; and the brand still fits the strategy that follows this one."
+    sources: "Source: Northern Ireland Hospice, Request for Proposals: Brand Review and Development, activelink, 9 December 2026."
+  - type: cards
+    id: understanding2
+    kick: Our understanding of the brief · what the brand has to balance
+    h: Six tensions ==the brand has to hold.==
+    icon: puzzle
+    cols: 3
+    items:
+      - ["Quality and care, with urgency", "Supporters need to feel the urgency of the need, while patients and families must never feel they are the fundraising message. The voice has to hold both.", Balance]
+      - ["Adult, children’s and community care", "Horizon House is Northern Ireland’s only children’s hospice, and much of the care happens at home. The architecture decides when each leads and how all three stay one organisation.", Architecture]
+      - ["New audiences at events and in shops", "Fundraising events and the retail network reach people who have never needed the Hospice. They need a reason to care before they ever need the care.", Reach]
+      - ["A competitive funding landscape", "Statutory funders, trusts and donors compare charities quickly. A distinctive rallying call and clear propositions for each audience make the case easier to hear.", Funding]
+      - ["Buy-in, not just a document", "Leadership, trustees, staff and volunteers shape the purpose in facilitated sessions, so the result is agreed and used rather than presented and filed.", Engagement]
+      - ["Built for the decade", "Purpose, mission and messaging are tested against the current strategy and plausible future ones, with a simple way to track brand perception over time.", Future-proofing]
+  - type: steps
+    id: method
+    kick: Methodology and approach
+    h: Listen, understand, ==define, test and embed.==
+    icon: zoom
+    items:
+      - [zoom, "Listen", "Brand assessment and sessions with leaders, trustees, staff and volunteers."]
+      - [chat-bubble, "Understand", "Interviews with patients, families, supporters and partners, a survey and an external review."]
+      - [bulb, "Define", "Purpose, mission and rallying call, brand architecture, tone of voice and messaging."]
+      - [tick, "Test and embed", "Future-proofing tests, a measurement process, the roadmap and the final presentation."]
+    chips: ["Qualitative: interviews and workshops", "Quantitative: supporter and public surveys", "Existing research reviewed first", "Every output agreed with leadership"]
+  - type: cards
+    id: research
+    kick: Methodology · audience insight, qualitative and quantitative
+    h: Who we hear from, ==and how.==
+    icon: chat-bubble
+    cols: 3
+    items:
+      - ["Patients and families", "Twelve to sixteen one-to-one conversations by phone or video, or hosted by your team, with adult, children’s and community care families, recruited as described on the next page.", Qualitative]
+      - ["Supporters and donors", "Eight interviews with donors, event participants and volunteers, plus an online survey through the Hospice’s own supporter channels.", Both]
+      - ["Funders and partners", "Six to eight interviews with statutory and voluntary funders and partners in health and social care, on how they see the Hospice and what they need to hear.", Qualitative]
+      - ["Members of the public", "A short online survey on awareness and perception, shared through Hospice channels and shops, with an optional panel sample if the Hospice wants one.", Quantitative]
+      - ["Staff and volunteers", "Facilitated workshops across units and teams, and a short internal survey, so people who cannot attend still have a say.", Both]
+      - ["Existing research and the market", "Review of research the Hospice already holds, then an external assessment of how other hospices and charities present themselves.", Desk review]
+  - type: cards
+    id: ethics
+    kick: Methodology · ethical engagement with patients, families and stakeholders
+    h: Care comes first, ==research second.==
+    icon: heart
+    cols: 3
+    items:
+      - ["Recruitment through your care teams", "Patients and families are invited only by the clinical and family support teams who know them, never by cold contact. Your teams decide who should not be approached.", Recruitment]
+      - ["Informed, opt-in consent", "A plain-English information sheet, consent before every conversation, the right to stop or withdraw at any time with no effect on care, and no recording without permission.", Consent]
+      - ["Trauma-informed conversations", "Short sessions at a time chosen by the participant, guides approved by your clinical lead, no questions about prognosis, and a member of your team present if wanted.", Conversations]
+      - ["Children and young people", "Horizon House families are heard through parents and carers. Any direct involvement of children follows your safeguarding policy and is led by your children’s team.", Safeguarding]
+      - ["Bereaved families", "Contacted only through your bereavement support team and in line with your guidance on timing, with support signposted at the end of every conversation.", Bereavement]
+      - ["Governance and data", "Fieldwork starts only after your research governance lead approves the plan. UK GDPR: a data protection impact assessment, pseudonymised notes, encrypted storage and deletion at close.", UK GDPR]
+    note: "Interviews run by phone or video. Where a participant would rather meet in person, a member of your team can host and we join by video, or we quote a visit."
+    note_label: "Remote, with care:"
+  - type: matrix
+    id: deliverables
+    kick: Deliverables and outputs
+    h: Every output in the brief, ==and when it arrives.==
+    columns: [Output, What the Hospice receives, When]
+    rows:
+      - ["Engagement process", "Session plan, materials for leadership, trustees, staff and volunteers, and a summary of what each group said", "February to September"]
+      - ["Brand assessment", "Review of the current brand with the audience research summary and competitor analysis: insights, opportunities and risks", "End of June 2027"]
+      - ["Purpose, mission and rallying call", "Agreed with leadership and trustees, with vision, values and positioning aligned", "September 2027"]
+      - ["Brand architecture and positioning", "How the Adult Hospice, Horizon House and wider services relate, with a recommended structure", "September 2027"]
+      - ["Tone of voice and messaging", "Voice guidelines and key propositions for patients, families, supporters, funders, partners and the public", "September 2027"]
+      - ["Future-proofing and measurement", "Results of testing with audiences, and a process to track brand perception and engagement", "November 2027"]
+      - ["Implementation roadmap", "Indicative costs and recommendations for identity, communications, fundraising and services", "December 2027"]
+      - ["Final presentation", "To the leadership team and trustees, with all materials in editable formats", "December 2027"]
+    note: "Visual identity, logo, campaigns, media buying and the website stay out of scope, as the brief states; the roadmap recommends any changes to them."
+  - type: timeline
+    id: plan
+    kick: Timings
+    h: February to December 2027, ==in four phases.==
+    phases:
+      - ["Feb – Mar", "Listen", ["Inception meeting and research plan", "Internal brand assessment", "Leadership, trustee, staff and volunteer sessions"]]
+      - ["Apr – Jun", "Understand", ["Patient, family, supporter and partner interviews", "Supporter, public and staff surveys", "External assessment · brand assessment report"]]
+      - ["Jul – Sep", "Define", ["Purpose, mission and rallying call workshops", "Brand architecture and positioning", "Tone of voice and messaging framework"]]
+      - ["Oct – Dec", "Test and embed", ["Future-proofing tests with audiences", "Measurement process and roadmap", "Final presentation to leadership and trustees"]]
+    note: "Fieldwork with patients and families starts only after governance approval and runs at a pace set by your care teams; dates move if participants need them to. Summer leave is planned into the Define phase."
+    kpis: ["Assessment · June", "Purpose agreed · September", "Frameworks · September", "Final presentation · December"]
+  - type: price_table
+    id: budget
+    kick: Costings
+    icon: false
+    h: £20,240, ==broken down by activity.==
+    tables:
+      - head: ["Fixed price · by activity", GBP]
+        currency: "£"
+        total_label: Total fixed price · 440 hours
+        total: 20240
+        rows:
+          - ["Internal assessment", "Review of the current brand across services, fundraising and communications, with recommendations · 40 h", 1840]
+          - ["Stakeholder engagement", "Facilitated sessions with leadership, trustees, staff and volunteers · 48 h", 2208]
+          - ["Audience insight", "Interviews with patients, families, supporters, donors and partners; surveys; review of existing research · 110 h", 5060]
+          - ["External assessment", "Distinctiveness and cut-through among hospices and charities · 24 h", 1104]
+          - ["Purpose, mission and rallying call", "Workshops and drafting with leadership, including vision, values and positioning · 36 h", 1656]
+          - ["Brand architecture", "Adult Hospice, Horizon House and wider services · 30 h", 1380]
+          - ["Verbal identity and messaging", "Tone of voice and key propositions for each audience · 50 h", 2300]
+          - ["Future-proofing", "Testing purpose, mission and messaging with audiences · 24 h", 1104]
+          - ["Measurement and roadmap", "Brand tracking process and implementation roadmap with indicative costs · 30 h", 1380]
+          - ["Final presentation", "To leadership and trustees, with editable files · 12 h", 552]
+          - ["Project management and governance", "Planning, governance reviews, monthly updates · 36 h", 1656]
+      - head: ["Optional and outside the fee", GBP]
+        rows:
+          - ["In-person sessions in Northern Ireland", "Quoted per visit if the Hospice prefers some sessions on site", "On request"]
+          - ["Public survey panel", "Only if wanted beyond the Hospice’s own channels; bought with your approval", "At cost"]
+          - ["Visual identity, campaigns, website", "Out of scope, as the brief states", "Not included"]
+    note: "Fixed price, invoiced in four stages of £5,060 at the end of each phase. Prices in GBP; TWO&amp;HUMAN is based in Argentina and is not registered for UK VAT."
+  - type: cards
+    id: references
+    kick: References and terms
+    h: Plain answers ==on references and terms.==
+    icon: sheild
+    cols: 3
+    items:
+      - ["References", "TWO&amp;HUMAN was founded in 2026 and cannot yet offer two references from previous similar projects. We would rather say so than name people who cannot speak to this kind of work.", References]
+      - ["Meet us first", "At the shortlisting meeting, your brand leadership team can meet both of us by video and test how we would run a staff session or a conversation with a family.", Alternative]
+      - ["Pay by completed phase", "Four stage payments at the end of each phase, so the Hospice pays only for work it has received and agreed.", Terms]
+      - ["Ownership", "On payment the Hospice owns all outputs and editable files, including research summaries, frameworks and presentations.", Terms]
+      - ["Confidentiality", "Research notes are used only for this project. No participant is named in any report, and nothing is published without the Hospice’s approval.", Terms]
+      - ["AI tools", "We use AI-assisted tools to outline and format documents. No participant data or confidential Hospice material is ever entered into AI tools.", Disclosure]
+  - type: close
+    id: close
+    kick: Summary and signature
+    h: Ready to start ==in February 2027.==
+    rows:
+      - ["Request", "Brand Review and Development"]
+      - ["Fixed price", "£20,240 · 440 hours"]
+      - ["Timings", "February to December 2027, in four phases"]
+      - ["Payments", "Four stages of £5,060, at the end of each phase"]
+      - ["Ethical engagement", "Led by your care teams · opt-in consent · UK GDPR"]
+      - ["Delivery", "Remote by default · in-person sessions on request"]
+      - ["Subcontractors", "None"]
+      - ["Proposal valid", "90 days"]
+      - ["Authorised representative", "<span style=\"font:italic 700 13pt Georgia,serif\">Julio Briones</span> · Co-founder · electronic signature"]
+    next:
+      - [Shortlisting meeting, "Available by video in mid-January 2027."]
+      - [Inception, "February 2027: research plan, governance review and the first sessions."]
+      - [Final presentation, "December 2027, to the leadership team and trustees."]

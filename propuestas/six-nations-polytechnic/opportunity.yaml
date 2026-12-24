@@ -1,0 +1,90 @@
+id: six-nations-polytechnic
+client: Six Nations Polytechnic (SNP)
+title: Website Redesign and Development Services
+ref: RFP 27/11/2026
+status: ready
+mode: standard
+deadline: 2026-12-11 17:00 America/Toronto
+submit:
+  channel: email
+  to: ryan.johnson@snpolytechnic.com
+  subject: Website Redesign Proposal – Six Nations Polytechnic
+  format: PDF
+  notes: 'Sin hora en el pliego (§11: ''on or before December 11''); se toma 17:00 Toronto. Tardías ''may not be considered''.'
+sources:
+- doc: SNP-Website-RFP-2026.pdf
+  where: ZIP 01
+  read: '2026-12-09'
+  notes: §1–13 completo
+- doc: Gmail 1a236cc6b7085c83
+  where: enviado 02/12
+  read: '2026-12-09'
+  notes: consulta si aceptan agencia fuera de Canadá; sin respuesta
+- doc: web snpolytechnic.com (búsqueda)
+  where: BA Ogwehoweh Languages, streams Mohawk/Cayuga; Cayuga immersion intake ene-2027
+  read: '2026-12-09'
+budget:
+  amount: no publicado
+  currency: CAD
+  usd: 40000
+  notes: estimación propia
+eligibility:
+  foreign_ok: null
+  evidence: El pliego no restringe; §7 preferencia a negocios indígenas
+  blockers: []
+format_limits:
+  max_pages: null
+  language: en
+  order: '§8: Company info · Approach · Team · Work plan · Portfolio · Pricing (8 rubros)'
+mandatory:
+- id: '8'
+  text: Company info, approach, team, work plan, portfolio + client references, pricing desglosado (discovery, design, dev, migration, training, launch, maintenance, optional)
+  source: §8
+  status: 'gap: referencias de clientes'
+evaluation:
+- criterion: Sin ponderación publicada; §7 calificaciones (educación superior/indígena, AODA, UX, CMS, portfolio, soporte)
+  weight: '-'
+key_facts:
+- Drupal 11 actual (§4)
+- 'Moneris API: Apple Pay, Google Pay, tarjeta (§4)'
+- Ellucian Colleague + legacy apps; plataforma de micro-credenciales nueva; sitio de empleos (§3, §6)
+- Hosting y mantenimiento por SNP tras el lanzamiento (§5)
+- Kickoff 11/01/2027; lanzamiento ideal mar/abr 2027 (§10)
+- Campus Ohsweken y Brantford (§2)
+risks:
+- Sin portfolio ni referencias de clientes
+- 'Preferencia indígena: no somos negocio indígena'
+- Sin respuesta sobre firmas extranjeras
+pending_for_julio:
+- Precio CAD 57.800 (680 h a CAD 85) y planes de soporte CAD 650/1.300 por mes
+- Moneda CAD (equivalencia CAD 85 ≈ USD 60)
+- Envío antes del 11/12
+triage:
+  scores:
+    eligibility: 2
+    service_fit: 3
+    budget_value: 2
+    experience_gap: 1
+    capacity: 2
+    evaluation_fit: 2
+    competitiveness: 1
+    contract_risk: 2
+    time: 1
+  blockers: []
+  result:
+    score: 16/27
+    priority: Media
+    mode_suggested: standard
+    blockers: []
+    missing: []
+    deadline_tucuman: Fri 11/12 19:00
+    days_left: 2.3
+log:
+- 2026-12-09 · ficha y triage desde el brief y el pliego (lote de 12)
+- 2026-12-09 · PDF 13 págs listo (CAD 57.800); falta OK de Julio para enviar
+pricing:
+  basis: 680 h × tarifa equivalente a USD 60/h
+  hours: 680
+  total: 57800
+  currency: CAD
+  approved_by_julio: false

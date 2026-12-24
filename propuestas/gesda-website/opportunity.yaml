@@ -1,0 +1,143 @@
+id: gesda-website
+client: GESDA — Geneva Science and Diplomacy Anticipator Foundation (Ginebra, Suiza)
+title: Request for Proposal — Design, Development & Delivery of new GESDA Website
+ref: GESDA-RFP-2026-456
+status: approved
+mode: standard
+deadline: 2027-01-15 23:59 Europe/Zurich
+submit:
+  channel: email
+  to: rfp@gesda.global
+  subject: GESDA Website RFP – TWO&HUMAN
+  format: PDF, máx. 25 MB; se pueden incluir links (§7.2)
+  notes: 'Project lead: Elena Torres, Internal Communications & Knowledge Manager. RFP confidencial (§8.2)'
+sources:
+- doc: RFP GESDA-RFP-2026-456 (6 págs.)
+  where: zip 23/12 08-GESDA/gesda.pdf
+  read: '2026-12-23'
+  notes: §2 alcance, §4 contenido, §5 precio, §6 criterios, §7 fechas, §8 términos
+- doc: Brief 23/12 ficha 08
+  where: upload 23/12
+  read: '2026-12-23'
+  notes: mail del 16/12 (L-1680) a rfp@ sin respuesta; Gmail sin novedades al 23/12
+- doc: Sitio público gesda.global (lectura de diseño)
+  where: consulta web 23/12
+  read: '2026-12-23'
+  notes: solo para la sección de dirección de diseño
+budget:
+  amount: no publicado
+  currency: CHF
+  usd: 45000
+  notes: precio fijo en CHF por ítem, tarifa diaria, costos recurrentes por año, pagos por hitos (§5)
+eligibility:
+  foreign_ok: true
+  evidence: RFP sin restricción de ubicación; reunión de preselección online (§4)
+  blockers: []
+format_limits:
+  max_pages: null
+  max_mb: 25
+  language: en
+  order: '§4: carta y resumen, perfil, experiencia y referencias, dirección de diseño, equipo; luego enfoque técnico y plan (presentación)'
+  forms: []
+mandatory:
+- id: '4.1'
+  text: Cover letter and executive summary
+  source: §4
+  status: ok
+  page: letter
+- id: '4.2'
+  text: 'Provider overview: legal entity name, contacto, ubicación, web; fecha de fundación, tamaño, especialización'
+  source: §4
+  status: ok
+  page: overview
+- id: '4.3'
+  text: 'Relevant experience: ejemplos comparables con links y al menos 2 referencias de clientes con contacto'
+  source: §4
+  status: gap
+  page: experience
+- id: '4.4'
+  text: 'Design direction: enfoque con mood boards y ejemplos; elementos a conservar y por qué; escritorio y móvil'
+  source: §4
+  status: ok
+  page: design, moodboard
+- id: '4.5'
+  text: 'Team: personas, roles y % de dedicación; CV de líderes creativo, técnico y de proyecto; confirmación de que el equipo es el que ejecuta'
+  source: §4
+  status: ok
+  page: team
+- id: '4.6'
+  text: Technical approach y project plan (presentación de preseleccionados)
+  source: §4
+  status: ok
+  page: technical, plan
+- id: '5'
+  text: Precio fijo en CHF por ítem, tarifas diarias, recurrentes por año, pagos por hitos
+  source: §5
+  status: ok
+  page: price, terms
+evaluation:
+- criterion: Concept and design quality
+  weight: 10%
+- criterion: Relevant experience
+  weight: 20%
+- criterion: Technical approach
+  weight: 30%
+- criterion: Team
+  weight: 15%
+- criterion: Project plan
+  weight: 10%
+- criterion: Pricing and value
+  weight: 15%
+key_facts:
+- Fundación independiente impulsada por la Confederación Suiza y la Ciudad y el Cantón de Ginebra; Radar, Anticipatory Leadership Programmes, Portal to Anticipation, Compass, Open Quantum
+  Institute, Anticipation Summit (700+ asistentes) (§1)
+- 'Cuatro comunidades: científicos (2.000+ en el Radar), diplomáticos y decisores, sector privado, sociedad civil (§1, §3)'
+- Sitio corporativo en WordPress + Elementor, difícil de usar; sin responsable de comunicación digital desde 2026 (contratará en T1 2027) (§2)
+- 'Plataforma abierta (WordPress, Drupal, Pagecms, Decapcms, CloudCannon); prioridad: facilidad de gestión, diseño, robustez y seguridad (§2)'
+- 'Fechas fijas: kick-off marzo 2027, conceptos y aprobación abril, desarrollo mayo–junio, migración y pruebas julio–agosto, lanzamiento 3/9/2027 (§7.1)'
+- Solo inglés; contenido, extracción y traducción fuera de alcance; hosting solo como opción (§2.2)
+- Propiedad intelectual de GESDA al pago; licencias de tipografías a nombre de GESDA; ley suiza, tribunales de Ginebra; FADP; Código de conducta del DFAE (§8)
+differentiators:
+- 'WordPress sin Elementor: editor de bloques nativo, tema de bloques propio y patrones bloqueados para no técnicos'
+- 'Sin plugins pagos obligatorios: costo recurrente obligatorio CHF 0'
+- Sistema de diseño documentado (tokens, componentes, plantillas) entregado como fuente para que GESDA siga sola
+risks:
+- 'Experiencia relevante 20 %: sin proyectos ni referencias; ejemplos y referencias no se pueden mostrar'
+- 'Legal entity name: no estamos constituidos; se indica nombre comercial y ''not yet incorporated'''
+- 'CV de líderes: solo bios de la base de conocimiento; faltan CV completos'
+- 'Ley suiza y FADP: el contrato y un DPA (si hay hosting) requieren revisión'
+pending_for_julio:
+- 'Precio: 694 h × CHF 50/h = CHF 34,700 fijo; tarifa diaria CHF 400; mantenimiento opcional CHF 300/mes; aprobar'
+- 'Tipo de cambio usado: USD 60/h ≈ CHF 50/h; confirmar'
+- CV completos de Julio y Mariam (formación, trayectoria con fechas), si se quieren agregar
+- 'Dos referencias de clientes: no hay; el PDF lo dice con franqueza'
+- Confirmar descripción de Mariam (se evitó 'software engineer')
+- Firma y datos legales si adjudican
+triage:
+  scores:
+    eligibility: 3
+    service_fit: 3
+    budget_value: 2
+    experience_gap: 0
+    capacity: 2
+    evaluation_fit: 2
+    competitiveness: 1
+    contract_risk: 2
+    time: 3
+  blockers: []
+  result:
+    score: 18/27
+    priority: Media
+    mode_suggested: standard
+    blockers: []
+    missing: []
+    deadline_tucuman: Fri 15/01 19:59
+    days_left: 23.7
+pricing:
+  basis: CHF 50/h (≈ USD 60/h)
+  hours: 694
+  total: 34700
+  approved_by_julio: true
+log:
+- 2026-12-23 · ficha desde el RFP y brief 23/12; propuesta editorial A4 en inglés armada en el orden de §4 más enfoque técnico, plan y precio; falta OK de Julio en precio y CV
+- "2026-12-23 · Julio aprobó la propuesta y los precios; la envía él por mail"

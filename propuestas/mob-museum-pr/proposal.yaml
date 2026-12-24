@@ -1,0 +1,247 @@
+# The Mob Museum · RFP PR, Creator Relations and Brand Communications · estilo editorial. Ficha: opportunity.yaml. Orden de la sección 6 del RFP.
+slug: mob-museum-pr
+title: Proposal — TWO&HUMAN × The Mob Museum · PR, Creator Relations and Brand Communications
+foot: The Mob Museum · RFP PR, Creator Relations and Brand Communications
+pdf: TWO_HUMAN_The_Mob_Museum_RFP_Proposal.pdf
+lang: en
+format: letter
+style: editorial
+limits: {max_pages: 18, max_mb: 20}
+checks: {must_include: ["$3,900", "$5,700", "$2,400", "90-day", "No guarantee"]}
+pages:
+  - type: cover
+    kick: "Proposal · Public Relations, Creator Relations and Brand Communications"
+    title: "Found, understood, ==and worth the visit.=="
+    lines:
+      - {t: "Found,", c: orange, size: 64}
+      - {t: "understood,", c: orange, size: 64}
+      - {t: "and worth the visit.", c: navy, it: true, size: 66, style: "margin-top:6pt"}
+    top: 196
+    sub_top: 520
+    sub: "Story development, search and AI discoverability and measurement for The Mob Museum and The Underground, with creator relations as an option, from a bilingual two-founder team."
+    for: "The Mob Museum<br>Attn. Ashley Miller, Vice President of Marketing &amp; Communications"
+    date: December 2026
+    objects:
+      - {icon: premium-front/zoom, style: "left:462pt;top:36pt;width:84pt;transform:rotate(10deg)"}
+      - {icon: premium-front/megaphone, style: "left:56pt;top:430pt;width:62pt;transform:rotate(-10deg)"}
+  - type: letter
+    id: letter
+    kick: Cover letter
+    h: "Where visitors decide, ==the Museum should be the answer.=="
+    salutation: "Dear Ashley Miller and the Marketing &amp; Communications team,"
+    size: 9.4pt
+    esign: true
+    sign_lines: ["julio@twoandhuman.com · +54 381 509 8972 · twoandhuman.com", "Mariam Neme · Co-founder, TWO&amp;HUMAN"]
+    paragraphs:
+      - "TWO&amp;HUMAN is a marketing and software studio founded in 2026 in San Miguel de Tucumán, Argentina, by Julio Briones and Mariam Neme. We work remotely in English and Spanish. Thank you for confirming that remote teams may apply."
+      - "More and more visitors decide what to do in Las Vegas in a search box, a social feed or an AI answer before they arrive. The Museum has what those tools need: a deep collection, expert voices, a digital archive, a podcast and The Underground. We propose to turn that material into a steady pipeline of stories and into accurate, well-sourced answers wherever people look."
+      - "We respond to the service areas where we can deliver at a high standard: story development (3D), digital PR, search and AI discoverability (3E) and measurement (3F), with brand messaging support (3C), plus creator relations (3B) as an option. We do not propose to lead earned media relations (3A) or crisis response (3G), because we do not have established Las Vegas media relationships, and we prefer to say so (page {{page:overview}})."
+      - "We will also be direct on experience: we have no client case studies or references to offer for this work (page {{page:cases}}). What you can judge is the thinking in these pages, a 90-day plan with a checkpoint and the practical exercise at the finalist stage."
+      - "Fees: **$3,900** a month for stories, discoverability and measurement, or **$5,700** a month with creator relations, plus an optional crisis plan at **$2,400** (page {{page:fees}})."
+  - type: matrix
+    id: overview
+    kick: 6.1 · Agency overview
+    h: "Who we are, ==in the RFP’s order.=="
+    icon: file-text
+    columns: [Item, Response]
+    last_right: false
+    rows:
+      - ["**Background**", "Marketing and software studio founded in 2026 in San Miguel de Tucumán, Argentina. Remote, in English and Spanish."]
+      - ["**Ownership**", "Owned and run by its two co-founders, Julio Briones and Mariam Neme; not yet incorporated."]
+      - ["**Locations**", "One remote studio in Argentina. No Las Vegas office or local representative."]
+      - ["**Capabilities**", "Story development, digital PR, search and AI discoverability, creator strategy, websites, analytics and reporting."]
+      - ["**Service areas proposed**", "3D, 3E and 3F, with 3C support; 3B as an option. Not proposed: 3A as lead media relations agency and 3G urgent response."]
+      - ["**Las Vegas presence**", "Our day overlaps Pacific business hours. Media visits and filming stay with the Museum’s team; an on-site visit only with prior written approval, at cost."]
+      - ["**Why this account**", "Discovery is moving to search, social and AI answers, and few museums have as many original stories to feed them."]
+      - ["**Conflicts of interest**", "None. We do not work for any attraction, museum or hospitality business in Las Vegas."]
+  - type: cards
+    id: cases
+    kick: 6.2 · Case studies
+    h: "No case studies yet, ==so here is what you can check.=="
+    icon: tick
+    cols: 3
+    items:
+      - ["Case studies", "TWO&amp;HUMAN was founded in 2026 and has no client case studies for PR, creator or discoverability work. We prefer to say so plainly.", Honest answer]
+      - ["Founders’ experience", "Julio has coordinated marketing deliverables, revisions and quality control for international B2B and B2C clients. Mariam leads web development, analytics and integrations.", Individual]
+      - ["The thinking", "Pages {{page:assessment}} to {{page:sample}}: assessment, what we would challenge, the 90-day plan, the audit method and a sample report.", In this proposal]
+      - ["A baseline by day 45", "The first discoverability baseline is delivered by day 45, so the Museum sees real findings early.", Early proof]
+      - ["90-day checkpoint", "After 90 days the Museum may end the agreement with 30 days’ notice and keep every audit, plan and report.", Low risk]
+      - ["Finalist exercise", "We welcome the common practical exercise: it is the fairest way to compare judgment and method.", Next step]
+  - type: cards
+    id: assessment
+    kick: 6.3 · Proposed strategy · assessment
+    h: "What we see ==from the outside.=="
+    cols: 3
+    items:
+      - ["Business model", "A 501(c)(3) museum whose website sells tickets, experiences, memberships, private events and weddings, with The Underground as a second destination. Stories should serve the mission and a reason to visit.", Mission and revenue]
+      - ["Positioning", "The national museum of organized crime and law enforcement: history told from both sides. That balance is the Museum’s guardrail and its edge.", Both sides]
+      - ["Competition", "It competes for visitors’ time with shows, the Strip and downtown neighbors such as the Fremont Street Experience and The Neon Museum, a choice often made in a search or an AI answer.", Attention]
+      - ["Audiences", "Visitors planning a trip, locals for events and the speakeasy, domestic and international travelers, and history and true-crime fans who may never visit but share.", Four circles]
+      - ["Opportunities", "A rich owned archive: artifacts, Battle for Las Vegas, the Inside the Life podcast, Prohibition and St. Valentine’s Day Massacre sites, and education programs.", Material]
+      - ["Challenges", "Telling violent history with respect for victims, answers that may cite outdated facts, and the difficulty of linking coverage to ticket sales.", Care]
+    note_label: "Sources:"
+    note: "RFP sections 1 to 5 and the Museum’s public website (December 2026). We have no access to attendance, ticketing or search data; the assessment is refined with that data in the first 45 days."
+  - type: cards
+    id: challenge
+    kick: 6.3 · Proposed strategy · what we would challenge
+    h: "Six things we ==would do differently.=="
+    cols: 3
+    items:
+      - ["Answers, not only announcements", "Plan content around the questions visitors ask, such as what to do downtown or is it worth it, not only around news the Museum wants to share.", Search first]
+      - ["The archive as a newsroom", "One story a week from the collection, tied to anniversaries, films, books and current events, with expert commentary ready.", Story pipeline]
+      - ["The Underground, on its own", "Locals search for speakeasies, cocktails and live music, not museums. The Underground deserves its own positioning and answers.", Locals]
+      - ["Law enforcement, equal billing", "Fraud, cybercrime and investigative techniques give the Museum expertise for news hooks that are not about the Mob’s glamour.", Credibility]
+      - ["Spanish-language visitors", "A bilingual team can serve Spanish-language search, creators and media directly, without translation layers.", Bilingual]
+      - ["Fewer metrics, better ones", "A baseline before targets, and every metric with its source and its limits, so activity is never reported as impact.", Accountability]
+  - type: timeline
+    id: launch
+    kick: 6.4 · 90-day launch plan
+    h: "Baseline first, ==targets after.=="
+    phases:
+      - ["Days 1–15", "Onboarding", ["Kickoff with Marketing &amp; Communications", "Access to analytics, Search Console and assets", "Approved messages and approval workflow"]]
+      - ["Days 16–45", "Audits and baseline", ["Search, social and AI baseline", "Content and source inventory", "Story archive mapping"]]
+      - ["Days 46–75", "Relationship mapping and first fixes", ["Creator long list vetted (option)", "First fixes with the web team", "Story calendar for the next quarter"]]
+      - ["Days 76–90", "Plan and checkpoint", ["Baseline report and KPI targets", "Annual plan for approval", "90-day review with the Museum"]]
+    note: "Starts on February 16, 2027, the RFP’s anticipated start date. Assumes access to analytics, Search Console and approved messages in week one."
+    kpis: ["Baseline · day 45", "Story calendar · day 60", "KPI targets · day 90", "90-day review"]
+  - type: cards
+    id: creators
+    kick: "6.5 · Creator relations (option) · shortlist"
+    h: "Five creator profiles, ==names after vetting.=="
+    cols: 3
+    items:
+      - ["Las Vegas locals guide", "Instagram and TikTok. Reaches locals and visitors planning a trip; fit for The Underground and events. Success: saves, link clicks, visits booked.", Locals]
+      - ["History and true-crime educator", "YouTube and TikTok. Long-form context on artifacts and cases; checked for sensationalism. Success: watch time, accuracy.", History]
+      - ["Family travel creator", "Instagram and YouTube. Plans with parents and teens; shows education programs. Success: saves and tagged-link sessions.", Families]
+      - ["Spanish-language travel creator", "TikTok and Instagram in Spanish for U.S. and Latin American travelers. Success: reach in Spanish, link clicks.", Bilingual]
+      - ["Cocktail and nightlife creator", "Instagram and TikTok. The Underground’s distillery and speakeasy for adults 21+. Success: reservations where tracked.", The Underground]
+      - ["How we vet and price", "Audience data, recent content and brand safety reviewed before any name is proposed. Fees quoted by each creator, paid at cost with no markup.", Commercial rigor]
+    note_label: "Why profiles:"
+    note: "We do not name creators before checking their current audience data, recent content and rates. A vetted shortlist of five named creators with estimated fees is delivered by day 60."
+  - type: steps
+    id: audit
+    kick: 6.6 · Discoverability audit approach
+    h: "Same questions, same tools, ==every month.=="
+    icon: zoom
+    items:
+      - [chat-bubble, "Question set", "40 to 60 real visitor questions agreed with the Museum: planning, downtown, history, the speakeasy, families."]
+      - [file-text, "Record", "Same prompts, same tools, same dates; outputs and cited sources saved so every change is traceable."]
+      - [target, "Diagnose", "Inaccuracies, missing facts, outdated sources and the places where others appear instead."]
+      - [chart, "Fix and monitor", "Fixes to owned pages, listings and structured data with the web team; stories that earn new sources."]
+    chips: ["Traditional search", "Social search", "AI answer tools", "No guarantee of rankings or AI answers"]
+  - type: matrix
+    id: kpis
+    kick: "6.7 · Measurement plan · KPIs"
+    h: "Every metric ==with its source and its limits.=="
+    columns: [KPI, Source, Limitation]
+    last_right: false
+    rows:
+      - ["**AI answer accuracy**", "Monthly recorded prompts in selected AI tools", "Answers vary by user, place and date; directional only"]
+      - ["**Search visibility**", "Google Search Console (Museum access)", "Google only; AI features not reported separately"]
+      - ["**Referral sessions and tagged links**", "GA4 with tagged links", "Misses private sharing and offline influence"]
+      - ["**Branded search trend**", "Search Console and Google Trends", "Relative index; seasonality and news move it"]
+      - ["**Story pipeline**", "Shared story calendar", "Counts opportunities, not impact"]
+      - ["**Coverage quality**", "Monitoring and manual review", "Relevance, accuracy and message pull-through are scored by people"]
+      - ["**Creator content (option)**", "Creator insights and tagged links", "Self-reported; platform metrics differ"]
+      - ["**Ticket conversions**", "Ticketing data shared by the Museum", "Attributed only where a tracked link exists"]
+    note: "Targets are set with the Museum after the baseline, adjusted for budget, seasonality and scope. Reach and AI visibility are never presented as guaranteed exposure or business results."
+  - type: concept
+    id: sample
+    kick: 6.7 · Sample monthly report
+    h: "One page a month, ==what changed and why.=="
+    grid: 1fr 1fr
+    cols:
+      - - kind: report
+          eyebrow: MONTHLY REPORT · SAMPLE
+          title: Month at a glance
+          tiles: [["9", "story angles delivered"], ["31/40", "AI answers accurate"], ["6", "fixes requested"], ["Next", "3 priorities"]]
+          note: Illustrative figures, not Museum data
+        - kind: promo
+          eyebrow: STORY PIPELINE
+          title: Next month’s hooks
+          text: "Anniversaries, artifacts and expert commentary, each with its angle, audience, outlet type, timing and spokesperson."
+          chips: [Anniversary, Artifact, Expert, Underground]
+      - - kind: list
+          url: Discoverability tracker · sample
+          search: "Question set: 40 visitor questions"
+          chips: [Search, Social, AI answers]
+          rows: [["What to do in downtown Las Vegas", "Museum named · source cited"], ["Is The Mob Museum worth it", "Accurate · hours outdated"], ["Speakeasy in downtown Las Vegas", "The Underground not mentioned"]]
+    note: "Sample prepared for this proposal with invented example figures and statuses; it shows the format, not findings about the Museum. Each report also states what worked, what did not, what remains uncertain and what should change."
+  - type: team
+    id: team
+    kick: 6.8 · Team and account structure
+    h: "Two co-founders, ==senior on every task.=="
+    julio_role: "Account lead, stories and creators · 25% (38% with creators)"
+    julio_bio: "Single point of contact and senior oversight. Leads strategy, the story pipeline, messaging support and creator relations. Has coordinated marketing deliverables and quality control for international B2B and B2C clients."
+    mariam_role: "Discoverability, data and reporting · 16% (22% with creators)"
+    mariam_bio: "Leads the search and AI audits, fixes with the web team, analytics, the monthly report and tool and data governance."
+    qa:
+      - ["Escalation?", "Julio first; Mariam as backup for every account task. Urgent items reach both by phone or WhatsApp."]
+      - ["Continuity?", "Shared calendar, tracker and documentation in Museum accounts, so either founder can cover the other."]
+      - ["Subcontractors?", "None. The two people named here do all the work."]
+  - type: cards
+    id: workplan
+    kick: 6.9 · Work plan and deliverables
+    h: "A steady rhythm, ==with the Museum approving.=="
+    cols: 3
+    items:
+      - ["Weekly", "A 30-minute call and a written update: stories in progress, fixes requested, creator status (option) and decisions needed.", Cadence]
+      - ["Monthly", "Story calendar with at least eight developed angles, the discoverability tracker and the one-page report.", Deliverables]
+      - ["Quarterly", "Strategic assessment: what worked, what did not, what remains uncertain and what should change.", Review]
+      - ["Outreach process", "Story briefs go to the Museum’s communications team or agency for pitching; digital PR outreach to sources and listings is ours, after approval.", Outreach]
+      - ["Approval workflow", "Nothing external is published without written Museum approval; crisis-related messages are approved by leadership.", Approvals]
+      - ["Service levels", "Replies within one business day; urgent requests within two hours in Pacific business hours and four hours at other times, seven days a week.", Response]
+  - type: cards
+    id: ai
+    kick: 6.10 · AI and data governance
+    h: "AI for speed, ==people for every fact.=="
+    cols: 3
+    items:
+      - ["Tools", "Mainstream AI assistants on business plans (for example ChatGPT, Claude or Gemini) for research summaries, trend scans and first versions; the final list is agreed before onboarding.", Disclosed]
+      - ["Human review", "No AI-generated fact, quote, claim or image is published without human verification against primary sources and Museum approval.", Fact-checking]
+      - ["Confidentiality", "Museum information only in business tiers set not to train models, never in consumer accounts; access through Museum-owned accounts.", Data use]
+      - ["Voice and IP", "The Museum’s approved messages guide every text; no AI images of real people, victims or artifacts without approval.", Protection]
+      - ["Measurement limits", "AI visibility results are directional: outputs change by user, place and date, and are reported that way.", Honesty]
+      - ["Costs", "No AI or monitoring subscription is required to start. Any tool the Museum chooses is billed at cost in its name.", No surprises]
+  - type: pricing
+    id: fees
+    kick: 6.11 · Fees by service level (USD)
+    h: "Priced by level, ==every hour visible.=="
+    options:
+      - {name: "Stories, discoverability and measurement", price: "$3,900", unit: "/month", sub: "3D, 3E and 3F with 3C support · 65 hours", items: ["Story pipeline and calendar", "Search and AI baseline and monthly tracker", "Fixes with the web team", "Monthly report and quarterly review"]}
+      - {name: "With creator relations", price: "$5,700", unit: "/month", sub: "Everything in the first level plus 3B · 95 hours", items: ["Vetted creator shortlist and briefs", "Visits, contracts, disclosures and rights", "Creator reporting", "Creator fees paid separately, at cost"], recommended: true}
+      - {name: "Crisis plan and annual exercise", price: "$2,400", unit: "one-time", sub: "3G plan only · 40 hours", items: ["Scenarios, roles and decision rights", "Holding statements for approval", "Annual tabletop exercise by video"]}
+    guarantee: "<b>90-day checkpoint.</b> After the first 90 days the Museum may end the agreement with 30 days’ notice and keep every audit, plan and report."
+    note: "Twelve months: $46,800 for the first level or $68,400 with creator relations. Extra work at $60 an hour, always quoted in writing first. Not priced: 3A as lead media relations agency and 3G urgent response."
+  - type: matrix
+    id: costs
+    kick: 6.11 · All costs, separated
+    h: "What is in the retainer, ==and what is not.=="
+    columns: [Cost category, How it is priced]
+    last_right: false
+    rows:
+      - ["**Agency retainer and included labor**", "$3,900 a month (65 h) or $5,700 a month (95 h); work outside scope at $60 an hour, approved in writing first."]
+      - ["**Project, campaign or crisis fees**", "Crisis plan and exercise $2,400; any other project quoted in writing at $60 an hour. No subcontractors."]
+      - ["**Creator compensation**", "Paid at cost, directly or passed through. No commissions, affiliate fees or markups; we accept no rebates or incentives from vendors or creators."]
+      - ["**Monitoring, AI visibility and analytics tools**", "None required to start. Optional tools billed at cost in the Museum’s name after written approval."]
+      - ["**Travel and expenses**", "None included. Any on-site visit only with prior written approval, at cost and without markup."]
+      - ["**Content production and paid media**", "Not included. Photography, video and paid amplification quoted per project; paid media at cost."]
+    note: "All non-retainer expenses, creator fees and paid commitments require the Museum’s prior written approval. Invoices monthly in U.S. dollars, with the applicable IRS Form W-8 as a foreign vendor."
+  - type: close
+    id: close
+    kick: 6.12–6.13 · References, contract terms and next steps
+    h: "Clear terms, ==ready for February 16.=="
+    rows:
+      - ["References", "None to offer yet; see page {{page:cases}}"]
+      - ["Term", "12 months from February 16, 2027"]
+      - ["Checkpoint", "After 90 days, exit with 30 days’ notice"]
+      - ["Termination", "Either party with 30 days’ written notice"]
+      - ["Payment", "Monthly in arrears, U.S. dollars, net 30"]
+      - ["Insurance", "No policies held today; any coverage required is quoted and agreed before contract"]
+      - ["Ownership", "Reports, plans and content belong to the Museum"]
+      - ["Proposal valid", "90 days"]
+      - ["Signature", "<span style=\"font:italic 700 13pt Georgia,serif\">Julio Briones</span> · Co-founder · electronic signature"]
+    next:
+      - [Questions, "Available by video before the deadline and for the finalist presentations."]
+      - [Exercise, "Ready for the common practical exercise, January 26–29."]
+      - [Start, "Kickoff on February 16 and the first baseline by day 45."]

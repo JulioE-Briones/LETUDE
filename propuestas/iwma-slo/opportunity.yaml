@@ -1,0 +1,58 @@
+id: iwma-slo
+client: San Luis Obispo County Integrated Waste Management Authority — IWMA (California, EE. UU.)
+title: RFP Advertising and Outreach Services
+ref: RFP Advertising and Outreach Services (publicada 11/12/2026)
+status: blocked
+mode: standard
+deadline: 2027-01-29 12:00 America/Los_Angeles (17:00 Tucumán)
+submit:
+  channel: email
+  to: akuder@iwma.com
+  subject: PROPOSAL – IWMA ADVERTISING AND OUTREACH SERVICES
+  format: un PDF en inglés; secciones 1–4 de la Sección V en orden; validez 120 días
+  notes: preguntas hasta lun 11/1/2027 12:00 PST; respuestas 15/1; entrevistas semana del 22/2; Board 10/3
+sources:
+- doc: IWMA RFP Advertising and Outreach Services
+  where: zip 23/12 11-IWMA-SLO/iwma-rfp.txt
+  read: '2026-12-24'
+  notes: Sección IV.A calificaciones (preferencia por firmas en o cerca del condado de SLO, l. 141); Sección V.A.4 Client References (Pass/Fail), l. 170–173; seguros D, l. 386–401
+- doc: Gmail hilo con Ashley Kuder (19–21/12)
+  where: zip 23/12 11-IWMA-SLO/hilo-mails.txt y brief
+  read: '2026-12-24'
+  notes: remite al RFP publicado; 'Qualified firms are welcome to apply'
+budget:
+  amount: no publicado
+  currency: USD
+  usd: null
+eligibility:
+  foreign_ok: null
+  evidence: sin prohibición expresa; preferencia por firmas en o cerca del condado de SLO
+  blockers:
+  - 'Client References (Pass/Fail): lista de clientes actuales y anteriores, incluidas agencias de gobierno, con contacto, cargo, dirección y teléfono (V.A.4). No tenemos clientes que
+    podamos nombrar: no pasa'
+  - 'Qualifications (30 %): portfolio con proyectos de cambio de comportamiento o materiales educativos públicos; no hay'
+  - 'Si se adjudica: seguros de USD 1M (general, profesional, automotor) y compensación laboral con IWMA como asegurado adicional'
+triage:
+  scores:
+    eligibility: 0
+    service_fit: 2
+    budget_value: 1
+    experience_gap: 0
+    capacity: 2
+    evaluation_fit: 1
+    competitiveness: 0
+    contract_risk: 1
+    time: 3
+  blockers:
+  - referencias de clientes pasa/no pasa sin clientes nombrables
+  result:
+    score: 10/27
+    priority: Descartada
+    mode_suggested: standard
+    blockers:
+    - referencias de clientes pasa/no pasa sin clientes nombrables
+    missing: []
+    deadline_tucuman: Fri 29/01 17:00
+    days_left: 36.3
+log:
+- 2026-12-24 · bloqueo crítico registrado: referencias de clientes pasa/no pasa (V.A.4). No se arma salvo que Julio consiga referencias reales

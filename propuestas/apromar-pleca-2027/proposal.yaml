@@ -1,0 +1,239 @@
+# APROMAR · PLECA 2027 Etapa 2 · estilo editorial (predeterminado). Ficha: opportunity.yaml. Español de España con tú/vosotros (brief 23/12).
+slug: apromar-pleca-2027
+title: Propuesta — TWO&HUMAN × APROMAR · Plan Estratégico de Comunicación de Acuicultura (PLECA) 2027
+foot: APROMAR · PLECA 2027 · Etapa 2
+pdf: TWO_HUMAN_Propuesta_PLECA_2027_APROMAR.pdf
+lang: es
+numbers: es
+format: a4
+style: editorial
+limits: {max_pages: 15, max_mb: 20}
+css: "table.pt td{padding:4pt 0}"
+checks: {must_include: ["2.310.000", "Sin letra pequeña", "memoria de sostenibilidad", "seminario profesional", "levante", "noroeste"]}
+pages:
+  - type: cover
+    kick: Propuesta · Plan Estratégico de Comunicación de Acuicultura (PLECA) 2027 · Etapa 2
+    title: Buen pescado, ==sin letra pequeña.==
+    lines:
+      - {t: "Buen pescado,", c: orange, size: 62}
+      - {t: "sin letra", c: navy, it: true, size: 78, style: "margin-top:6pt"}
+      - {t: "pequeña.", c: navy, it: true, size: 78}
+    top: 190
+    sub_top: 540
+    sub: Plan estratégico y táctico para que la sociedad española valore el pescado de la acuicultura española como rico, saludable, seguro y sostenible, de febrero a diciembre de 2027 y dentro del presupuesto del Documento Base.
+    for: APROMAR · Asociación Empresarial de Acuicultura de España<br>A la atención de Garazi Rodríguez
+    date: Diciembre de 2026
+    objects:
+      - {icon: premium-front/megaphone, style: "left:462pt;top:40pt;width:86pt;transform:rotate(10deg)"}
+      - {icon: premium-front/heart, style: "left:58pt;top:470pt;width:58pt;transform:rotate(-10deg)"}
+  - type: letter
+    id: carta
+    kick: Carta de presentación
+    h: Cambiar una percepción, ==no vender más.==
+    salutation: "Hola, Garazi y equipo de APROMAR:"
+    size: 9.5pt
+    esign: true
+    sign_lines: ["julio@twoandhuman.com · +54 381 509 8972 · twoandhuman.com", "Mariam Neme · Cofundadora, TWO&amp;HUMAN"]
+    paragraphs:
+      - "Somos **TWO&amp;HUMAN**, un estudio de estrategia, contenido y presencia digital fundado en 2026 en San Miguel de Tucumán (Argentina) por Julio Briones y Mariam Neme. Trabajamos en remoto y en español. Gracias por aceptar propuestas de estudios externos: esta es la nuestra para la Etapa 2 del PLECA."
+      - "Lo que entendemos: en 2027 el reto no es que se compre más pescado, sino que se valore bien. Todavía hay quien considera «de segunda categoría» al pescado de acuicultura, y muchas personas ni saben que el que compran puede serlo. Proponemos responder con lo que la Etapa 1 ya construyó, credibilidad, datos y transparencia, y con una idea sencilla: **Sin letra pequeña**. Todo lo bueno del pescado de la acuicultura española, contado en letra grande y validado por vuestro comité científico (página {{page:estrategia}})."
+      - "El plan cubre los seis bloques del Documento Base, la memoria de sostenibilidad 2027, las acciones locales en el levante, el noroeste y el sur y el seminario profesional, con dos refuerzos: primavera y otoño (páginas {{page:plan}} a {{page:cronograma}})."
+      - "Presupuesto: **2.310.000 €** sin IVA, dentro de los límites del Documento Base. Los proveedores en España (central de medios, productora del spot, eventos y acciones locales) se eligen con vosotros y facturan directamente a APROMAR, sin recargo; nosotros solo facturamos nuestros honorarios (página {{page:presupuesto}})."
+      - "Sobre la experiencia previa seremos francos: es nuestro primer año y no tenemos campañas de esta escala que mostrar. Por eso proponemos un modelo con control total de APROMAR: aprobación de cada pieza, informe mensual y pagos por hitos (página {{page:equipo}})."
+  - type: heard
+    id: reto
+    kick: 01 · El reto
+    h: "De la actividad al producto: ==que se valore el pescado.=="
+    stats:
+      - ["98 %", "de los españoles no conoce el término «acuicultura» en pregunta espontánea"]
+      - ["1 de 3", "desconoce por completo la actividad acuícola"]
+      - ["Feb–dic", "2027, en toda España, con refuerzos en primavera y otoño"]
+      - ["2,29–2,33 M€", "presupuesto del Documento Base, IVA no incluido"]
+    left_title: Lo que pide APROMAR
+    left: "Un plan estratégico y táctico para 2027 que ponga en valor el pescado de la acuicultura española, desmonte el prejuicio de calidad inferior y lo posicione como rico, saludable, seguro y sostenible, con una calidad equivalente a la del pescado de captura, sin dejar de aumentar la notoriedad de la actividad."
+    right_title: Cómo se ve el éxito
+    right: "No es más consumo: es otra percepción. Al cerrar 2027, más personas mayores de 25 años que compran, cocinan o recomiendan pescado lo asocian con buen pescado, y lo podemos medir con el mismo estudio antes y después de la campaña."
+    sources: "Fuentes: Documento Base «Desarrollo durante 2027 del PLECA» (APROMAR), páginas 2 a 6. Se parte de lo hecho desde 2020: web acuiculturadeespana.es, blog ECLOS, redes sociales, YouTube y la campaña 2025–2026."
+  - type: cards
+    id: estrategia
+    kick: 02 · Estrategia y territorios del relato
+    h: "Sin letra pequeña: ==lo bueno, en letra grande.=="
+    cols: 3
+    items:
+      - ["Sabor", "Es pescado y sabe a pescado. El sabor no se presenta como ventaja, sino como normalidad: dorada, lubina o rodaballo de acuicultura en la mesa de siempre, sin comparaciones.", Atributo normalizador]
+      - ["Frescura y cercanía", "Se cría en el litoral y en los ríos de España y llega cerca. El relato pone nombre a los lugares y a las personas que lo cultivan.", Cercanía]
+      - ["Aporte nutricional", "Proteína y grasas propias del pescado, explicadas por nutricionistas y solo con declaraciones autorizadas por el Reglamento (CE) 1924/2006.", Salud]
+      - ["Seguridad", "Controles sanitarios y trazabilidad de la granja a la pescadería, con datos verificables del sector revisados por el comité científico.", Confianza]
+      - ["Disponibilidad", "Disponible todo el año y con un suministro estable: una ventaja práctica para quien compra, cocina o recomienda pescado.", Día a día]
+      - ["Sostenibilidad", "Lo que dice la memoria de sostenibilidad del sector, convertido en mensajes simples: retos, avances y compromisos medibles.", Transparencia]
+    note_label: "Por qué esta idea:"
+    note: "La idea «Sin letra pequeña» da continuidad a la Etapa 1: la transparencia que construyó credibilidad sirve ahora para desmontar los prejuicios sobre el producto. Cada mensaje se apoya en un dato que APROMAR y su comité científico pueden respaldar."
+  - type: concept
+    id: concepto
+    kick: 03 · Cómo se vería
+    h: Una etiqueta que ==lo cuenta todo.==
+    grid: 1.35fr 1fr
+    cols:
+      - - kind: browser
+          url: acuiculturadeespana.es · concepto
+          brand: Acuicultura de España
+          nav: [El pescado, Granjas, Mitos, Recetas]
+          cta: Ver mitos
+          eyebrow: SIN LETRA PEQUEÑA
+          headline: Buen pescado. Y lo contamos todo.
+          sub: Respuestas claras a las dudas sobre el pescado de acuicultura española, revisadas por científicos.
+          cards: [["¿Sabe igual?", "Sabor y textura"], ["¿Es seguro?", "Controles y trazabilidad"], ["¿Es sostenible?", "La memoria, en simple"]]
+      - - kind: promo
+          eyebrow: NUEVO SPOT 2027 · IDEA
+          title: La letra pequeña, en grande
+          text: "Una etiqueta de pescadería. La letra pequeña que todos imaginan crece hasta llenar la pantalla y cuenta lo que hay detrás: cercanía, controles y el sabor de siempre."
+          chips: [TV, Vídeo online, Redes, Punto de venta]
+        - kind: phone
+          handle: Acuicultura de España · concepto
+          headline: ¿Pescado de segunda? Lee la letra grande.
+          tag: Reel
+          captions: ["Un mito por vídeo, respondido por quien lo cría", "Dato validado en pantalla"]
+          cta: Ver más mitos
+    note: "Piezas conceptuales preparadas para esta propuesta; no son material de APROMAR ni de Acuicultura de España. El spot final se desarrolla con APROMAR y una productora en España."
+  - type: matrix
+    id: publicos
+    kick: 04 · Públicos y papel de cada uno
+    h: Un mensaje, ==seis públicos.==
+    columns: [Público, Qué buscamos, Cómo llegamos]
+    last_right: false
+    rows:
+      - ["**Público masivo**<small>Mayores de 25 años en España que compran, consumen o recomiendan pescado</small>", "Que lo asocien con buen pescado: rico, saludable, seguro y sostenible", "Nuevo spot en TV y vídeo online, redes sociales y web"]
+      - ["**Ciudadano informado**", "Respuestas con datos a sus dudas sobre el producto", "Web, blog ECLOS, YouTube y medios de contenidos"]
+      - ["**Comunidades cercanas a las granjas**", "Orgullo y conocimiento de lo que se produce a su lado", "Acciones locales, visitas, prensa local y degustaciones"]
+      - ["**Generadores de opinión**<small>Periodistas, chefs, nutricionistas, pescaderos, críticos, divulgadores y científicos</small>", "Que lo recomienden con argumentos propios", "Encuentros, visitas a granjas, formación y seminario profesional"]
+      - ["**Políticos y decisores**", "Que conozcan el valor del producto y del sector", "Memoria de sostenibilidad 2027, seminario y encuentros"]
+      - ["**Profesionales del sector**<small>Acuicultura, pesca y distribución</small>", "Que usen los mismos mensajes en su día a día", "Kit de mensajes, formación y material para el punto de venta"]
+    note: "Las acciones se refuerzan entre sí: lo que dice el spot lo explican la web y las redes, lo confirman los prescriptores y lo viven las comunidades cercanas."
+  - type: cards
+    id: plan
+    kick: 05 · Plan de acción
+    h: Los seis bloques, ==tirando en la misma dirección.==
+    cols: 3
+    items:
+      - ["Estrategia digital", "Web y perfiles ya activos: sección «Sin letra pequeña» con los mitos respondidos, calendario editorial, vídeos cortos y pauta en redes y YouTube en cada oleada.", Web y RRSS]
+      - ["Eventos y relaciones públicas", "Encuentros con prensa y prescriptores en granjas y mercados, presencia en dos ferias profesionales de alimentación y gastronomía elegidas con APROMAR.", RRPP]
+      - ["Formación e información", "Talleres para pescaderos y nutricionistas, guía de argumentos con datos y materiales para el punto de venta.", Formación]
+      - ["Plan de medios de contenidos", "Artículos, reportajes y colaboraciones en medios de gastronomía, salud, consumo y divulgación, adaptados a cada público.", Contenidos]
+      - ["Plan de medios masivo", "Nuevo spot en TV y vídeo online en dos oleadas, primavera y otoño, con las líneas maestras de la página {{page:medios}}.", Masivo]
+      - ["Acciones locales", "Visitas, vídeos, prensa local, jornadas, charlas y degustaciones en el levante, el noroeste y el sur (página {{page:locales}}).", Comunidades]
+  - type: cards
+    id: medios
+    kick: 06 · Plan de medios masivo
+    h: Líneas maestras ==del nuevo spot.==
+    cols: 3
+    items:
+      - ["Objetivo", "Construir la percepción de buen pescado en el público masivo y llevar a la web a quien quiera saber más. No se plantean objetivos de venta.", Percepción]
+      - ["Público", "Mayores de 25 años residentes en España que compran o consumen pescado, o recomiendan su consumo.", +25 años]
+      - ["Medios", "Televisión lineal como base de cobertura, con vídeo online y TV conectada para sumar frecuencia en quienes ven menos televisión.", TV y vídeo]
+      - ["Piezas", "Spot principal de 20 segundos y versiones de 10 y 6 segundos, cada una con un territorio del relato.", "20, 10 y 6 segundos"]
+      - ["Oleadas", "Primavera (abril y mayo) y otoño (octubre y noviembre), coordinadas con redes, contenidos y relaciones públicas.", Dos refuerzos]
+      - ["Compra y control", "A través de una central de medios en España elegida con APROMAR, con comisión declarada y control de cobertura y frecuencia en cada oleada.", Transparencia]
+    note_label: "Planificación:"
+    note: "La planificación detallada (cadenas, franjas y reparto entre oleadas) se cierra con la central de medios en febrero, con el spot ya aprobado. Las cifras de cobertura se fijan con ella; no adelantamos resultados que dependen de la compra."
+  - type: cards
+    id: locales
+    kick: 07 · Acciones locales, memoria y seminario
+    h: Cerca de las granjas, ==y con el sector.==
+    cols: 3
+    items:
+      - ["Visitas a granjas", "Para escolares y otros grupos de interés en el levante, el noroeste y el sur, con las empresas asociadas, monitores y material para el aula.", Escolares]
+      - ["Vídeos de producción", "Una serie corta grabada en granjas de las tres zonas: cómo se cría, quién lo hace y cómo llega a la pescadería.", Vídeo]
+      - ["Prensa local y charlas", "Historias de cada zona para la prensa local y charlas divulgativas con material propio.", Comunidad]
+      - ["Escuelas y consumidores", "Jornadas en escuelas de hostelería y degustaciones con asociaciones de consumidores.", Degustaciones]
+      - ["Memoria de sostenibilidad 2027", "Maquetación en formato accesible y versión web, con infografías y una presentación pública con prensa y decisores.", Memoria]
+      - ["Seminario profesional", "Una jornada en otoño con científicos, nutricionistas, chefs y distribución sobre la calidad del pescado de acuicultura, abierta a medios.", Seminario]
+  - type: timeline
+    id: cronograma
+    kick: 08 · Cronograma y medición
+    h: Febrero a diciembre, ==con dos refuerzos.==
+    phases:
+      - ["Feb–mar", "Preparar y producir", ["Estudio de percepción, ola 1", "Nuevo spot y plan de medios aprobados", "Calendario local con las empresas"]]
+      - ["Abr–may", "Refuerzo de primavera", ["Primera oleada de TV y vídeo", "Encuentros con prensa y prescriptores", "Visitas escolares y degustaciones"]]
+      - ["Jun–sep", "Sostener y profundizar", ["Memoria de sostenibilidad 2027", "Vídeos de granja y prensa local", "Contenidos de temporada"]]
+      - ["Oct–dic", "Refuerzo de otoño y cierre", ["Segunda oleada de TV y vídeo", "Seminario profesional", "Estudio de percepción, ola 2 e informe final"]]
+    note: "Informe mensual y reunión de seguimiento; balance después de cada oleada. Las fechas de eventos y oleadas se ajustan con APROMAR y la central de medios."
+    kpis: ["Percepción: estudio antes y después", "Cobertura y frecuencia del spot", "Visionado y alcance en digital", "Prensa: piezas y mensajes clave"]
+  - type: price_table
+    id: presupuesto
+    kick: 09 · Presupuesto (IVA no incluido)
+    h: 2.310.000 €, ==dentro de los límites.==
+    tables:
+      - head: ["Resumen por partida", "€"]
+        total_label: Total sin IVA
+        total: 2310000
+        rows:
+          - ["Medios masivos", "Nuevo spot en TV y vídeo online, dos oleadas", 1000000]
+          - ["Comunicación", "Digital, contenidos, eventos, formación, seminario, memoria, spot y honorarios", 1120000]
+          - ["Acciones locales", "Levante, noroeste y sur", 170000]
+          - ["Reserva para oportunidades", "Prensa reactiva o contenido de actualidad; solo con aprobación escrita de APROMAR", 20000]
+      - head: ["Medios masivos", "€"]
+        total_label: Total medios masivos
+        total: 1000000
+        rows:
+          - ["Televisión lineal", "Primavera y otoño, compra a través de central de medios", 800000]
+          - ["Vídeo online y TV conectada", "Mismas oleadas, para sumar frecuencia", 200000]
+      - head: ["Acciones locales", "€"]
+        total_label: Total acciones locales
+        total: 170000
+        rows:
+          - ["Visitas a granjas", "Escolares y grupos: transporte, monitores y material", 40000]
+          - ["Vídeos de producción", "Grabación en granjas de las tres zonas", 30000]
+          - ["Prensa local", "Publicaciones en medios de cada zona", 25000]
+          - ["Jornadas en escuelas de hostelería", "Producto, chef y material", 25000]
+          - ["Charlas y material divulgativo", "Ponentes, diseño e impresión", 20000]
+          - ["Degustaciones", "Con asociaciones de consumidores", 30000]
+    note: "Distribución alineada con el Documento Base: unos 1.000.000 € para medios masivos, 1.120.000 € para comunicación y 170.000 € para acciones locales."
+  - type: price_table
+    id: comunicacion
+    kick: 09 · Presupuesto de comunicación
+    h: Cada euro con ==su destino.==
+    tables:
+      - head: ["Comunicación", "€"]
+        total_label: Total comunicación
+        total: 1120000
+        rows:
+          - ["Honorarios de TWO&amp;HUMAN", "Estrategia, creatividad, digital, coordinación y medición · 2.200 h × 55 €/h", 121000]
+          - ["Producción del nuevo spot", "Productora en España: 20 segundos y versiones de 10 y 6", 150000]
+          - ["Producción de contenidos digitales", "Vídeo, fotografía y diseño para web y redes", 50000]
+          - ["Pauta en redes sociales y YouTube", "Apoyo a cada oleada y a los contenidos clave", 110000]
+          - ["Plan de medios de contenidos", "Gastronomía, salud, consumo y divulgación", 235000]
+          - ["Eventos y relaciones públicas", "Encuentros con prensa y prescriptores, dos ferias profesionales", 245000]
+          - ["Formación e información", "Talleres, guía de argumentos y material para el punto de venta", 90000]
+          - ["Seminario profesional", "Sede, ponentes, producción y difusión", 60000]
+          - ["Memoria de sostenibilidad 2027", "Infografías, versión web e impresión", 15000]
+          - ["Estudio de percepción", "Encuesta en dos olas, antes y después de la campaña", 36000]
+          - ["Herramientas", "Monitorización de medios y redes, analítica", 8000]
+    note: "Honorarios por bloque: estrategia y coordinación 440 h · creatividad y spot 220 h · web y redes 880 h · contenidos y RRPP 220 h · memoria 120 h · acciones locales y seminario 210 h · medición 110 h. Proveedores en España: factura directa a APROMAR, sin recargo."
+  - type: team
+    id: equipo
+    kick: 10 · Equipo y experiencia previa
+    h: Dos cofundadores, ==un solo interlocutor.==
+    julio_role: Dirección de estrategia, creatividad y coordinación
+    julio_bio: Interlocutor único de APROMAR. Lidera la estrategia, la creatividad, los contenidos y la coordinación con los proveedores en España. Ha coordinado entregables de marketing, revisiones y control de calidad para clientes internacionales B2B y B2C.
+    mariam_role: Web, datos y medición
+    mariam_bio: Lidera la web, las integraciones, la accesibilidad y la analítica, y el cuadro de mando mensual de la campaña.
+    qa:
+      - ["¿Experiencia previa?", "TWO&amp;HUMAN se fundó en 2026 y no tiene campañas de esta escala que mostrar. Lo decimos claro y lo compensamos con control: cada pieza se aprueba antes de salir."]
+      - ["¿Y la ejecución en España?", "Con proveedores locales elegidos con APROMAR (central de medios, productora, eventos), que facturan directo y sin recargo."]
+      - ["¿Cómo se trabaja en remoto?", "Tucumán está entre 4 y 5 horas por detrás de España, según la época del año: reunión semanal por vídeo, informe mensual y respuesta en el día."]
+  - type: close
+    id: cierre
+    kick: 11 · Resumen y próximos pasos
+    h: Listos para empezar ==en febrero de 2027.==
+    rows:
+      - ["Convocatoria", "PLECA 2027 · Etapa 2"]
+      - ["Idea", "Sin letra pequeña"]
+      - ["Ámbito y plazo", "España, de febrero a diciembre de 2027"]
+      - ["Presupuesto", "2.310.000 € sin IVA"]
+      - ["Refuerzos", "Primavera y otoño"]
+      - ["Validez de la oferta", "90 días"]
+      - ["Firma", "<span style=\"font:italic 700 13pt Georgia,serif\">Julio Briones</span> · Cofundador · firma electrónica"]
+    next:
+      - [Presentación, "Disponibles por vídeo para presentar la propuesta al equipo de APROMAR."]
+      - [Arranque, "Estudio de percepción y elección de proveedores en las dos primeras semanas."]
+      - [Spot, "Nuevo spot aprobado y producido antes de la oleada de primavera."]

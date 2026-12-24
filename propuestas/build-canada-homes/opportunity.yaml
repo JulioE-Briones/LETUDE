@@ -1,0 +1,41 @@
+id: build-canada-homes
+client: Build Canada Homes / Canada Lands Company
+title: RFP 08-27 Creative and Graphic Design
+status: discarded
+deadline: 2026-12-22 14:00 America/Toronto
+sources:
+- doc: Brief 'Propuestas que faltan armar' 09/12
+  where: p.8
+  read: '2026-12-09'
+triage:
+  scores:
+    eligibility: 0
+    service_fit: 3
+    budget_value: 3
+    experience_gap: 0
+    capacity: 1
+    evaluation_fit: 1
+    competitiveness: 1
+    contract_risk: 1
+    time: 2
+  blockers:
+  - Referencias pass/fail
+  - Seguros CAD 2M/5M/2M
+  - Persona bilingüe EN/FR
+  - 3 casos comparables
+  - Metas de GEI
+  result:
+    score: 12/27
+    priority: Descartada
+    mode_suggested: standard
+    blockers:
+    - Referencias pass/fail
+    - Seguros CAD 2M/5M/2M
+    - Persona bilingüe EN/FR
+    - 3 casos comparables
+    - Metas de GEI
+    missing: []
+    deadline_tucuman: Tue 22/12 16:00
+    days_left: 13.1
+log:
+- 2026-12-09 · ficha y triage desde el brief y el pliego (lote de 12)

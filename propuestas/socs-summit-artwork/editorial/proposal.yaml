@@ -1,0 +1,191 @@
+# Versión editorial (sistema aprobado el 18/12/2026). La versión pop anterior queda en ../proposal.yaml.
+slug: socs-summit-artwork
+title: RFP-2027-001 Visual Artwork Designer — TWO&HUMAN proposal to the Skin of Color Society
+foot: Skin of Color Society · RFP-2027-001 · Visual Artwork Designer
+pdf: TWO_HUMAN_SOCS_RFP-2027-001_Proposal.pdf
+lang: en
+format: letter
+style: editorial
+limits: {max_pages: 15, max_mb: 15}
+checks: {must_include: ["RFP-2027-001", "USD 4,680", "March 1, 2027", "alt text"]}
+pages:
+  - type: cover
+    lines:
+      - {t: "Artwork that", c: orange, size: 56}
+      - {t: "is accurate,", c: orange, size: 56}
+      - {t: "and made for", c: navy, it: true, size: 74, style: "margin-top:6pt"}
+      - {t: "every patient.", c: navy, it: true, size: 74}
+    top: 196
+    sub_top: 520
+    objects:
+      - {icon: premium-front/paint-kit, style: "left:470pt;top:36pt;width:84pt;transform:rotate(12deg)"}
+      - {icon: premium-front/heart, style: "left:56pt;top:560pt;width:74pt;transform:rotate(-10deg)"}
+    kick: Proposal · RFP-2027-001 · Visual Artwork Designer
+    title: Artwork that is accurate, ==and made for every patient.==
+    sub: "Visual identity, style guide and applied materials for the 2027 SOCS Meeting the Challenge Summit, “From Patient Journey to Patient Impact: Advancing Equitable Clinical Research”."
+    for: Skin of Color Society and SOCS Foundation<br>Attn. Garrett Miller · RFPs@skinofcolorsociety.org
+    date: December 2026
+    icons: [paint-kit, null, heart]
+  - type: letter
+    id: letter
+    kick: 1 · Cover letter
+    h: From patient journey ==to patient impact.==
+    salutation: Dear Garrett Miller,
+    size: 9.6pt
+    esign: true
+    paragraphs:
+      - "Thank you for confirming on December 17 that SOCS welcomes proposals from international studios. TWO&amp;HUMAN is a two-person marketing and software studio founded in 2026 in San Miguel de Tucumán, Argentina, working remotely in English and Spanish. We would like to create the visual identity and artwork for the 2027 SOCS Meeting the Challenge Summit."
+      - "The theme asks for artwork that dermatologists and researchers find accurate and that patients and advocates recognise as their own. We would build the identity on the journey in the Summit’s title, represent a wide range of skin tones with care, and check every colour pairing for contrast and colour-blind safety, with alt text for every digital asset."
+      - "On portfolio and references we will be direct: we do not yet have scientific or healthcare commissions to show, nor three client references. Page {{page:portfolio}} explains what we can show, and page {{page:concepts}} shows concept samples prepared only for this proposal."
+      - "Our fixed price is **USD 4,680** for the identity, the style guide and every applied material in the RFP (page {{page:budget}}), within the USD 4,000–5,500 range. We confirm every milestone, from the kickoff on January 20–21 to the final files and style guide on March 1, 2027."
+      - "Contact: julio@twoandhuman.com · +54 381 509 8972. Tucumán is three hours ahead of Chicago in winter, so our working day covers SOCS’s morning and early afternoon."
+  - type: team
+    id: profile
+    kick: 2 · Company profile
+    h: Two co-founders, ==one accountable team.==
+    julio_role: Creative lead · single point of contact
+    julio_bio: Leads the research, the creative directions, the artwork and the identity system, and is SOCS’s single point of contact. He has coordinated marketing deliverables, revisions and quality control for international B2B and B2C clients.
+    mariam_role: Templates, accessibility and files
+    mariam_bio: Builds the slide, poster and social templates, checks contrast, colour-blind safety and alt text, and packages every file for print and web.
+    qa:
+      - ["Who we are", "TWO&amp;HUMAN is a marketing and software studio founded in 2026 in San Miguel de Tucumán, Argentina, owned and run by its two co-founders."]
+      - ["Subcontractors", "None. Julio and Mariam do all the work; nothing is passed to third parties."]
+      - ["Tools and files", "Figma for the identity and artwork; PowerPoint and Canva for editable templates; layered vector (SVG, PDF) and high-resolution raster files."]
+      - ["Working hours", "Online reviews at SOCS’s convenience, with a short written status after every milestone."]
+  - type: cards
+    id: portfolio
+    kick: 3 · Portfolio
+    h: What we can show, ==and what we cannot yet.==
+    icon: medal
+    cols: 3
+    items:
+      - ["Scientific and health work", "Founded in 2026, TWO&amp;HUMAN does not yet have completed scientific, healthcare or illustration commissions to show. We prefer to say so plainly.", Honest answer]
+      - ["Concept samples for SOCS", "Page {{page:concepts}} shows four samples prepared only for this proposal: a program mark, cover art, a poster template and a social post. Our role: concept and design.", Samples]
+      - ["Founders’ experience", "Julio has coordinated marketing deliverables, revisions and quality control for international clients. Mariam is a software engineer focused on websites and accessibility.", Individual]
+      - ["Working with experts", "Review steps are built into every stage, so SOCS’s experts confirm accuracy and wording before anything is final.", Process]
+      - ["Accessible by default", "Contrast, colour-blind-safe palettes and alt text are part of the brief for every file, not a last check.", Accessibility]
+      - ["A paid sketch, if useful", "If shortlisted, we welcome the paid concept sketch the RFP mentions, so SOCS can judge our work on this program directly.", Next step]
+  - type: concept
+    id: concepts
+    kick: 3 · Portfolio · concept samples prepared for this proposal
+    h: One journey, ==told across every format.==
+    grid: 1.45fr 1fr
+    cols:
+      - - kind: browser
+          url: Cover art · 2450 × 800 px · concept
+          brand: MEETING THE CHALLENGE 2027
+          nav: [Program, Speakers, Posters]
+          cta: Register
+          eyebrow: SOCS SUMMIT · EQUITABLE CLINICAL RESEARCH
+          headline: From patient journey to patient impact
+          sub: A path that runs from the first consultation to the published result, with patients visible at every step.
+          gradient: ["#101E2E", "#2b3d52"]
+          timeline: [Consult, Enrol, Trial, Publish, Impact]
+        - kind: promo
+          eyebrow: POSTER TEMPLATE
+          title: A research poster grid
+          text: "Title band, methods, results and an equity note in fixed places, so presenters fill content and the Summit still looks like one family."
+          chips: [Title, Methods, Results, Equity note]
+      - - kind: badge
+          label: MTC
+          sub: 2027 SUMMIT
+          title: Program mark · stacked
+          text: "Full colour, horizontal and stacked versions, plus a one-colour mark for small sizes."
+        - kind: phone
+          handle: SOCS Summit 2027 · concept
+          headline: Clinical research for every patient.
+          tag: Post
+          captions: ["Alt text written for every post", "Colour-blind-safe palette"]
+          gradient: ["#D36528", "#101E2E"]
+    note: "Concept samples prepared only for this proposal. They are not client work, not SOCS designs and do not use the SOCS logo; colours are placeholders until we read the SOCS Brand Style Guide. No stock and no AI-generated images."
+  - type: heard
+    id: understanding
+    kick: 4 · Approach · understanding the program
+    h: Accurate for experts, ==clear for everyone.==
+    stats:
+      - ["6", "weeks from kickoff to the final files and style guide"]
+      - ["2–3", "creative directions presented on January 26"]
+      - ["2", "main cover art sizes: 1400 × 700 and 2450 × 800 px"]
+      - ["5", "applied formats: program cover, posters, banner, slides and social"]
+    left_title: What SOCS asked for
+    left: "A cohesive body of original artwork that explains research and health-equity themes clearly to expert and general audiences, a distinctive identity across print, digital and exhibition, and a guide that keeps it consistent."
+    right_title: What success looks like
+    right: "Dermatologists and researchers find the artwork accurate; patients and advocates see themselves in it; every file is ready for print and web; and the identity works on a slide, a poster and a banner alike."
+    sources: "Source: SOCS RFP-2027-001, December 2026, sections 1 to 4."
+  - type: steps
+    id: approach
+    kick: 4 · Approach and methodology
+    h: Research, concepts, ==review, revise.==
+    icon: zoom
+    items:
+      - [zoom, "Research", "Kickoff with the program team; review of the SOCS Brand Style Guide, past Summit materials and the scientific themes; a short list of terms and images to get right."]
+      - [paint-kit, "Concept development", "Two or three creative directions on January 26, each shown on the cover art, a slide and a social post, so SOCS compares them in real use."]
+      - [chat-bubble, "Messaging review", "SOCS’s subject-matter experts check every scientific and clinical depiction, the representation of skin tones and the wording before drafts are final."]
+      - [tick, "Revisions and accessibility", "Two consolidated revision rounds, then contrast, colour-blind safety and alt text checked on every file before delivery."]
+    chips: ["Accuracy confirmed by SOCS experts", "Skin tones represented with care", "Contrast and colour-blind-safe palettes", "Alt text for every digital asset"]
+  - type: timeline
+    id: plan
+    kick: 5 · Work plan and timeline
+    h: Every RFP milestone, ==confirmed.==
+    phases:
+      - ["Jan 20 – Feb 2", "Research and directions", ["Kickoff Jan 20–21, 3:00 PM CT", "2–3 directions · Jan 26", "Direction selected · Feb 2"]]
+      - ["Feb 3 – Feb 10", "Drafts", ["Identity system and illustrations", "First drafts · Feb 8", "Second drafts · Feb 10"]]
+      - ["Feb 11 – Feb 18", "Review and cover art", ["Messaging and accuracy review", "Revisions · Feb 11–16", "Main cover art · Feb 18"]]
+      - ["Feb 19 – Mar 1", "Applied materials", ["Poster, banner and slide templates", "Social media kit", "Style guide and all files · Mar 1"]]
+    note: "We confirm every milestone in section 4 of the RFP. The 3:00 PM CT kickoff is 6:00 PM in Tucumán. Assumes consolidated SOCS feedback within two working days at each review, as the RFP calendar implies."
+    kpis: ["Directions · Jan 26", "Direction chosen · Feb 2", "Cover art · Feb 18", "All files · Mar 1"]
+  - type: price_table
+    id: budget
+    kick: 6 · Budget by deliverable
+    h: USD 4,680, ==priced deliverable by deliverable.==
+    tables:
+      - head: ["Fixed price · by deliverable", USD]
+        currency: "USD "
+        total_label: Total fixed price · 78 hours at USD 60 per hour
+        total: 4680
+        rows:
+          - ["A · Program artistic identity", "2–3 directions, chosen direction refined; full colour, horizontal and stacked · 18 h", 1080]
+          - ["A · Style guide", "Palette, typography, illustration style, usage, minimum sizes and accessibility · 16 h", 960]
+          - ["B · Printed program cover art", "Main artwork at 1400 × 700 and 2450 × 800 px plus print-ready cover · 12 h", 720]
+          - ["B · Poster templates and display banner", "Research poster template and one display banner · 10 h", 600]
+          - ["B · Slide deck templates", "PowerPoint master with title, section and content layouts · 8 h", 480]
+          - ["B · Social media assets kit", "Post, story and header templates with alt text guidance · 8 h", 480]
+          - ["Kickoff, reviews and file packaging", "Meetings, milestone reviews, vector and raster exports · 6 h", 360]
+      - head: ["Optional and outside the fee", USD]
+        rows:
+          - ["B · Exhibition or signage artwork", "Optional, only if SOCS selects it · 6 h", 360]
+          - ["Fonts", "Open-licence typefaces or SOCS brand fonts", "No cost"]
+          - ["Stock images", "None planned; any purchase approved by SOCS first", "At cost"]
+          - ["Printing", "By SOCS’s printer", "Not included"]
+    note: "Two revision rounds included per deliverable; further rounds at USD 60 per hour. No travel or other expenses. Two installments: 50 % when the direction is selected (February 2) and 50 % on final delivery (March 1)."
+  - type: cards
+    id: rights
+    kick: 7 · References · 8 · Rights and licensing
+    h: Plain answers ==on references and rights.==
+    icon: sheild
+    cols: 3
+    items:
+      - ["Three client references", "TWO&amp;HUMAN was founded in 2026 and cannot yet offer three recent clients for comparable work. We would rather say so than list references we cannot stand behind.", 7 · References]
+      - ["An alternative we can offer", "A short online interview with both co-founders, or the paid concept sketch the RFP mentions, at SOCS’s choice.", 7 · Alternative]
+      - ["Ownership", "On final payment SOCS owns all final deliverables and editable source files, for use in any medium, worldwide and in perpetuity.", 8 · Ownership]
+      - ["Portfolio and attribution", "We show the work in our portfolio only with SOCS’s prior approval. Attribution in Summit materials is optional, at SOCS’s choice.", 8 · Attribution]
+      - ["Unused directions", "Directions not selected stay with TWO&amp;HUMAN and are never presented to anyone as SOCS work.", 8 · Concepts]
+      - ["Third-party and AI elements", "Open-licence or SOCS fonts; no stock. We use AI-assisted tools for drafting and layout; no AI-generated images in the samples, and none in deliverables without SOCS’s written approval.", 8 · Disclosure]
+  - type: close
+    id: close
+    kick: Summary and signature
+    h: Ready for the kickoff ==on January 20.==
+    rows:
+      - ["RFP", "RFP-2027-001 · Visual Artwork Designer"]
+      - ["Fixed price", "USD 4,680 · within USD 4,000–5,500"]
+      - ["Optional", "Exhibition or signage artwork · USD 360"]
+      - ["Timeline", "January 20 to March 1, 2027 · every milestone confirmed"]
+      - ["Revision rounds", "Two per deliverable"]
+      - ["Payments", "50 % direction selected · 50 % final delivery"]
+      - ["Rights", "SOCS owns all final files on final payment"]
+      - ["Proposal valid", "90 days"]
+      - ["Authorised representative", "<span style=\"font:italic 700 13pt Georgia,serif\">Julio Briones</span> · Co-founder · electronic signature"]
+    next:
+      - [Interview, "Available online in the week of January 11 for a short interview or a paid concept sketch."]
+      - [Kickoff, "January 20–21, 3:00 PM CT, by video with the program team."]
+      - [Delivery, "Main cover art on February 18; all files and the style guide on March 1, 2027."]

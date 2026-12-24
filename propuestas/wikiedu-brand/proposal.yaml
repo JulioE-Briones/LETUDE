@@ -1,0 +1,227 @@
+# Wiki Education · brand assessment, differentiation and Wiki Institute identity · estilo editorial. Ficha: opportunity.yaml. RFP completo no leído: orden del resumen publicado.
+slug: wikiedu-brand
+title: Proposal — TWO&HUMAN × Wiki Education · Brand Assessment, Differentiation and Wiki Institute Identity
+foot: Wiki Education · Brand Assessment and Wiki Institute Identity
+pdf: TWO_HUMAN_Wiki_Education_Brand_Proposal.pdf
+lang: en
+format: letter
+style: editorial
+limits: {max_pages: 16, max_mb: 20}
+checks: {must_include: ["$80,000", "$72,000", "Wiki Institute", "26 weeks"]}
+pages:
+  - type: cover
+    kick: "Proposal · Brand assessment, strategic differentiation and identity"
+    title: "Learning and community, ==one clear brand.=="
+    lines:
+      - {t: "Learning", c: orange, size: 70}
+      - {t: "and community,", c: orange, size: 70}
+      - {t: "one clear brand.", c: navy, it: true, size: 72, style: "margin-top:6pt"}
+    top: 196
+    sub_top: 520
+    sub: "Research with your audiences, a differentiation strategy, and a name and identity for the Wiki Institute that sit clearly within the Wiki Education family."
+    for: "Wiki Education<br>Attn. Colleen McCoy"
+    date: December 2026
+    objects:
+      - {icon: premium-front/zoom, style: "left:462pt;top:36pt;width:84pt;transform:rotate(10deg)"}
+      - {icon: premium-front/paint-kit, style: "left:56pt;top:430pt;width:62pt;transform:rotate(-10deg)"}
+  - type: letter
+    id: letter
+    kick: Cover letter
+    h: "Research first, ==then a name people remember.=="
+    salutation: "Dear Colleen McCoy and the Wiki Education team,"
+    size: 9.5pt
+    esign: true
+    sign_lines: ["julio@twoandhuman.com · +54 381 509 8972 · twoandhuman.com", "Mariam Neme · Co-founder, TWO&amp;HUMAN"]
+    paragraphs:
+      - "Thank you for confirming that we may submit a proposal. TWO&amp;HUMAN is a brand, marketing and web studio founded in 2026 in San Miguel de Tucumán, Argentina, by Julio Briones and Mariam Neme. We work remotely in English and Spanish."
+      - "As Wiki Education grows beyond higher education and structured programs, the risk is not a weak brand but a confusing one: audiences who know one program and not the rest, and a new platform that must stand on its own without losing its parent. We propose to start where you asked us to, with research on how your audiences understand you today."
+      - "Our plan runs in four phases over 26 weeks: research and perception audit; differentiation strategy and brand architecture; a name for the Wiki Institute, screened and legally cleared; and an identity with guidelines and a toolkit your team can roll out on its own (page {{page:approach}})."
+      - "We are direct about our record: we have no brand identity portfolio or references to show yet (page {{page:experience}}). What you can judge is the method in these pages, approvals at every stage and payments tied to them."
+      - "Price: **$80,000**, made up of $72,000 in fees and up to $8,000 in research and trademark allowances paid at cost (page {{page:price}})."
+  - type: heard
+    id: heard
+    kick: What we heard
+    h: "A broader mission, ==clearer to every audience.=="
+    stats:
+      - ["1st", "priority: a name and brand identity for the Wiki Institute"]
+      - ["2", "focuses the new identity must hold: learning and community building"]
+      - ["$80K–100K", "budgeted for the project, as published"]
+    left_title: What Wiki Education asks for
+    left: "A research-driven partner to assess how audiences understand the organization and its offerings, recommend strategies to reduce confusion and strengthen differentiation, communicate the value of its work, and create a name and identity for the Wiki Institute with an appropriate relationship to the Wiki Education brand."
+    right_title: What success looks like
+    right: "Audiences can say in one sentence what Wiki Education does and what the Wiki Institute offers. Staff roll out the new identity on their own with clear guidelines. The same research questions, asked again after launch, show less confusion."
+    sources: "Source: the RFP as published on O’Dwyer’s, December 15, 2026. Wiki Education’s staff implement and roll out the new identities, so every deliverable is built for in-house use."
+  - type: steps
+    id: approach
+    kick: Approach
+    h: "Four phases, ==a decision at the end of each.=="
+    icon: setting
+    items:
+      - [zoom, "Listen", "Interviews, a survey and an audit of every touchpoint show how audiences understand you today."]
+      - [target, "Decide", "Positioning, messages and the brand architecture between Wiki Education and the Institute."]
+      - [chat-bubble, "Name", "Criteria, candidates, audience tests and legal clearance for the Wiki Institute name."]
+      - [paint-kit, "Express", "Identity, guidelines, templates and a rollout plan your team runs on its own."]
+    chips: ["Approval at the end of each phase", "Research before recommendations", "Built for in-house rollout", "26 weeks"]
+  - type: cards
+    id: research
+    kick: Phase 1 · Research and perception audit
+    h: "How audiences see you ==today, in their words.=="
+    cols: 3
+    items:
+      - ["Stakeholder interviews", "Up to 12 conversations with staff, board members and partners on goals, the Institute’s role and what must not change.", Inside view]
+      - ["Audience interviews", "Up to 24 interviews across instructors, students, program participants, Wikipedia editors and funders, recorded with consent.", Outside view]
+      - ["Audience survey", "An online survey sent through your channels to measure awareness, understanding and confusion; the same questions serve as a baseline.", Baseline]
+      - ["Touchpoint audit", "Websites, platforms, program names, emails and social channels reviewed for consistency, clarity and accessibility.", Audit]
+      - ["Landscape review", "How eight to ten comparable learning and community organizations present themselves, to find room to stand apart.", Differentiation]
+      - ["Findings workshop", "A report and a working session with your team: what confuses, what resonates and the questions strategy must answer.", Deliverable]
+    note_label: "Research ethics:"
+    note: "Participation is voluntary, with informed consent, and quotes are anonymized unless a participant agrees otherwise. Interview thank-you payments are paid from the research allowance, at cost."
+  - type: cards
+    id: strategy
+    kick: Phase 2 · Differentiation strategy and messaging
+    h: "One story, ==told the right way to each audience.=="
+    cols: 3
+    items:
+      - ["Positioning", "What Wiki Education stands for as it widens its reach, and the place only it can hold among learning and community organizations.", Core]
+      - ["Value by audience", "What each audience gains, in its own words, from instructors and students to lifelong learners and funders.", Audiences]
+      - ["Messaging framework", "A short narrative, key messages and proof points, with the words to use and avoid to reduce confusion.", Messages]
+      - ["Program naming rules", "Consistent rules for naming programs, courses and events, so new offers fit the family instead of adding names.", Clarity]
+      - ["Brand architecture", "The relationship between Wiki Education and the Wiki Institute, chosen with clear criteria (page {{page:architecture}}).", Structure]
+      - ["Success measures", "Indicators to compare against the survey baseline after launch, such as unaided understanding and correct program recall.", Measurement]
+  - type: matrix
+    id: architecture
+    kick: Phase 2 · Brand architecture options
+    h: "How the Institute relates ==to its parent brand.=="
+    icon: false
+    columns: [Option, How it works, When it fits]
+    last_right: false
+    rows:
+      - ["**Branded house**", "The Institute is part of the Wiki Education name and identity, as one family with one look.", "Audiences already trust Wiki Education and the Institute serves the same people."]
+      - ["**Endorsed brand**", "The Institute has its own name and identity, with a visible endorsement from Wiki Education.", "The Institute must reach new audiences but benefit from the parent’s credibility."]
+      - ["**Sub-brand**", "A distinct name and look that share key elements with the parent, such as type or color.", "The Institute needs its own personality while staying clearly related."]
+      - ["**Stand-alone**", "An independent name and identity with little visible link to Wiki Education.", "The audiences and offers are so different that a link would confuse more than help."]
+    note: "We do not prejudge the answer: the research shows which option reduces confusion. The chosen model guides the naming brief, so name and architecture are decided together."
+  - type: steps
+    id: naming
+    kick: Phase 3 · Naming the Wiki Institute
+    h: "From many candidates ==to one cleared name.=="
+    icon: chat-bubble
+    items:
+      - [target, "Criteria", "A naming brief from the strategy: meaning, tone, length, languages and fit with the architecture."]
+      - [file-text, "Create", "More than 150 candidates in several directions, narrowed with your team to a shortlist of eight to ten."]
+      - [zoom, "Screen and test", "Language and cultural checks, domains, social handles, knock-out searches and audience tests."]
+      - [sheild, "Clear", "Full trademark searches and an opinion from a U.S. trademark attorney on up to three finalists."]
+    chips: ["Wiki Education approves the criteria and shortlist", "Tested with audiences", "Screened against existing marks", "Attorney clearance at cost"]
+  - type: cards
+    id: identity
+    kick: Phase 4 · Identity, guidelines and rollout
+    h: "An identity your team ==can roll out alone.=="
+    cols: 3
+    items:
+      - ["Identity concepts", "Two or three directions for the Wiki Institute, presented with real applications, then one refined with two rounds of feedback.", Design]
+      - ["Logo and core elements", "Logo system with the agreed relationship to Wiki Education, color, type, iconography and imagery style.", System]
+      - ["Accessible by design", "Color contrast, type sizes and digital components checked against WCAG 2.2 AA from the first sketch.", WCAG 2.2 AA]
+      - ["Guidelines", "Brand guidelines covering strategy, messages, voice, visual rules and naming rules, as a PDF and an editable source file.", Guidelines]
+      - ["Templates and digital toolkit", "Templates for slides, documents, social and email, plus web and platform components your team applies.", Toolkit]
+      - ["Rollout plan and training", "A prioritized rollout plan for websites, platforms and communications, and two training sessions for staff.", Rollout]
+  - type: concept
+    id: concept
+    kick: Concept · what the deliverables look like
+    h: "One family, ==each brand with its role.=="
+    grid: 1.35fr 1fr
+    cols:
+      - - kind: browser
+          url: Wiki Institute · concept
+          brand: Wiki Institute
+          nav: [Learn, Community, Events, About]
+          cta: Join
+          eyebrow: A WIKI EDUCATION INITIATIVE
+          headline: Learn, connect and contribute.
+          sub: Placeholder copy showing how an endorsed relationship could look on the platform.
+          cards: [["Learn", "Courses at your pace"], ["Connect", "A community of learners"], ["Contribute", "Share what you know"]]
+      - - kind: badge
+          label: Wiki
+          sub: Example option
+          title: "Architecture: endorsed brand"
+          text: "The Institute’s own name and identity, with a visible endorsement line from Wiki Education."
+        - kind: promo
+          eyebrow: DELIVERABLE
+          title: Guidelines and toolkit
+          text: "Strategy, messages, visual rules, naming rules and editable templates, ready for in-house rollout."
+          chips: [Guidelines, Templates, Web components, Training]
+    note: "Illustrative only: the name, words and visual direction are placeholders. The final architecture, name and identity come from the research and Wiki Education’s decisions."
+  - type: timeline
+    id: timeline
+    kick: Timeline
+    h: "26 weeks, ==from research to rollout.=="
+    phases:
+      - ["Weeks 1–8", "Research", ["Interviews and survey", "Touchpoint audit", "Findings workshop"]]
+      - ["Weeks 7–11", "Strategy and architecture", ["Positioning and messages", "Architecture decision", "Naming brief"]]
+      - ["Weeks 10–16", "Naming", ["Candidates and shortlist", "Audience tests", "Attorney clearance"]]
+      - ["Weeks 14–22", "Identity", ["Two or three directions", "One refined identity", "Applications"]]
+      - ["Weeks 21–26", "Guidelines and rollout", ["Guidelines and toolkit", "Rollout plan", "Staff training"]]
+    note: "Weeks count from kickoff. Assumes feedback within five business days, access to your audience lists for the survey and participants for interviews. Phases overlap where work can safely run in parallel."
+    kpis: ["Findings · week 8", "Architecture · week 11", "Name cleared · week 16", "Guidelines · week 26"]
+  - type: team
+    id: team
+    kick: Team
+    h: "Two co-founders, ==on every task.=="
+    julio_role: "Project lead, research, strategy, naming and creative direction · about 720 hours"
+    julio_bio: "Wiki Education’s single point of contact. Leads interviews and workshops, the strategy and messages, naming, the identity directions and the guidelines. Has coordinated marketing deliverables, revisions and quality control for international B2B and B2C clients."
+    mariam_role: "Survey, audit, digital toolkit and accessibility · about 480 hours"
+    mariam_bio: "Leads the survey and its analysis, the touchpoint audit, web and platform components, accessibility checks, production files and templates."
+    qa:
+      - ["Subcontractors?", "None for the creative work. Trademark clearance is done by a U.S. trademark attorney, paid at cost."]
+      - ["Working hours?", "Tucumán is five hours ahead of Pacific Time in winter, with a daily overlap for calls and workshops."]
+      - ["Languages?", "English and Spanish, useful for Spanish-speaking audiences and name screening."]
+  - type: cards
+    id: experience
+    kick: Experience and portfolio
+    h: "No brand portfolio yet, ==so we offer safeguards.=="
+    icon: tick
+    cols: 3
+    items:
+      - ["Brand portfolio", "TWO&amp;HUMAN was founded in 2026 and has no brand identity portfolio or client case studies yet. We prefer to say so plainly.", Honest answer]
+      - ["References", "We cannot offer client references for comparable branding work.", Honest answer]
+      - ["Founders’ experience", "Julio has coordinated marketing deliverables, revisions and quality control for international B2B and B2C clients. Mariam leads web development, integrations, accessibility and analytics.", Individual]
+      - ["What you can judge", "The method on pages {{page:research}} to {{page:identity}} and a conversation with both of us before you decide.", Evidence]
+      - ["Payments follow approval", "Fees are paid in four milestones, each after Wiki Education approves the phase.", Safeguard]
+      - ["Everything is yours", "On payment, the name, identity, guidelines, source files and research data belong to Wiki Education.", Ownership]
+  - type: price_table
+    id: price
+    kick: Fees and allowances (USD)
+    h: "$80,000, ==every hour visible.=="
+    tables:
+      - head: ["Fees by phase and allowances", USD]
+        currency: "$"
+        total_label: Total · $72,000 in fees (1,200 hours) and $8,000 in allowances
+        total: 80000
+        rows:
+          - ["Research and perception audit", "Interviews, survey, touchpoint audit, landscape review, findings · 320 h", 19200]
+          - ["Differentiation strategy and messaging", "Positioning, value by audience, messages, program naming rules · 120 h", 7200]
+          - ["Brand architecture", "Options, criteria and the decision with your team · 60 h", 3600]
+          - ["Naming the Wiki Institute", "Brief, candidates, screening and audience tests · 160 h", 9600]
+          - ["Visual identity", "Directions, refinement and core elements · 260 h", 15600]
+          - ["Guidelines, templates and digital toolkit", "Guidelines, editable templates, web and platform components · 160 h", 9600]
+          - ["Rollout plan and staff training", "Prioritized rollout plan and two training sessions · 40 h", 2400]
+          - ["Project management", "Planning, meetings, approvals and reporting · 80 h", 4800]
+          - ["Allowance · research participants", "Thank-you payments for interviews and the survey, at cost · up to", 3000]
+          - ["Allowance · trademark clearance", "Searches and opinion by a U.S. trademark attorney, up to three names, at cost · up to", 5000]
+    note: "Allowances are billed only as used, at cost with receipts, and removed if Wiki Education uses its own counsel. Extra work at $60 an hour, quoted in writing first."
+  - type: close
+    id: close
+    kick: Terms and next steps
+    h: "Ready to start ==listening.=="
+    rows:
+      - ["Price", "$80,000: $72,000 fees + up to $8,000 allowances"]
+      - ["Payments", "Fees in four payments of $18,000: kickoff, findings, name and identity direction, guidelines"]
+      - ["Duration", "26 weeks from kickoff"]
+      - ["Approvals", "Written approval at the end of each phase"]
+      - ["Ownership", "Name, identity, files and research data belong to Wiki Education on payment"]
+      - ["Fonts and images", "Licensed in Wiki Education’s name, at cost, only after approval"]
+      - ["Proposal valid", "90 days"]
+      - ["Signature", "<span style=\"font:italic 700 13pt Georgia,serif\">Julio Briones</span> · Co-founder · electronic signature"]
+    next:
+      - [Conversation, "A video call to walk through this plan and answer questions."]
+      - [Kickoff, "Stakeholder interviews scheduled in the first two weeks."]
+      - [Findings, "A research report and workshop by week 8."]

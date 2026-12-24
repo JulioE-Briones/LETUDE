@@ -1,0 +1,253 @@
+# Town of Fayetteville (WV) · Website RFP 2026 · estilo editorial. Ficha: opportunity.yaml. Orden exacto de los 11 puntos de "Proposal Requirements".
+slug: fayetteville-wv
+title: Proposal — TWO&HUMAN × Town of Fayetteville · Website RFP 2026
+foot: Town of Fayetteville · Website RFP 2026
+pdf: TWO_HUMAN_Fayetteville_Website_RFP_Proposal.pdf
+lang: en
+format: letter
+style: editorial
+limits: {max_pages: 19, max_mb: 20}
+css: "table.pt td{padding:4pt 0}"
+checks: {must_include: ["$16,800", "WCAG 2.1", "no overlay", "Xpress-pay", "American Legal Publishing"]}
+pages:
+  - type: cover
+    kick: "Proposal · Town of Fayetteville Website RFP 2026"
+    title: "Every resident, ==every visitor, every task.=="
+    lines:
+      - {t: "Every resident,", c: orange, size: 62}
+      - {t: "every visitor,", c: orange, size: 62}
+      - {t: "every task.", c: navy, it: true, size: 78, style: "margin-top:6pt"}
+    top: 196
+    sub_top: 520
+    sub: "A new fayettevillewv.gov that conforms to WCAG 2.1 AA at launch, tested by people and by an independent evaluator, on a WordPress site Town staff can run on their own."
+    for: "Town of Fayetteville, West Virginia<br>Attn. Matt Diederich, Town Manager"
+    date: December 2026
+    objects:
+      - {icon: premium-front/map-pin, style: "left:462pt;top:36pt;width:84pt;transform:rotate(10deg)"}
+      - {icon: premium-front/tick, style: "left:56pt;top:430pt;width:62pt;transform:rotate(-10deg)"}
+  - type: letter
+    id: letter
+    kick: Cover letter
+    h: "Accessible at launch, ==easy to run after.=="
+    salutation: "Dear Matt Diederich and the Town of Fayetteville,"
+    size: 9.5pt
+    esign: true
+    sign_lines: ["julio@twoandhuman.com · +54 381 509 8972 · twoandhuman.com", "Mariam Neme · Co-founder, TWO&amp;HUMAN"]
+    paragraphs:
+      - "Thank you for sharing the complete RFP. TWO&amp;HUMAN is a web and marketing studio founded in 2026 in San Miguel de Tucumán, Argentina, by Julio Briones and Mariam Neme. The two of us do all the design and development; the only outside work is the independent accessibility evaluation your RFP requires."
+      - "Your primary objective is a site every resident and visitor can use, including people with disabilities. We treat accessibility as a design and build requirement, not a scan at the end: brand colors checked before design, components tested with screen readers, keyboard, voice control and 400 % zoom, an independent evaluation before launch, and no overlay or widget (pages {{page:a11y-plan}} and {{page:a11y-testing}})."
+      - "We recommend staying on WordPress, rebuilt with the block editor and locked components so staff can publish meetings, documents, news and events without a developer, and keeping hosting contracted directly by the Town, with no markup (page {{page:technical}})."
+      - "We are direct about our record: we cannot provide a launched WCAG project with a reference contact or the three references requested (pages {{page:a11y-experience}} and {{page:references}}). We offer instead an independent check of our work and a final payment held until critical and serious issues are closed."
+      - "Base scope: **$16,800** fixed, plus the independent evaluation at cost, up to $3,000 (page {{page:price}}). This proposal follows the RFP’s 11 sections in order."
+  - type: matrix
+    id: overview
+    kick: 1 · Company overview
+    h: "A two-founder studio, ==working with our own hands.=="
+    icon: file-text
+    columns: [Item, Response]
+    last_right: false
+    rows:
+      - ["**The firm**", "TWO&amp;HUMAN is a web and marketing studio founded in 2026 by Julio Briones and Mariam Neme. It designs and builds accessible websites and supports clients’ marketing with search, analytics and content."]
+      - ["**Size**", "Two people, the co-founders, who do all design, development, migration, testing and training."]
+      - ["**Location**", "San Miguel de Tucumán, Argentina. Remote, with a working day that overlaps Eastern Time business hours."]
+      - ["**Ownership**", "Owned and run by its two co-founders; not yet incorporated."]
+      - ["**Contact**", "Julio Briones, Co-founder · julio@twoandhuman.com · +54 381 509 8972"]
+      - ["**Relationship with the Town**", "None. We have no relationship with the Town, its officials or staff, and no involvement in preparing this RFP."]
+    note: "If selected, we will apply for the Town’s Municipal Business License before the final contract, as the RFP requires."
+  - type: steps
+    id: approach
+    kick: 2 · Project approach
+    h: "Four stages, ==the Town approves each one.=="
+    icon: setting
+    items:
+      - [map-pin, "Discover and plan", "Kickoff, content inventory, sitemap and brand color contrast check; sitemap approved."]
+      - [paint-kit, "Design", "Homepage and page templates, phones first; two revision rounds, then written approval."]
+      - [computer, "Build and migrate", "Components, features and integrations on staging; content migrated as agreed."]
+      - [tick, "Test, train and launch", "Internal and independent testing, fixes, two training sessions and launch."]
+    chips: ["Two revision rounds per design deliverable", "Staging site open to staff from week 4", "Written approval at each phase", "Launch in April 2027"]
+  - type: timeline
+    id: timeline
+    kick: 2 · Timeline and review points
+    h: "From kickoff in March ==to launch in April.=="
+    phases:
+      - ["Mar 1–12", "Discover and plan", ["Kickoff with the project lead", "Content inventory and sitemap", "Brand contrast check"]]
+      - ["Mar 8–26", "Design", ["Homepage and page templates", "Two revision rounds", "Designs approved"]]
+      - ["Mar 22 – Apr 16", "Build and migrate", ["Components and features", "Integrations", "Content migration"]]
+      - ["Apr 12–23", "Test and evaluate", ["Internal manual testing", "Independent evaluation", "Fixes and retest"]]
+      - ["Apr 26–30", "Train and launch", ["Two training sessions", "Accessibility statement", "Launch and redirects"]]
+    note: "Follows the RFP: award February 5, kickoff March 2027, launch April 2027. Assumes feedback within five business days from the Town’s project lead and the independent evaluator booked in March."
+    kpis: ["Sitemap · Mar 12", "Designs · Mar 26", "Staging · Apr 16", "Launch · April 2027"]
+  - type: cards
+    id: technical
+    kick: 3 · Technical recommendation
+    h: "WordPress, rebuilt ==for staff and for access.=="
+    cols: 3
+    items:
+      - ["CMS: WordPress", "Open source, widely supported and already the Town’s platform: no proprietary license and no lock-in. Rebuilt with the block editor and a custom block theme.", Recommendation]
+      - ["Built for staff", "Reusable, locked components and page patterns, roles for each staff member, and structured forms for meetings, documents, news and events.", Maintainability]
+      - ["Town features", "News and alerts, events calendar, meetings with agendas and minutes, document library, accessible forms with notifications and site search.", Scope]
+      - ["Integrations", "Xpress-pay payments, American Legal Publishing ordinances, the Town’s Facebook page and the existing Google Tag Manager container.", Integrations]
+      - ["Hosting", "Contracted directly by the Town. We recommend keeping WP Engine if the plan includes three environments, daily backups kept 14 days and a CDN; we confirm in discovery.", Hosting]
+      - ["Security", "SSL, firewall and CDN configured; few plugins, updates tested on staging, two-factor login, least-privilege roles and an activity log.", Security]
+    note_label: "Ownership:"
+    note: "The Town owns all code, design files, content and data, and can receive a complete copy of the site at any time. Any paid plugin is bought only with the Town’s approval, in its name and at cost."
+  - type: cards
+    id: a11y-plan
+    kick: 4 · Accessibility plan · methodology
+    h: "Built in from the first sketch, ==no overlay, no widget.=="
+    cols: 3
+    items:
+      - ["Standard and scope", "WCAG 2.1 AA for templates, components, navigation, forms and any content we create, built into design, migration, development and QA.", WCAG 2.1 AA]
+      - ["Design", "Brand colors checked before design. Colors that fail stay for large or decorative uses; text and buttons use accessible shades, documented for staff.", Contrast]
+      - ["Components", "Semantic HTML, keyboard-operable dropdown and mobile menus, visible focus, 44-pixel touch targets, pause controls and reflow at 400 % zoom.", Build]
+      - ["Content and migration", "Template issues are ours to fix. Barriers found in migrated pages and PDFs are listed for the Town, with PDF remediation as an option.", Division]
+      - ["Third-party embeds", "Xpress-pay, American Legal Publishing and Facebook are tested and any barriers we cannot control are flagged to the Town and in the statement.", Embeds]
+      - ["Statement and feedback", "A public accessibility statement with a form to report barriers, and a process for staff to log, route and answer each report.", Statement]
+    note_label: "Resolving barriers:"
+    note: "Each issue is logged with severity, responsible party and target date. Launch requires no open critical or serious issues in vendor-responsible items, confirmed by retest."
+  - type: matrix
+    id: a11y-testing
+    kick: 4 · Accessibility plan · testing
+    h: "Manual testing first, ==then an independent check.=="
+    icon: false
+    columns: [Test, Tools and method, Who]
+    last_right: false
+    rows:
+      - ["**Automated scans**", "axe DevTools, WAVE and Lighthouse on every template and a sample of pages; a starting point, never the verdict", "Mariam"]
+      - ["**Keyboard only**", "Every task without a mouse: focus order, visible focus, dropdown, mega and mobile menus, forms and dialogs", "Mariam and Julio"]
+      - ["**Screen readers**", "NVDA with Chrome and Firefox on Windows; VoiceOver with Safari on macOS and iOS; TalkBack with Chrome on Android", "Mariam"]
+      - ["**Voice control**", "Voice Control on macOS and iOS and Voice Access on Windows, completing the main resident tasks", "Julio"]
+      - ["**Zoom and magnification**", "Browser zoom and text resizing to 400 %, Windows Magnifier and macOS Zoom, with no loss of content or function", "Julio"]
+      - ["**Contrast, motion and media**", "Contrast of every color pair, pause controls, no flashing content, captions and alternatives for media", "Mariam"]
+      - ["**Independent evaluation**", "Before launch, by West Virginia’s state assistive technology program, a disability advocacy organization or an independent auditor, chosen with the Town", "Third party, paid at cost"]
+      - ["**Findings report**", "Each issue with severity, responsible party and target date; fixes retested before launch", "TWO&amp;HUMAN with the evaluator"]
+    note: "Testing runs on current browsers and operating systems. The evaluator is confirmed with the Town before contract; its fee is passed through at cost, up to $3,000."
+  - type: cards
+    id: a11y-experience
+    kick: 5 · Accessibility qualifications and experience
+    h: "No project example yet, ==so an independent check.=="
+    icon: tick
+    cols: 3
+    items:
+      - ["Project example", "TWO&amp;HUMAN was founded in 2026 and has no launched WCAG 2.1 AA project with a client reference contact to offer. We prefer to say so plainly.", Honest answer]
+      - ["Qualifications", "Mariam leads web development, accessibility and analytics and runs the testing on page {{page:a11y-testing}}. Neither founder holds an accessibility certification today.", Team]
+      - ["Independent verification", "An outside evaluator tests the site before launch, so the Town does not rely on our word alone.", Safeguard]
+      - ["Staging from week 4", "Town staff can test the site themselves on staging as it is built, and see every finding in the report.", Transparency]
+      - ["Final payment held", "The last 15 % is paid only after the 30-day warranty and when no critical or serious issue in our work remains open.", Accountability]
+      - ["After launch", "Monthly scans and quarterly manual checks are available in the support options on page {{page:support}}.", Monitoring]
+  - type: team
+    id: team
+    kick: 6 · Project team
+    h: "Two co-founders, ==one dedicated project lead.=="
+    julio_role: "Project lead · discovery, design, migration, training and marketing"
+    julio_bio: "Dedicated project lead and the Town’s single point of contact. Leads discovery, the sitemap, page design, content migration, staff training and search and analytics setup. Has coordinated marketing deliverables, revisions and quality control for international B2B and B2C clients."
+    mariam_role: "Technical and accessibility lead · build, testing and support"
+    mariam_bio: "Leads the WordPress build, components, integrations, hosting configuration, security, accessibility testing and the findings report, and post-launch technical support."
+    qa:
+      - ["Work outside the firm?", "Only the independent accessibility evaluation, by a third party chosen with the Town. Everything else is done by Julio and Mariam."]
+      - ["Certifications?", "No accessibility certifications are held today; see page {{page:a11y-experience}}."]
+      - ["Communication?", "A weekly written update and a video call at each review point."]
+  - type: cards
+    id: references
+    kick: 7 · Relevant experience and references
+    h: "No references yet, ==and we say so.=="
+    cols: 3
+    items:
+      - ["Three references", "We cannot provide three references from government, public sector or community organizations. TWO&amp;HUMAN was founded in 2026.", Honest answer]
+      - ["Founders’ experience", "Julio has coordinated marketing deliverables, revisions and quality control for international B2B and B2C clients. Mariam leads web development, integrations, accessibility and analytics.", Individual]
+      - ["What the Town can check", "A live walk-through of the editing approach at the finalist presentation, the staging site and the independent findings report.", Evidence]
+  - type: cards
+    id: marketing
+    kick: 8 · Internet marketing capability
+    h: "Found in search, ==measured against goals.=="
+    cols: 3
+    items:
+      - ["Search", "On-page SEO, structured data for the Town, events and places, and 301 redirects from every current page that matters.", SEO]
+      - ["Local listings", "Help with the Town’s Google Business Profile so hours, address and phone match the site.", Local]
+      - ["Analytics", "GA4 through the existing Tag Manager container, tracking form submissions, payments clicks and document downloads, in Town-owned accounts.", Measurement]
+      - ["Monthly review", "A short report on visits, top tasks and searches, compared with the goals agreed at kickoff (optional, page {{page:support}}).", Reporting]
+      - ["Visitors and events", "Pages and promotion support for events such as Bridge Day, with sharing previews for Facebook.", Visitors]
+      - ["Campaign support", "Landing pages, content and search campaigns for the Town’s broader marketing plans, quoted at the hourly rate.", Optional]
+  - type: pricing
+    id: support
+    kick: 9 · Post-launch support
+    h: "Included at launch, ==optional after.=="
+    options:
+      - {name: "Launch warranty", price: "Included", unit: "", sub: "30 days, in the base price", items: ["Fixes to anything we built", "Staff questions by email and video", "Accessibility retests after fixes", "Analytics checked after launch"]}
+      - {name: "Care", price: "$240", unit: "/month", sub: "4 hours a month", items: ["Updates tested on staging", "Security and uptime monitoring", "Monthly accessibility scan and fixes", "Small changes"], recommended: true}
+      - {name: "Care Plus", price: "$480", unit: "/month", sub: "8 hours a month", items: ["Everything in Care", "Monthly analytics review against goals", "Refinements and new features", "New staff training; quarterly manual accessibility check"]}
+    guarantee: "<b>No lock-in.</b> Support plans run month to month with 30 days’ notice; the Town keeps full access and a complete copy of the site at any time."
+    note: "Periodic independent audits are available at cost plus 8 hours of coordination ($480). Extra work at $60 an hour, quoted in writing first."
+  - type: price_table
+    id: price
+    kick: 10 · Pricing (USD)
+    h: "$16,800 fixed, ==plus the independent check at cost.=="
+    tables:
+      - head: ["Base scope · fixed fee", USD]
+        currency: "$"
+        total_label: Fixed fee · 280 hours
+        total: 16800
+        rows:
+          - ["Discover and plan", "Kickoff, content inventory, sitemap, brand contrast check · 20 h", 1200]
+          - ["Design", "Homepage and page templates, two revision rounds · 40 h", 2400]
+          - ["WordPress development", "Block theme, components, roles and navigation · 54 h", 3240]
+          - ["Town features", "News, calendar, meetings, document library, forms, search · 30 h", 1800]
+          - ["Integrations", "Xpress-pay, American Legal Publishing, Facebook, Tag Manager · 8 h", 480]
+          - ["Accessibility testing and fixes", "Manual and automated testing, findings report, retests · 40 h", 2400]
+          - ["Content migration", "Up to 80 pages and 300 documents identified in discovery · 36 h", 2160]
+          - ["Search and analytics", "SEO, structured data, 301 redirects, GA4 and tags · 14 h", 840]
+          - ["Training and content guide", "Two sessions and an accessible content guide · 12 h", 720]
+          - ["Project management", "Review points, updates, evaluator coordination · 20 h", 1200]
+          - ["Launch and 30-day warranty", "Launch, statement published, fixes · 6 h", 360]
+      - head: ["Pass-through · at cost", USD]
+        currency: "$"
+        total_label: Not to exceed
+        total: 3000
+        rows:
+          - ["Independent accessibility evaluation", "Third-party evaluator chosen with the Town, no markup · up to", 3000]
+    note: "Base scope not to exceed $19,800. Prices fixed for the scope in the RFP."
+  - type: matrix
+    id: rates
+    kick: 10 · Optional items, rates, payments and recurring costs
+    h: "Every cost disclosed, ==no markups.=="
+    columns: [Item, Price]
+    last_right: false
+    rows:
+      - ["**Optional · PDF remediation**", "$60 an hour, estimated per batch after the document inventory and approved before work starts"]
+      - ["**Optional · visitor guide section**", "Bridge Day, recreation, parking and downtown pages from new templates · 16 h · $960"]
+      - ["**Optional · extra training**", "Two-hour live session for new staff · $120"]
+      - ["**Hourly rate**", "$60 an hour for additional work, always quoted in writing first"]
+      - ["**Payment schedule**", "25 % at kickoff ($4,200) · 25 % at design approval ($4,200) · 35 % at launch ($5,880) · 15 % after the 30-day warranty with no open critical or serious issues ($2,520)"]
+      - ["**Recurring costs**", "Hosting paid by the Town directly to its host; domain renewals by the Town; no paid plugin required; support plans optional"]
+      - ["**Markups**", "None on hosting, software, the evaluator or any pass-through cost"]
+    note: "Invoices in U.S. dollars against approved milestones, with the applicable IRS Form W-8 as a foreign vendor."
+  - type: cards
+    id: assumptions
+    kick: 11 · Assumptions and exclusions
+    h: "What we assume, ==and what is not included.=="
+    cols: 3
+    items:
+      - ["Town responsibilities", "A single project lead, feedback within five business days, written content, alt text, images, brand guidelines and account access, as the RFP lists.", Assumption]
+      - ["Migration", "Up to 80 pages and 300 documents moved as they are. Accessibility of migrated content and PDFs is the Town’s, with remediation optional.", Assumption]
+      - ["Hosting", "Contracted and paid by the Town; we configure environments, backups, SSL, firewall and CDN on the Town’s plan.", Assumption]
+      - ["Third-party services", "The accessibility of Xpress-pay, American Legal Publishing and Facebook is outside our control; barriers are flagged.", Limit]
+      - ["Exclusions", "Writing new content, photography, translation, paid plugins or licenses not approved by the Town, and on-site visits.", Exclusion]
+      - ["Meetings", "Kickoff, reviews, training and the finalist presentation by video, unless the Town requests otherwise.", Assumption]
+  - type: close
+    id: close
+    kick: Terms and next steps
+    h: "Ready for kickoff ==in March 2027.=="
+    rows:
+      - ["Base fixed fee", "$16,800"]
+      - ["Independent evaluation", "Up to $3,000, at cost"]
+      - ["Launch", "April 2027"]
+      - ["Warranty", "30 days, included"]
+      - ["Ownership", "Code, design, content and data belong to the Town"]
+      - ["Relationship with the Town", "None"]
+      - ["Business license", "Applied for before final contract, if selected"]
+      - ["Proposal valid", "90 days"]
+      - ["Signature", "<span style=\"font:italic 700 13pt Georgia,serif\">Julio Briones</span> · Co-founder · electronic signature"]
+    next:
+      - [Questions, "Any clarification before January 8, in writing."]
+      - [Presentation, "Available for the finalist presentation on February 4."]
+      - [Kickoff, "Discovery with the Town’s project lead in the first week of March."]

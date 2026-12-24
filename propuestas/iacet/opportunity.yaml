@@ -1,0 +1,177 @@
+id: iacet
+client: International Accreditors for Continuing Education and Training (IACET)
+title: Marketing Strategy and Website Services (Phase 1 strategy and brand, Phase 2 website)
+ref: IACET-2026-MKT-01
+status: ready
+mode: strategic
+deadline: 2026-12-21 09:00 America/New_York
+submit:
+  channel: email
+  to: rfp@iacet.org
+  subject: IACET-2026-MKT-01 — TWO&HUMAN
+  format: un solo PDF < 20 MB (Q31); sin dividir en varios mails
+  notes: acuse en 2 días hábiles (Q32); se puede reenviar versión revisada antes del cierre (Q14)
+sources:
+- doc: RFP
+  where: https://www.iacet.org/sites/default/assets/IACET_RFP_Marketing_Strategy_and_Website.pdf
+  read: 2026-12-03
+  notes: emitido 16/11/2026, 12 págs.
+- doc: Respuestas a consultas (127 preguntas)
+  where: Gmail, rfp@iacet.org, 02/12/2026 (adjunto PDF, 44 págs.)
+  read: 2026-12-03
+  notes: respuestas finales; no habrá más
+- doc: IACET Brand & Style Guide
+  where: mismo mail (adjunto)
+  read: null
+  notes: no leído; leer solo si se arma la v2 del concepto
+- doc: Consulta de elegibilidad
+  where: Gmail, enviado 23/11
+  read: 2026-12-03
+  notes: respondida en Q1
+budget:
+  amount: 140000
+  currency: USD
+  usd: 140000
+  notes: ambas fases (§7); split no publicado (Q37); incluye incentivos, licencias, viajes y el 1.er año de soporte (Q46, Q99); hosting y soporte posteriores fuera (Q47)
+eligibility:
+  foreign_ok: true
+  evidence: 'Q1, Q35: sin entidad ni presencia en EE. UU.; W-8BEN-E; pago en USD'
+  blockers: []
+format_limits:
+  max_pages: 25
+  max_mb: 20
+  language: en
+  order: §9 ítems 1–11 en orden
+  forms:
+  - sin formularios obligatorios (Q12)
+mandatory:
+- id: '9.1'
+  text: Carta de 1 página firmada (firma electrónica válida, Q30) con fases, nombre, cargo, email y teléfono (Q26)
+  source: RFP §9
+  status: ok
+  page: '2'
+- id: '9.2'
+  text: 'Perfil: organización, tamaño, propiedad, ubicación, años'
+  source: RFP §9
+  status: ok
+  page: '3'
+- id: '9.3'
+  text: 'Experiencia: ≥2 casos con resultados medibles y sitios en vivo (Fase 2)'
+  source: RFP §9; Q3, Q8 (puntuable, no excluyente)
+  status: gap
+  page: '4'
+- id: '9.4'
+  text: 'Enfoque: métodos y datos de 4.2/4.5, cómo involucrar Board, staff, proveedores y no convertidos, límites de marca, plataforma, migración, SEO y accesibilidad'
+  source: RFP §9
+  status: ok
+  page: 5–8
+- id: '9.5'
+  text: Equipo con % de dedicación y subcontratistas
+  source: RFP §9
+  status: ok
+  page: '11'
+- id: '9.6'
+  text: Cronograma y horas de staff de IACET
+  source: RFP §9
+  status: ok
+  page: '12'
+- id: '9.7'
+  text: Precio por fase y por área (4.1–4.7, 5.1–5.3) + tarifa por hora; precio fijo por fase (Q43); Fase 2 válida hasta 31/12/2027 (Q39)
+  source: RFP §7 y §9; Q18
+  status: ok
+  page: 13–14
+- id: '9.8'
+  text: Medición y KPIs
+  source: RFP §9
+  status: ok
+  page: '15'
+- id: '9.9'
+  text: Visión a varios años
+  source: RFP §6 y §9
+  status: ok
+  page: '16'
+- id: '9.10'
+  text: 3 referencias de proyectos distintos con nombre, cargo, email y teléfono (Q9)
+  source: RFP §9
+  status: gap
+  page: '17'
+- id: '9.11'
+  text: Excepciones
+  source: RFP §9
+  status: ok
+  page: '17'
+- id: Q8
+  text: Debe ser una organización legalmente constituida (no persona física)
+  source: Q8
+  status: gap
+  page: ''
+- id: Q19
+  text: Inglés hablado en vivo, sin intérprete, en la entrevista final y en la entrega
+  source: Q19
+  status: gap
+  page: ''
+evaluation:
+- criterion: Approach and methodology
+  weight: 30%
+- criterion: Relevant experience
+  weight: 20%
+- criterion: Research and data capability
+  weight: 15%
+- criterion: Value for investment
+  weight: 15%
+- criterion: Team and capacity
+  weight: 10%
+- criterion: Technical capability (Phase 2)
+  weight: 5%
+- criterion: Cultural fit and long-term partnership
+  weight: 5%
+key_facts:
+- 800+ organizaciones en el webinar 2025 y ~150 compraron el estándar y la aplicación (RFP §3)
+- 650 proveedores acreditados, contra ~3 millones de organizaciones de capacitación en EE. UU. (RFP §2, §3)
+- ~14.000 contactos de email, ~7.000 activos (Q50); 6 empleados, sin equipo de marketing (RFP §2)
+- 'Sitio de 2016 en ColdFusion: 1.000+ páginas, ~150 núcleo; solo el CEO edita (RFP §3)'
+- 50.º aniversario en 2027; Board el 20–21/05/2027 (Q23); adjudicación el 15/01/2027; entrevistas la semana del 11/01
+- 'Seguro solo para el adjudicado: CGL 1M/2M, E&O 1M, cyber 1M en Fase 2; aseguradora no estadounidense aceptada (Q36)'
+differentiators:
+- línea base de visibilidad en IA medida antes y después
+- concepto del recorrido de un proveedor que explora la acreditación (Q29)
+- entregables listos para usar con un staff de 6 personas
+risks:
+- '20 % del puntaje es experiencia: sin casos ni referencias'
+- inglés hablado en vivo es requisito
+- constitución legal de TWO&HUMAN sin confirmar (Q8)
+- dos personas para 11 meses de trabajo
+pending_for_julio:
+- 'OK a precios: USD 108.800 (106.000 combinado) y opcionales'
+- firma electrónica en la carta
+- confirmar que TWO&HUMAN está legalmente constituida (Q8)
+- confirmar comodidad con entrevista en inglés en vivo
+- viabilidad de seguros a la adjudicación
+triage:
+  scores:
+    eligibility: 2
+    service_fit: 3
+    budget_value: 3
+    experience_gap: 1
+    capacity: 2
+    evaluation_fit: 2
+    competitiveness: 1
+    contract_risk: 2
+    time: 3
+  blockers: []
+  result:
+    score: 19/27
+    priority: Media
+    mode_suggested: standard
+    blockers: []
+    missing: []
+    deadline_tucuman: Mon 21/12 11:00
+    days_left: 12.0
+pricing:
+  basis: horas × USD 60 por área de entregable
+  hours: null
+  total: 108800
+  approved_by_julio: false
+log:
+- 2026-12-03 · investigación del RFP y de las 127 respuestas · ficha en esta carpeta
+- 2026-12-09 · PDF v1 de 18 págs. en propuestas/lote12/TWO_HUMAN_IACET-2026-MKT-01_Proposal.pdf, entregado a Julio · falta su OK
